@@ -3711,3 +3711,889 @@
   note: 作者明确Astra6.3制作，真实入口来自作者回复；两分钟摸猫、匹配和私人对局为作者公开说明，未完成试玩。
   author: Daniel R. Dafoe
   source: https://x.com/danieldafoe/status/2133366305134940610
+
+- id: c15-016
+  collection: 15
+  title: Scrapjaw（兽人太空射击）
+  url: https://scrapjaw.vercel.app/
+  tags:
+  - 飞行
+  - 射击
+  - WebGL2
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 已取得vib3coded本人原帖、作者评论中的真实入口和完整Prompt；164KB、22分钟、8.58美元为作者说法，未独立运行核验。
+  author: Vib3Coded
+  source: https://x.com/vib3coded/status/2133669351354147004
+
+- id: c15-017
+  collection: 15
+  title: Voyage（太空探索）
+  url: https://voyage-gamma-seven.vercel.app
+  tags:
+  - 太空
+  - Three.js
+  - WebGPU
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者将自己的大气、云、地形、粒子和流体项目复用后，由Astra6.3多轮整合；不是从空文件夹one-shot制作。
+  author: sbobyn
+  source: https://x.com/nybobs/status/2133677069477548070
+
+- id: c15-018
+  collection: 15
+  title: SaylorRun（比特币曲线跑酷）
+  url: https://saylorrun.com/
+  tags:
+  - 跑酷
+  - 休闲
+  status: HTTP 403（未确认访问）
+  added: '2026-12-18'
+  note: 作者声明Astra6.3制作，沿真实BTC图表跑酷、躲熊与收集；仅是游戏，不是交易/投资工具。
+  author: Eddie Lobanovskiy
+  source: https://x.com/lobanovskiy/status/2133712756188578046
+
+- id: c15-019
+  collection: 15
+  title: Flyby（飞行游戏）
+  url: https://flyby.rafalofficialyt.chatgpt.site/
+  tags:
+  - 飞行
+  - 开源
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者18日公开游戏，说明Astra6.3持续模式八小时；真实入口在本人回复，未验证耗时和完成度。
+  author: Rafa
+  source: https://x.com/RafaCrackYT/status/2133747003519652063
+
+- id: c15-020
+  collection: 15
+  title: Kotoba no Mori（言叶之森）
+  url: https://kotoba-no-mori-f7x.itnavi.chatgpt.site/
+  tags:
+  - 休闲
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者明确GPT6.3Astra制作，11分58秒是作者计时；公开网页，不把商业游戏级评价当本轮验证。
+  author: IT navi
+  source: https://x.com/itnavi2022/status/2133886569211891921
+
+- id: c16-001
+  collection: 16
+  title: NOËL DRIVE（银座夜间驾驶）
+  url: https://noel-drive.ikarashiasei.workers.dev/
+  tags:
+  - 驾驶
+  - 日文
+  - 手机
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-18'
+  note: 作者说明Astra6.3两轮共37分钟，超越出租车后加速不是本人要求的机制；未公开两条完整输入，不反推。
+  author: ASEI｜AI × クリエイティブ
+  source: https://x.com/asei_ikarashi/status/2133879971903156473
+
+- id: c16-002
+  collection: 16
+  title: RIPTIDE（动漫风在线动作）
+  url: https://youdianse.brisktortoise8.chatgpt.site/
+  tags:
+  - 动作
+  - 动漫
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 本人原帖声明Astra6.3写代码并在回复公开入口；30000条提示词、100%代码与零美术输入为作者说法，不虚构这些Prompt。
+  author: Xman
+  source: https://x.com/hector165323/status/2133882574888177720
+
+- id: c16-003
+  collection: 16
+  title: The Last Warmth（丧尸生存）
+  url: https://the-last-warmth.vercel.app/
+  tags:
+  - 丧尸
+  - 3D
+  - T3
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者说明通过手机发Prompt，以GPT6.3Astra×T3×Grok Bot制作；真实入口在本人回复，完整配置需回复PROMPT索取，本轮未发送消息。
+  author: sam otto
+  source: https://x.com/sam240043/status/2133705986766442964
+
+- id: c16-004
+  collection: 16
+  title: Meshy Island Racing（开放世界赛车）
+  url: https://meshy.land/g/mrc-meshy-rally-championship-xpa4bapetyl7
+  tags:
+  - 竞速
+  - 开放世界
+  - Fable协作
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 制作方声明GPT6.3Astra与ClaudeFable5.2共同开发，不冒充Astra独立作品；40平方公里/100公里道路为作者目标或说明。
+  author: Raúl
+  source: https://x.com/junchengyan/status/2133843761516212657
+
+- id: c16-005
+  collection: 16
+  title: Dead Rush
+  url: https://dead-rush.itnavi.chatgpt.site/
+  tags:
+  - 动作
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 本人明确GPT6.3Astra制作，7分12秒为作者计时；公开的概括性例句不等于完整生产输入。
+  author: IT navi
+  source: https://x.com/itnavi2022/status/2133883674978570396
+
+- id: c16-006
+  collection: 16
+  title: Nocturne（1930年代装饰艺术城市）
+  url: https://patch.gg/games/blendi/nocturne
+  tags:
+  - 开放世界
+  - 1930年代
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者说明五天用Astra6.3制作，灵感来自动画Batman与BO3 Shadows of Evil；入口和开源说明在本人回复。
+  author: Blendi
+  source: https://x.com/BlendiByl/status/2133817220274991531
+
+- id: c16-007
+  collection: 16
+  title: Whisperwood Travelers（HD2D像素RPG）
+  url: https://whisperwood-travelers.nano-live2d-studio.workers.dev/
+  tags:
+  - RPG
+  - 像素
+  - HD2D
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-18'
+  note: 原作者说自己用Astra6.3制作，小镇、酒馆和Boss战；真实入口在作者回复，未实际完成试玩。
+  author: 睿奇Re7
+  source: https://x.com/Re7_AI/status/2133880088823497137
+
+- id: c16-008
+  collection: 16
+  title: Nocturne Ocean（夜间发光海面）
+  url: https://nocturne-ocean.tips-hk.workers.dev
+  tags:
+  - 环境
+  - 水体
+  - Three.js
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-18'
+  note: 作者明确Astra6.3一Prompt制作，鼠标拖动海面发光；相关环境交互演示，不计作完整游戏。
+  author: Peter Leung
+  source: https://x.com/babyghostuk/status/2133780759316156447
+
+- id: c16-009
+  collection: 16
+  title: NamelessShino · 多模型日文游戏
+  url: https://polite-taffy-3b1336.netlify.app
+  tags:
+  - 日文
+  - 多模型协作
+  status: HTTP 503（未确认访问）
+  added: '2026-12-18'
+  note: 原帖提到ChatGTP6.3Astra并说明不是单一模型制作；保留多AI分工不明的限制，不夸大Astra独立贡献。
+  author: 名無しの
+  source: https://x.com/NamelessShino/status/2133850506883670053
+
+- id: c16-010
+  collection: 16
+  title: Nightglass · Afterstrike（战斗特效源码）
+  url: https://github.com/kevintngo/nightglass-afterstrike
+  tags:
+  - 游戏资产
+  - GLSL
+  - Three.js
+  status: 源码页可访问（非浏览器试玩）
+  added: '2026-12-18'
+  note: 作者先用Meta Muse Video2出VFX参考，再由Astra6.3重建游戏可用特效；仓库是可编辑代码/离线查看器，不是完整可玩游戏。
+  author: Kevin Ngo
+  source: https://x.com/kevin_t_ngo/status/2133594565752021034
+
+- id: c16-011
+  collection: 16
+  title: Ravine Express（飞行演出源码）
+  url: https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express
+  tags:
+  - 飞行
+  - Three.js
+  - 非可玩演出
+  status: 源码页可访问（非浏览器试玩）
+  added: '2026-12-18'
+  note: 作者与README明确这是14秒动画，飞行沿固定路径，不是玩家可操控游戏；公开源码与英/匈创作简报单独收录。
+  author: dilemma 🕷️
+  source: https://x.com/dilemma017/status/2133885164669616211
+
+- id: c16-012
+  collection: 16
+  title: Thunder Passage（未上线预告）
+  url: https://3ditions.com/notify/thunder-passage/
+  tags:
+  - 环境
+  - WebGPU
+  - 预告
+  status: 官网预告/介绍页可访问（非已确认试玩）
+  added: '2026-12-18'
+  note: 作者明确Astra6.3和Three.jsWebGPU并公开短调参模板；实际地址跳到Coming soon愿望单页，不是已上线浏览器试玩，未注册或订阅。
+  author: Chetan Ankola
+  source: https://x.com/chetanankola/status/2133864895154393451
+
+- id: c16-013
+  collection: 16
+  title: Bicycle Kicks（4v4街机足球）
+  url: https://bicycle-kicks-e179jl.uat.rive.to/
+  tags:
+  - 足球
+  - Rive
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 同一公开游戏线程里，Guido Rosso本人另回复明确Made with Astra6.3 and Rive；网页测试链接在本人回复，Rive Realm版本仍是待发布。
+  author: Guido Rosso
+  source: https://x.com/guidorosso/status/2133612583173423566
+
+- id: c16-014
+  collection: 16
+  title: Mazen Zwin · 3D洞穴FPS
+  url: https://www.mazenzwin.com/play
+  tags:
+  - FPS
+  - 洞穴
+  - Godot
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者在公开回复中明确Astra6.3+Godot制作，五天以上为作者说法；仅收网页入口，iOS版本仍在审核，不编造App Store链接。
+  author: Mazen
+  source: https://x.com/MazenZwin/status/2133804440381448566
+
+- id: c16-015
+  collection: 16
+  title: Germs（Spore细胞阶段风格）
+  url: https://undogames.cz/#game=germs
+  tags:
+  - 细胞
+  - 休闲
+  - Spore风格
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 作者公开声明GPT6.3Astra重做细胞阶段；已实际展开原帖t.co，#game=germs是选择具体游戏的片段，保留不丢。
+  author: rickygrimroot
+  source: https://x.com/rickygrimroot/status/2133722836451917825
+
+- id: c16-016
+  collection: 16
+  title: Sky Dunk
+  url: https://zappigames.com/sky-dunk
+  tags:
+  - 休闲
+  - FlappyBird风格
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 原作者明确6.3Astra制作，称两分钟；公开网址，不独立验证开发耗时。
+  author: Mm
+  source: https://x.com/bigdickjujack/status/2133855612798673165
+
+- id: c16-017
+  collection: 16
+  title: Imposter Game
+  url: https://zappigames.com/imposter-game
+  tags:
+  - 休闲
+  - 社交题材
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 原作者明确6.3Astra制作，称五分钟；已实际展开本人原帖的t.co，不与同作者SkyDunk合并。
+  author: bigdickjujack
+  source: https://x.com/bigdickjujack/status/2133854824386945217
+
+- id: c16-018
+  collection: 16
+  title: 水浒点将录（联机策略页游）
+  url: https://shuibo.mianbaoai.com/
+  tags:
+  - 策略
+  - 水浒
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-18'
+  note: 今日原作者公开文章和试玩回复；文章说明开发/补丁在15—17日，不宣称18日从零完成。需免费注册，本轮未注册、未登录后台或完成120关；6套复盘模板与原话节选独立收录。
+  author: 司徒K
+  source: https://x.com/situking/status/2133813550154211803
+
+- id: c16-019
+  collection: 16
+  title: Compute Frontier v4.4（算力公司经营）
+  url: https://compute-frontier.eggsyzac85545.chatgpt.site/
+  tags:
+  - 经营
+  - 科幻
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者声明Codex中GPT6.3Astra Ultra制作，设计GPU与轨道数据中心；1B用户/$100B是游戏内数值，不是现实营收。源码同页#source不另算新游戏。
+  author: DETECH112
+  source: https://x.com/DETECH112/status/2134306023661813813
+
+- id: c16-020
+  collection: 16
+  title: Bench（维修店经营）
+  url: https://bench-gg.netlify.app/
+  tags:
+  - 经营
+  - 维修
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确Astra6.3制作；YC项目卡是同一游戏的目录链接，独立真实试玩域名优先，不重复计数。
+  author: tjelailah
+  source: https://x.com/tjelailah/status/2134289618405384359
+
+- id: c17-001
+  collection: 17
+  title: Ward Call（废弃医院探索）
+  url: https://xenithone.github.io/unfiled/games/ward-call/
+  tags:
+  - 恐怖
+  - 探索
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确GPT6.3Astra制作并公开URL；未完成游戏流程或恐怖效果验收。
+  author: alicesystemtem
+  source: https://x.com/alicesystemtem/status/2134269870112182722
+
+- id: c17-002
+  collection: 17
+  title: 白汐市（二次元开放世界）
+  url: https://baixi-city-17.lwt-980916.chatgpt.site/
+  tags:
+  - 开放世界
+  - 二次元
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确Astra6.3制作，约三天与5.8MB是作者说明；20日同日另发实机视频不重复计为新作品。
+  author: zeroWENTAO
+  source: https://x.com/zeroWENTAO/status/2134523153691111849
+
+- id: c17-003
+  collection: 17
+  title: Catstack（猫咪堆叠）
+  url: https://catstack-justinlll.bonnylemur256.chatgpt.site/
+  tags:
+  - 猫咪
+  - 休闲
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作；原帖短链接实际落地chatgpt.site，显示的justincat域名是分享别名，不按两款计数。
+  author: Justin1219666
+  source: https://x.com/Justin1219666/status/2134558607668817998
+
+- id: c17-004
+  collection: 17
+  title: Undead（丧尸回合生存）
+  url: https://undead.vishalmenda.com/
+  tags:
+  - 丧尸
+  - 生存
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作并表示自己过不了第10轮；本轮只访问核验，不声称打通第10轮。
+  author: vishalmenda189
+  source: https://x.com/vishalmenda189/status/2134546891400704464
+
+- id: c17-005
+  collection: 17
+  title: Long Way Home · Hooghly（家乡驾驶）
+  url: https://long-way-home-hooghly.trueoatmeal256.chatgpt.site/
+  tags:
+  - 驾驶
+  - 真实地图
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者使用Astra6.3并协作OpenStreetMap、Geofabrik、OpenMeteo与Mapzen数据，不能写成全部地图素材由Astra生成。
+  author: ankan_coder
+  source: https://x.com/ankan_coder/status/2134518261878530411
+
+- id: c17-006
+  collection: 17
+  title: Pico Arcade（3款小游戏合集）
+  url: https://kouemu.github.io/pico-arcade/
+  tags:
+  - 合集
+  - 街机
+  status: 合集页可访问（未逐项试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作三款；只计一个取得真实入口的合集，没有把三款全部完成试玩。
+  author: kouemu_vrc
+  source: https://x.com/kouemu_vrc/status/2134131309949882440
+
+- id: c17-007
+  collection: 17
+  title: 山之时 / Yamanotoki（富士山登山）
+  url: https://yamanotoki.jp/?lang=ja&src=x
+  tags:
+  - 登山
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确一周与Astra6.3共同制作，将富士山一天浓缩为24步；未核实全部登山路线，显示的16秒视频不当开发耗时。
+  author: yamanotoki_jp
+  source: https://x.com/yamanotoki_jp/status/2134522529272537400
+
+- id: c17-008
+  collection: 17
+  title: 日月潭 / Lake（开放世界联机）
+  url: https://lake.ryo.lu/
+  tags:
+  - 联机
+  - 驾驶
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作，从原屏保扩成联机游戏；天气、任务和语音演出等为作者说明，不是本轮功能验收。
+  author: ryolu_
+  source: https://x.com/ryolu_/status/2134499713105920390
+
+- id: c17-009
+  collection: 17
+  title: Old London Bridge 1600（旧伦敦桥）
+  url: https://old-london-bridge-1600.denis-shiryaev.chatgpt.site/
+  tags:
+  - 历史
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者用Peter Jackson画作为参考，明确要求Astra6.3做1600年的旧伦敦桥游戏；参考图与历史还原准确性未独立审计。
+  author: literallydenis
+  source: https://x.com/literallydenis/status/2134368074816012560
+
+- id: c17-010
+  collection: 17
+  title: Chickie Latte
+  url: https://chicksmithstudio.com/chickie-latte
+  tags:
+  - 休闲
+  - 儿童
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3小规模冲刺制作；儿童游戏是方向，不代替本轮试玩或年龄适宜性测试。
+  author: 0xChickie
+  source: https://x.com/0xChickie/status/2134559081281024352
+
+- id: c17-011
+  collection: 17
+  title: Street Dash（街道跑酷）
+  url: https://play.vibegamebox.com/demos/street-dash-cab6fb5f/index.html
+  tags:
+  - 跑酷
+  - Three.js
+  status: HTTP 403（未确认访问）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3和Three.js，称1分28秒且无参考；本轮不验证开发时长或素材原始性。
+  author: humanitywipe
+  source: https://x.com/humanitywipe/status/2134533107764384202
+
+- id: c17-012
+  collection: 17
+  title: Graffiti City（涂鸦城市）
+  url: https://justplayweb.com/game/graffiti-city/
+  tags:
+  - 休闲
+  - 城市
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者说明当天制作、Astra6.3协助并公开网址；只核验公开说明与入口。
+  author: DenisMozhaysky
+  source: https://x.com/DenisMozhaysky/status/2134527146106531968
+
+- id: c17-013
+  collection: 17
+  title: Alderford ARPG（开发技能/资产工作流）
+  url: https://github.com/MengTo/Skills#alderford-game-skills
+  tags:
+  - ARPG
+  - Tripo
+  - Muse参考
+  status: 源码页可访问（非浏览器试玩）
+  added: '2026-12-20'
+  note: 作者声明七天用Astra6.3制作，全部角色由Tripo3D生成，MuseVideo2参考再转Three.js特效；这里是公开技能/代码入口，不是游戏即时试玩。
+  author: MengTo
+  source: https://x.com/MengTo/status/2134258391199690925
+
+- id: c17-014
+  collection: 17
+  title: Circuit Ruins（Astra Worlds项目页）
+  url: https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-799e21df5dbf1b515b88f33765f082d23879c6da
+  tags:
+  - 机甲
+  - AstraWorlds
+  status: 官网预告/介绍页可访问（非已确认试玩）
+  added: '2026-12-20'
+  note: 作者自己的机甲游戏被AstraWorlds收录；这是项目介绍/演示页，不将它冒充游戏客户端或即时试玩。
+  author: chongdashu
+  source: https://x.com/chongdashu/status/2134512706233475479
+
+- id: c17-015
+  collection: 17
+  title: Pitch（5v5在线足球）
+  url: https://pitch.designhunt.chatgpt.site/
+  tags:
+  - 足球
+  - 联机
+  - 手机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确两小时Astra6.3制作，入口在本人回复；同作者已有Atlas是不同游戏，不能合并或用Atlas的URL代替。
+  author: talkaboutdesign
+  source: https://x.com/talkaboutdesign/status/2134474127302131931
+
+- id: c17-016
+  collection: 17
+  title: Coinstronauts Moon Run（加密题材游戏）
+  url: https://coinstronauts-moon-run.luckycabin11.chatgpt.site/
+  tags:
+  - 休闲
+  - 月球
+  - 模拟
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确让Astra6.3制作加密题材游戏；亏损/费用等是游戏讽刺机制，不是投资建议或真实交易策略。
+  author: coinstronauts
+  source: https://x.com/coinstronauts/status/2134555400439562664
+
+- id: c17-017
+  collection: 17
+  title: Snowbound · Frost Ridge（滑雪）
+  url: https://snowbound-frost-ridge.andrewandsong401235.chatgpt.site/
+  tags:
+  - 滑雪
+  - 竞速
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者公开Made with Astra6.3与网页版入口，不把其他人的12小时转载叙述当本作开发记录。
+  author: Nothingyjo0
+  source: https://x.com/Nothingyjo0/status/2134450507636678751
+
+- id: c17-018
+  collection: 17
+  title: Two Seouls（双重首尔）
+  url: https://two-seouls.foliyo.workers.dev
+  tags:
+  - 探索
+  - 韩文
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-20'
+  note: 作者明确GPT6.3制作并公开完整明文地址；t.co连接重置，采用原帖可见URL并单独核验。作者标注PeriTune Sakuya改编音乐CCBY4.0，不说全部音乐是Astra生成。
+  author: ryuhyun_dev
+  source: https://x.com/ryuhyun_dev/status/2134232713540571525
+
+- id: c17-019
+  collection: 17
+  title: Quisqueya（多米尼加历史平台游戏）
+  url: https://enzovezzaro.github.io/Quisqueya/
+  tags:
+  - 平台跳跃
+  - 历史
+  - 西语
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确GPT6.3Astra协助制作，含双语博物馆；历史叙述准确性与完整通关未独立验证。
+  author: enzo_vezzaro
+  source: https://x.com/enzo_vezzaro/status/2134501495290700238
+
+- id: c17-020
+  collection: 17
+  title: Flaxo · 3D游戏原型
+  url: https://dist-gamma-ten-52.vercel.app/
+  tags:
+  - 3D
+  - 原型
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确当天用Astra6.3制作，提醒资产加载较慢；约5%额度为作者说法，正式项目名称以落地页为准。
+  author: flaxodotdev
+  source: https://x.com/flaxodotdev/status/2134226378211877237
+
+- id: c18-001
+  collection: 18
+  title: Caldera Residence（可玩世界）
+  url: https://caldera-residence.heapedcrest6.chatgpt.site/
+  tags:
+  - 探索
+  - 3D
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者声明周末用GPTAstra6.3制作共享世界，100%模型/材质/声音是作者说法，不是本轮后台审计。
+  author: LiningtonMark
+  source: https://x.com/LiningtonMark/status/2134464628902309954
+
+- id: c18-002
+  collection: 18
+  title: Where the Woods Walk（萤火与橡树）
+  url: https://where-the-woods-walk.remarkablerat8.chatgpt.site/
+  tags:
+  - 自然
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3持续模式制作，引导萤火虫、种橡树与春天机制；不是单纯视频，不声称本轮通关。
+  author: LukasSchmil1ob
+  source: https://x.com/LukasSchmil1ob/status/2134312443694432742
+
+- id: c18-003
+  collection: 18
+  title: 潇湘八景（沿江互动演出）
+  url: https://ents1008.github.io/mengxi-eight-views/
+  tags:
+  - 国风
+  - Three.js
+  - 参考图
+  status: 相关工具/演示页可访问（非完整游戏）
+  added: '2026-12-20'
+  note: 作者使用GPT6.3Astra与参考图迭代，8场景45秒滚轮漫游；相关交互演出，不按完整游戏计数。
+  author: ents1007
+  source: https://x.com/ents1007/status/2134308179521773676
+
+- id: c18-004
+  collection: 18
+  title: Prypiat · Polissia（潜行者风格）
+  url: https://prypiat-polissia.branchingsorbet16.chatgpt.site/
+  tags:
+  - 探索
+  - 生存
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确自己的游戏由Astra6.3制作；S.T.A.L.K.E.R.是风格参考，不说是官方游戏或商业质量。
+  author: maaksswell
+  source: https://x.com/maaksswell/status/2134239637606703264
+
+- id: c18-005
+  collection: 18
+  title: Do You Hear（圣诞填字）
+  url: https://do-you-hear-crossword.epoch-3293.chatgpt.site/
+  tags:
+  - 填字
+  - 解谜
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3 Ultra生成填字题，题目正确性和全部答案未独立验证。
+  author: luke__emberson
+  source: https://x.com/luke__emberson/status/2133976062589800722
+
+- id: c18-006
+  collection: 18
+  title: Tidewing · Riviera（飞行竞速）
+  url: https://tidewing-riviera.fullchub28.chatgpt.site/
+  tags:
+  - 飞行
+  - 竞速
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作，三赛道81闸门或自由探索；数量为作者说明，未通关所有赛道。
+  author: fullchub_
+  source: https://x.com/fullchub_/status/2134150734518378880
+
+- id: c18-007
+  collection: 18
+  title: Dear Shopkeeper（记得你的店员）
+  url: https://dear-shopkeeper.purplemile8.chatgpt.site/
+  tags:
+  - 经营
+  - 叙事
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作，记忆/面包/麻雀互动为公开描述，本轮未测试NPC长期记忆。
+  author: J_Propar
+  source: https://x.com/J_Propar/status/2134063837456281679
+
+- id: c18-008
+  collection: 18
+  title: U Zastávky · Šumava（酒馆与林地）
+  url: https://u-zastavky-sumava.artistictang8.chatgpt.site/
+  tags:
+  - 探索
+  - Blender
+  status: 可探索场景页可访问（未试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3、Blender和Three.js，在线漫游波希米亚酒馆及景观；按探索场景而非完整游戏计数。
+  author: SRichtung
+  source: https://x.com/SRichtung/status/2134059763671458069
+
+- id: c18-009
+  collection: 18
+  title: 星星消失之后（粒子网页演出）
+  url: https://afterglow-quiet-lights.open-horse-0998.chatgpt.site/
+  tags:
+  - 粒子
+  - Three.js
+  - 非可玩演出
+  status: 相关工具/演示页可访问（非完整游戏）
+  added: '2026-12-20'
+  note: 作者用Astra6.3把VRChat粒子直播移植网页，六分钟GPU短片；不是可玩游戏入口。
+  author: yossy222_VRC
+  source: https://x.com/yossy222_VRC/status/2134113461038886920
+
+- id: c18-010
+  collection: 18
+  title: Longjiang Footspa（足浴模拟）
+  url: https://longjiang-footspa.abloom-gecko-8329.chatgpt.site/
+  tags:
+  - 模拟
+  - 休闲
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者公开Astra6.3制作说明与入口；实际操作/模拟细节未完成试玩验证。
+  author: vibehackercom
+  source: https://x.com/vibehackercom/status/2134265413022441902
+
+- id: c18-011
+  collection: 18
+  title: Aether Vivus（色彩配对）
+  url: https://aether-vivus.white-alder-8468.chatgpt.site/
+  tags:
+  - 解谜
+  - 配对
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3制作，18方块/13步与1000关为作者说明，未验证全部关卡。
+  author: 0xAell
+  source: https://x.com/0xAell/status/2134048589294772586
+
+- id: c18-012
+  collection: 18
+  title: Puruppu Park（HD2D重制）
+  url: https://puruppu-park-k27.mutedmacaron10.chatgpt.site/
+  tags:
+  - HD2D
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确6.3Astra五分钟制作的公园HD2D重制，耗时与完成度仅为作者自述。
+  author: clarSpirale
+  source: https://x.com/clarSpirale/status/2134448912509592030
+
+- id: c18-013
+  collection: 18
+  title: Theme Park Empire（乐园经营）
+  url: https://theme-park-empire.foamyhull8.chatgpt.site/
+  tags:
+  - 经营
+  - 主题公园
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确自己用Astra6.3做首个主题公园游戏并已发一次更新；作为本轮首次收录而非今日从零新作。
+  author: RoughRyderStage
+  source: https://x.com/RoughRyderStage/status/2134445870330626096
+
+- id: c18-014
+  collection: 18
+  title: Sustain（90年代的自己）
+  url: https://sustain.q32.chatgpt.site/
+  tags:
+  - 叙事
+  - 休闲
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 原作者明确Codex内GPT6.3Astra制作，把少年自我延续的想法做成游戏；不反推未公开输入。
+  author: a_tx_person
+  source: https://x.com/a_tx_person/status/2134420074391916662
+
+- id: c18-015
+  collection: 18
+  title: Echo Wing · 昨日僚机
+  url: https://echo-wing-last-train.nimblehoneydew512.chatgpt.site/
+  tags:
+  - 飞行
+  - 回溯
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确GPT6.3Astra制作，17秒回溯与过去自己协作；PC/手机支持是作者说法，未双端实测。
+  author: buffet63987417
+  source: https://x.com/buffet63987417/status/2134398001368223967
+
+- id: c18-016
+  collection: 18
+  title: Midnight Sleigh（圣诞雪橇）
+  url: https://midnight-sleigh-sk25.glitteringrobin16.chatgpt.site/
+  tags:
+  - 飞行
+  - 送礼
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确6.3Astra ExtraHigh制作，12426地点与联机/代码笑声为作者说明，不是后台审计。
+  author: skjtwts
+  source: https://x.com/skjtwts/status/2134354946552471827
+
+- id: c18-017
+  collection: 18
+  title: Hotlap RB22（风洞工具）
+  url: https://hotlap-rb22-wind-tunnel.hutek-1448.chatgpt.site/
+  tags:
+  - 车辆物理
+  - 空气动力
+  status: 相关工具/演示页可访问（非完整游戏）
+  added: '2026-12-20'
+  note: 作者为自己的simracing游戏用Astra6.3制作风洞；相关开发工具，不当作新增独立竞速游戏。
+  author: SbastienHubert
+  source: https://x.com/SbastienHubert/status/2134341004199145675
+
+- id: c18-018
+  collection: 18
+  title: Birds Coast（青岛海岸画线落鸟）
+  url: https://birds-coast-v6.boxybug8.chatgpt.site/
+  tags:
+  - 鸟类
+  - 交互
+  - 参考视频
+  status: 相关工具/演示页可访问（非完整游戏）
+  added: '2026-12-20'
+  note: 作者用自己拍的十秒海鸥视频和Astra6.3制作，画线让鸟停落；参考视频非Astra生成，不按完整游戏计数。
+  author: Adragon021
+  source: https://x.com/Adragon021/status/2134331518684422330
+
+- id: c18-019
+  collection: 18
+  title: Highwater（饥饿游戏风格开放世界）
+  url: https://highwater-jade.vercel.app/
+  tags:
+  - 开放世界
+  - Blender
+  - 多模型协作
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者明确Astra6.3负责游戏逻辑/世界，Opus5.5负责Blender/绑定与工具、Fable5.2负责美术/评审；使用PolyHaven的18套PBR贴图，不能说Astra独立或零外部素材。9小时、69地点与152138物体为作者说法。
+  author: 0xMovez
+  source: https://x.com/0xMovez/status/2134292419390697744
+
+- id: c18-020
+  collection: 18
+  title: Runway 26 · F/A-18 Hornet飞行模拟
+  url: https://runway-26-hornet.jlo357628.chatgpt.site/
+  tags:
+  - 飞行
+  - 3D
+  - 参考图
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-20'
+  note: 作者公开完整Prompt及游戏链接，参考图是输入材料；20分钟与60FPS等未经本轮独立验证，Prompt内120Hz/60FPS是技术要求而非实测承诺。
+  author: dumpling_sol
+  source: https://x.com/dumpling_sol/status/2134121909222621573
+
+- id: c19-001
+  collection: 19
+  title: Magic Circle Unicorn（13KB弹幕源码）
+  url: https://github.com/Nkent46/magic-circle-unicorn
+  tags:
+  - 弹幕
+  - 2.5D
+  - 源码
+  status: 源码页可访问（非浏览器试玩）
+  added: '2026-12-20'
+  note: 原作者公开Astra6.3制作声明、完整一句输入及GitHub；入口是源码仓库，不猜写浏览器部署地址。13KB是作者输入约束与说明，未下载运行核验。
+  author: 24IMOTARO
+  source: https://x.com/24IMOTARO/status/2134230461593633247
