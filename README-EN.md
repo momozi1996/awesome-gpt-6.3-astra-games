@@ -2,15 +2,15 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-blue)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## [GPT-6.3 Astra Game Collection — 🎯 215 Entries ✅]
+## [GPT-6.3 Astra Game Collection — 🎯 361 Entries ✅]
 > Continuously collecting the newest browser-playable AI / experimental / indie mini-games, all made with GPT-6.3 Astra or comparable models.
 > Community-curated and unofficial. We only collect links and short descriptions; no game content is mirrored.
-> The latest round follows authors' public model declarations. Access statuses are a 2026-12-15 link-check snapshot, not per-game playtest results.
+> The latest round follows authors' public model declarations. Access statuses are a 2026-12-20 link-check snapshot, not per-game playtest results.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/Games-215-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--15-blue)]()
+[![Games](https://img.shields.io/badge/Games-361-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--20-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra games infographic" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -48,7 +48,26 @@
 <a id="recent"></a>
 ## Recent Updates
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--15-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-61%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-95%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-11-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--20-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-66%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-197%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-19-informational)]()
+
+🆕 66 new entries and 32 instruction units added on 12-18~20; now 361 entries / 19 collections / 197 units.
+
+<details>
+<summary>Expand: Release Notes and all collection details</summary>
+
+### 📢 Release Note · 2026-12-20 (backfill for 12-19, 12-20)
+
+- 🆕 **43 new confirmed entries**: 34 games / playable prototypes + 9 related scenes, demos, source code and collection portals; 334 confirmed entries in total
+- 🔥 **9 new public instruction units**: 197 units in total (188 + 9), 4 from 12-20 and 5 from 12-19
+
+### 📢 Release Note · 2026-12-18
+
+- 🆕 **23 new confirmed entries**: 19 games / playable prototypes + 4 related source code, demo and intro portals; 291 confirmed entries in total
+- 🔥 **23 new public instruction units**: 188 units in total (165 + 23)
+
+### 📢 Release Note · 2026-12-17 (backfill for 12-15 evening, 12-16, 12-17)
+
+- 🆕 **80 new confirmed entries**: 268 confirmed entries in total; 🔥 **70 new public instruction units**: 165 units in total
 
 ### 📢 Release Note · 2026-12-16
 
@@ -59,45 +78,49 @@
 - 🆕 **61 new confirmed entries**: 46 games / playable prototypes + 15 related scenes, demos, store pages, downloads and collection portals; 188 confirmed entries in total (160 game prototypes)
 - 🔥 **37 new public instruction units**: 24 game-creation / scene / related-article text units + 13 HIGH TIDE game-style animation units; 95 units in total (58 + 37) — not 95 games
 
-Latest dataset:
-- 215 entries in `games.yaml`, 61 added on 2026-12-15
-- 11 collections: 20 × 10 + 15 (Collections 1–11)
-- 115 tags: 3D, Indie Game, Racing, Exploration, Shooter, Simulation, Puzzle, Scene, Driving, Action, Casual, RPG
-- 95 public prompt instruction units (58 + 37), from X posts, public articles and one public PDF
-- Playable in the browser, community-curated, Issue recommendations, gameplay screenshots
-
 | Date | Name | Collection | Tags |
 |---|---|---|---|
-| 🆕 NEW 2026-12-15 | 61 new entries (Starglade Astra, Riff Riot, Midtown Mayhem, etc.) | Collections 8–11 | MOBA / Racing / 3D / Puzzle / Scene |
-| 🔥 HOT 2026-12-14 | 98 new entries (HOLLOW WAKE 2.0, SHUTO: EDENFALL, etc.) | Collections 3–8 | Indie Game / 3D / Exploration / Racing / Shooter |
+| 🆕 NEW 2026-12-20 | 43 new entries (Compute Frontier v4.4, Birds Coast, etc.) | Collections 15–19 | Exploration / Flying / Management / Japanese |
+| 🆕 2026-12-18 | 23 new entries (Scrapjaw, Voyage, 水浒点将录, etc.) | Collections 15–16 | Casual / Flying / Three.js |
+| 2026-12-17 | 80 backfilled entries (Rooftop Rush, Nightline · Coast Drive, Purrsuit, etc.) | Collections 11–15 | 3D / Three.js / Racing / Driving / Board Game |
+| 🔥 HOT 2026-12-15 | 61 new entries (Starglade Astra, Riff Riot, Midtown Mayhem, etc.) | Collections 8–11 | MOBA / Racing / 3D / Puzzle / Scene |
+| 2026-12-14 | 98 new entries (HOLLOW WAKE 2.0, SHUTO: EDENFALL, etc.) | Collections 3–8 | Indie Game / 3D / Exploration / Racing / Shooter |
 | 2026-12-13 | 56 entries (Aftershock, Mossmere, Jozi Rush, etc.) | Collections 1–3 | Casual / 3D / Simulation / Art Experiment / Shooter |
 
-### 📚 All Current Collections (`games.yaml` · 11 collections / 215 entries)
+### 📚 All Current Collections (`games.yaml` · 19 collections / 361 entries)
 
 | Collection | Entries | ID range | Added | Top tags | Mark |
 |---|---|---|---|---|---|
 | Collection 1 | 20 | c1-001 ~ c1-020 | 2026-12-13 | Casual / Art Experiment / Shooter | — |
 | Collection 2 | 20 | c2-001 ~ c2-020 | 2026-12-13 | Simulation / Casual / Exploration | — |
-| Collection 3 | 20 | c3-001 ~ c3-020 | 2026-12-13 (16) + 2026-12-14 (4) | 3D / Racing / Action | — |
+| Collection 3 | 20 | c3-001 ~ c3-020 | 12-13 (16) + 12-14 (4) | 3D / Racing / Action | — |
 | Collection 4 | 20 | c4-001 ~ c4-020 | 2026-12-14 | Indie Game / 3D / Racing | — |
 | Collection 5 | 20 | c5-001 ~ c5-020 | 2026-12-14 | Indie Game / 3D / Scene Exploration | — |
 | Collection 6 | 20 | c6-001 ~ c6-020 | 2026-12-14 | Indie Game / Racing / 3D | — |
 | Collection 7 | 20 | c7-001 ~ c7-020 | 2026-12-14 | Indie Game / 3D / Exploration | — |
-| Collection 8 | 20 | c8-001 ~ c8-020 | 2026-12-14 (14) + 2026-12-15 (6) | 3D / Indie Game / Scene Exploration | 🆕 +6 |
-| Collection 9 | 20 | c9-001 ~ c9-020 | 2026-12-15 | 3D / Driving / Shooter | 🆕 NEW |
-| Collection 10 | 20 | c10-001 ~ c10-020 | 2026-12-15 | Puzzle / 3D / Racing | 🆕 NEW |
-| Collection 11 | 15 | c11-001 ~ c11-015 | 2026-12-15 | 3D / Scene / Demo | 🆕 NEW |
+| Collection 8 | 20 | c8-001 ~ c8-020 | 12-14 (14) + 12-15 (6) | 3D / Indie Game / Scene Exploration | — |
+| Collection 9 | 20 | c9-001 ~ c9-020 | 2026-12-15 | 3D / Driving / Shooter | — |
+| Collection 10 | 20 | c10-001 ~ c10-020 | 2026-12-15 | Puzzle / 3D / Racing | — |
+| Collection 11 | 20 | c11-001 ~ c11-020 | 12-15 (15) + 12-17 (5) | 3D / Scene / Demo | — |
+| Collection 12 | 20 | c12-001 ~ c12-020 | 2026-12-17 | Mini-game / Board Game / Model Comparison | — |
+| Collection 13 | 20 | c13-001 ~ c13-020 | 2026-12-17 | 3D / Driving / Board Game | — |
+| Collection 14 | 20 | c14-001 ~ c14-020 | 2026-12-17 | Three.js / 3D / Exploration | — |
+| Collection 15 | 20 | c15-001 ~ c15-020 | 12-17 (15) + 12-18 (5) | Physics / Casual / Action | 🆕 +5 |
+| Collection 16 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | Japanese / Multiplayer / Three.js | 🆕 NEW |
+| Collection 17 | 20 | c17-001 ~ c17-020 | 2026-12-20 | Exploration / Casual / Japanese | 🆕 NEW |
+| Collection 18 | 20 | c18-001 ~ c18-020 | 2026-12-20 | Exploration / Flying / 3D | 🆕 NEW |
+| Collection 19 | 1 | c19-001 ~ c19-001 | 2026-12-20 | Bullet Hell / 2.5D / Source Code | 🆕 NEW |
 
-> The README body still expands Collections 1–8; Collections 9–11 are recorded in `games.yaml` and screenshots are not added yet.
+> The README body still expands Collections 1–8; Collections 9–19 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
 
-> Games in the expanded collections have gameplay screenshots in `assets/screenshots/`, captured with a headless browser: Collections 1–3 on 2026-12-13, new entries from Collection 3 through 8 on 2026-12-14; the 61 entries added on 12-15 have no screenshots yet. Some sites require interaction or login before the game starts, so entry/loading screens are kept.
+</details>
 
 ---
 
 <a id="prompts"></a>
 ## Featured Public Prompts
 
-> 95 copyable instruction units: the original 58 from 24 original posts (40 X text units + 18 instruction blocks from a 13-page public PDF), plus 37 added on 12-15 (including 13 HIGH TIDE game-style animation units). One source may span multiple rounds, so this is not 95 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
+> 197 copyable instruction units: the original 165 (95 + 70), plus 23 added on 12-18 and 9 on 12-20. One source may span multiple rounds, so this is not 197 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
 
 | id | Topic / Round | Prompt excerpt | Language | Completeness | Full text |
 |---|---|---|---|---|---|
@@ -107,7 +130,7 @@ Latest dataset:
 | p1-037 | A Record of a Mortal's Journey · Xu Tian Ding Battle | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | Gothic Sakura · Game UI & HUD Kit | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[View all prompts: 95 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[View all prompts: 197 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 
