@@ -5,7 +5,6 @@
 ## 【GPT-6.3 Astra 游戏合集，🎯 405 条收录 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，覆盖 GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 等模型，全部由对应模型或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
-> 最新一轮按「原作者公开模型声明」整理（games.yaml 每条带 model 字段），访问状态是 2026-12-22 的链接检查快照，不代表逐款试玩结论。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -164,7 +163,7 @@
 - **[Flisk · Opus 5.6游戏筛选页](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — 合集 / 模型筛选｜合集/门户页可访问（未逐项试玩）｜`c21-005`
 
 ---
-## 游戏合集（一）
+## GPT-6.3-Astra 游戏合集（一）
 
 ### 1. [Aftershock（火箭筒拆城市）](https://spawn.co/@mattshumer/aftershock)
 
