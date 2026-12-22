@@ -5540,3 +5540,16 @@
   note: 公开整理者给出Opus5.6 games筛选参数；只计一个合集入口，没有逐项验证每款型号、作者或可玩性。
   author: hexawow
   source: https://x.com/hexawow/status/2135137572406063528
+- id: c21-006
+  collection: 21
+  model: GPT-6.3 Astra
+  title: 深圳模拟器 Online
+  url: https://shenzhen.seanyxie.com/
+  tags:
+  - 3D
+  - 模拟
+  - 多人
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 从深圳湾出发，沿深南大道驾车，接单赚钱或摆摊创业，还能和其他玩家一起探索这座城市。选择「快速登录」会自动创建新账号。
+  author: 江清风一兮

@@ -2,14 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-blue)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## 【GPT-6.3 Astra 游戏合集，🎯 405 条收录 ✅】
+## 【GPT-6.3 Astra 游戏合集，🎯 406 条收录 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，覆盖 GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 等模型，全部由对应模型或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
 > 最新一轮按「原作者公开模型声明」整理（games.yaml 每条带 model 字段），访问状态是 2026-12-22 的链接检查快照，不代表逐款试玩结论。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/游戏-405-green)]()
+[![Games](https://img.shields.io/badge/游戏-406-green)]()
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
 
 <img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集信息图" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
@@ -47,9 +47,9 @@
 
 ## 最近更新
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%E4%B8%AA%E6%96%B0%E5%85%A5%E5%8F%A3-orange)]() [![提示词](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-207%E5%8D%95%E5%85%83-blueviolet)]() [![合集](https://img.shields.io/badge/%E5%90%88%E9%9B%86-21-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-45%E4%B8%AA%E6%96%B0%E5%85%A5%E5%8F%A3-orange)]() [![提示词](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-207%E5%8D%95%E5%85%83-blueviolet)]() [![合集](https://img.shields.io/badge/%E5%90%88%E9%9B%86-21-informational)]()
 
-🆕 12-20~22 新增 44 个入口、10 个指令单元；现共 405 条 / 21 合集 / 207 单元。
+🆕 12-20~22 新增 45 个入口、10 个指令单元。现共 406 条 / 21 合集 / 207 单元。
 
 <details>
 <summary>展开：Release Note 与全部合集明细</summary>
@@ -85,6 +85,7 @@
 
 | 添加日期 | 名称 | 合集 | 标签 |
 |---|---|---|---|
+| 🆕 NEW 2026-12-22 | [深圳模拟器 Online](https://shenzhen.seanyxie.com/)（作者自荐） | 合集二十一 · `c21-006` | 3D / 模拟 / 多人 |
 | 🆕 NEW 2026-12-22 | 44 条新增（Skywake Festival Run、Perigee、CRITTERZ 等） | 合集十九 ~ 合集二十一 | 解谜 / 竞速 / 探索 / 模型对照 |
 | 🆕 2026-12-20 | 43 条新增（Compute Frontier v4.4、Birds Coast 等） | 合集十五 ~ 合集十九 | 探索 / 飞行 / 经营 / 日文 |
 | 🆕 2026-12-18 | 23 条新增（Scrapjaw、Voyage、水浒点将录 等） | 合集十五 ~ 合集十六 | 休闲 / 飞行 / Three.js |
@@ -93,7 +94,15 @@
 | 2026-12-14 | 98 条新增（HOLLOW WAKE 2.0、SHUTO: EDENFALL 等） | 合集三 ~ 合集八 | 独立游戏 / 3D / 探索 / 竞速 / 射击 |
 | 2026-12-13 | 56 款收录（Aftershock、Mossmere、Jozi Rush 等） | 合集一 ~ 合集三 | 休闲 / 3D / 模拟 / 艺术实验 / 射击 |
 
-### 📚 当前所有合集（games.yaml · 21 个合集 / 405 条）
+<details><summary>复制原网址 · 深圳模拟器 Online</summary>
+
+```text
+https://shenzhen.seanyxie.com/
+```
+
+</details>
+
+### 📚 当前所有合集（games.yaml · 21 个合集 / 406 条）
 
 | 合集 | 条数 | id 区间 | 新增日期 | 高频标签 | 标识 |
 |---|---|---|---|---|---|
@@ -117,7 +126,7 @@
 | 合集十八 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 探索 / 飞行 / 3D | — |
 | 合集十九 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | 竞速 / 探索 / 联机 | 🆕 +19 |
 | 合集二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / 竞速 / 日文 | 🆕 NEW |
-| 合集二十一 | 5 | c21-001 ~ c21-005 | 2026-12-22 | 休闲 / 月亮 / 平台跳跃 | 🆕 NEW |
+| 合集二十一 | 6 | c21-001 ~ c21-006 | 2026-12-22 | 休闲 / 月亮 / 平台跳跃 | 🆕 NEW |
 
 > 正文仍只展开合集一 ~ 八；合集九 ~ 二十一已收录于 games.yaml，12-15 起新增条目均未补截图。
 

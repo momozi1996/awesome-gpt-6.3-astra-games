@@ -2,14 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-blue)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## [GPT-6.3 Astra Game Collection — 🎯 405 Entries ✅]
+## [GPT-6.3 Astra Game Collection — 🎯 406 Entries ✅]
 > Continuously collecting the newest browser-playable AI / experimental / indie mini-games across GPT-6.3 Astra, GPT-Ada, Claude Opus 5.6 and comparable models; each entry is labelled with its model.
 > Community-curated and unofficial. We only collect links and short descriptions; no game content is mirrored.
 > The latest round follows authors' public model declarations; every games.yaml entry carries a model field. Access statuses are a 2026-12-22 link-check snapshot, not per-game playtest results.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/Games-405-green)]()
+[![Games](https://img.shields.io/badge/Games-406-green)]()
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra games infographic" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
@@ -50,9 +50,9 @@
 <a id="recent"></a>
 ## Recent Updates
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-45%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
 
-🆕 44 new entries and 10 instruction units added on 12-20~22; now 405 entries / 21 collections / 207 units.
+🆕 45 new entries and 10 instruction units added on 12-20~22. Now 406 entries / 21 collections / 207 units.
 
 <details>
 <summary>Expand: Release Notes and all collection details</summary>
@@ -88,6 +88,7 @@
 
 | Date | Name | Collection | Tags |
 |---|---|---|---|
+| 🆕 NEW 2026-12-22 | [Shenzhen Simulator Online](https://shenzhen.seanyxie.com/) (Author submission) | Collection 21 · `c21-006` | 3D / Simulation / Multiplayer |
 | 🆕 NEW 2026-12-22 | 44 new entries (Skywake Festival Run, Perigee, CRITTERZ, etc.) | Collections 19–21 | Puzzle / Racing / Exploration / Model Comparison |
 | 🆕 2026-12-20 | 43 new entries (Compute Frontier v4.4, Birds Coast, etc.) | Collections 15–19 | Exploration / Flying / Management / Japanese |
 | 🆕 2026-12-18 | 23 new entries (Scrapjaw, Voyage, 水浒点将录, etc.) | Collections 15–16 | Casual / Flying / Three.js |
@@ -96,7 +97,7 @@
 | 2026-12-14 | 98 new entries (HOLLOW WAKE 2.0, SHUTO: EDENFALL, etc.) | Collections 3–8 | Indie Game / 3D / Exploration / Racing / Shooter |
 | 2026-12-13 | 56 entries (Aftershock, Mossmere, Jozi Rush, etc.) | Collections 1–3 | Casual / 3D / Simulation / Art Experiment / Shooter |
 
-### 📚 All Current Collections (`games.yaml` · 21 collections / 405 entries)
+### 📚 All Current Collections (`games.yaml` · 21 collections / 406 entries)
 
 | Collection | Entries | ID range | Added | Top tags | Mark |
 |---|---|---|---|---|---|
@@ -120,7 +121,7 @@
 | Collection 18 | 20 | c18-001 ~ c18-020 | 2026-12-20 | Exploration / Flying / 3D | — |
 | Collection 19 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | Racing / Exploration / Multiplayer | 🆕 +19 |
 | Collection 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | Exploration / Racing / Japanese | 🆕 NEW |
-| Collection 21 | 5 | c21-001 ~ c21-005 | 2026-12-22 | Casual / Moon / Platformer | 🆕 NEW |
+| Collection 21 | 6 | c21-001 ~ c21-006 | 2026-12-22 | Casual / Moon / Platformer | 🆕 NEW |
 
 > The README body still expands Collections 1–8; Collections 9–21 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
 
