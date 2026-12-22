@@ -2,15 +2,15 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-blue)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## 【GPT-6.3 Astra ゲームコレクション、🎯 361 件収録 ✅】
-> ブラウザですぐ遊べる最新の AI / 実験的 / インディーゲームを継続収集。すべて GPT-6.3 Astra または同等モデルが制作に関わっています。
+## 【GPT-6.3 Astra ゲームコレクション、🎯 405 件収録 ✅】
+> ブラウザですぐ遊べる最新の AI / 実験的 / インディーゲームを継続収集。GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 などのモデル別に収録し、各エントリにモデルを明記しています。
 > 本リポジトリはコミュニティによる非公式の整理です。リンクと簡単な紹介のみを収集し、ゲーム本体はミラーしません。
-> 最新ラウンドは「原作者が公開したモデル宣言」に従い、アクセス状態は 2026-12-20 のリンク確認スナップショットであり、全作品を試遊した結果ではありません。
+> 最新ラウンドは「原作者が公開したモデル宣言」に従い（games.yaml の各エントリに model フィールドあり）、アクセス状態は 2026-12-22 のリンク確認スナップショットであり、全作品を試遊した結果ではありません。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/ゲーム-361-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--20-blue)]()
+[![Games](https://img.shields.io/badge/ゲーム-405-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra ゲームコレクション情報図" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -22,6 +22,8 @@
 - [オンラインサイト](#site)
 - [最近の更新](#recent)
 - [公開プロンプト抜粋](#prompts)
+- [GPT-Ada](#ada)
+- [Claude Opus 5.6](#opus)
 - [ゲームコレクション（一）](#c1)
 - [ゲームコレクション（二）](#c2)
 - [ゲームコレクション（三）](#c3)
@@ -48,12 +50,18 @@
 <a id="recent"></a>
 ## 最近の更新
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--20-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-66%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-197%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-19-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
 
-🆕 12-18〜20 に 66 入口・32 指示ユニットを追加。現在 361 件 / 19 コレクション / 197 ユニット。
+🆕 12-20〜22 に 44 入口・10 指示ユニットを追加。現在 405 件 / 21 コレクション / 207 ユニット。
 
 <details>
 <summary>展開：Release Note と全コレクション明細</summary>
+
+### 📢 Release Note · 2026-12-22（12-20 夜、12-21、12-22 の補録）
+
+- 🆕 **GPT-6.3 Astra 確認新規 33 入口**：ゲーム / 遊べるプロトタイプ 28 件 ＋ 関連入口 5 件。累計 367 入口
+- 🆕 **新モデル初収録**：GPT-Ada 2 件（OpenAI リサーチプレビューのダウンロード：CRITTERZ、Bite Size Town）、Claude Opus 5.6 9 件（ゲーム / 遊べるプロトタイプ 7 件 ＋ 関連入口 2 件）
+- 🔥 **公開指示ユニット 10 個追加**：GPT-6.3 Astra 3 個 ＋ GPT-Ada 3 個 ＋ Claude Opus 5.6 4 個。累計 207 ユニット（Astra 200 ＋ Ada 3 ＋ Opus 5.6 4）
 
 ### 📢 Release Note · 2026-12-20（12-19、12-20 の補録）
 
@@ -80,14 +88,15 @@
 
 | 追加日 | 名称 | コレクション | タグ |
 |---|---|---|---|
-| 🆕 NEW 2026-12-20 | 43 件追加（Compute Frontier v4.4、Birds Coast など） | コレクション十五〜十九 | 探索 / 飛行 / 経営 / 日本語 |
+| 🆕 NEW 2026-12-22 | 44 件追加（Skywake Festival Run、Perigee、CRITTERZ など） | コレクション十九〜二十一 | パズル / レース / 探索 / モデル比較 |
+| 🆕 2026-12-20 | 43 件追加（Compute Frontier v4.4、Birds Coast など） | コレクション十五〜十九 | 探索 / 飛行 / 経営 / 日本語 |
 | 🆕 2026-12-18 | 23 件追加（Scrapjaw、Voyage、水浒点将录 など） | コレクション十五〜十六 | カジュアル / 飛行 / Three.js |
 | 2026-12-17 | 80 件補録（Rooftop Rush、Nightline · Coast Drive、Purrsuit など） | コレクション十一〜十五 | 3D / Three.js / レース / 運転 / ボードゲーム |
 | 🔥 HOT 2026-12-15 | 61 件追加（Starglade Astra、Riff Riot、Midtown Mayhem など） | コレクション八〜十一 | MOBA / レース / 3D / パズル / シーン |
 | 2026-12-14 | 98 件追加（HOLLOW WAKE 2.0、SHUTO: EDENFALL など） | コレクション三〜八 | インディーゲーム / 3D / 探索 / レース / シューティング |
 | 2026-12-13 | 56 件収録（Aftershock、Mossmere、Jozi Rush など） | コレクション一〜三 | カジュアル / 3D / シミュレーション / アート実験 / シューティング |
 
-### 📚 現在の全コレクション（`games.yaml` · 19 コレクション / 361 件）
+### 📚 現在の全コレクション（`games.yaml` · 21 コレクション / 405 件）
 
 | コレクション | 件数 | id 範囲 | 追加日 | 高頻度タグ | マーク |
 |---|---|---|---|---|---|
@@ -105,13 +114,15 @@
 | コレクション十二 | 20 | c12-001 ~ c12-020 | 2026-12-17 | ミニゲーム / ボードゲーム / モデル比較 | — |
 | コレクション十三 | 20 | c13-001 ~ c13-020 | 2026-12-17 | 3D / 運転 / ボードゲーム | — |
 | コレクション十四 | 20 | c14-001 ~ c14-020 | 2026-12-17 | Three.js / 3D / 探索 | — |
-| コレクション十五 | 20 | c15-001 ~ c15-020 | 12-17 (15) + 12-18 (5) | 物理 / カジュアル / アクション | 🆕 +5 |
-| コレクション十六 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | 日本語 / マルチプレイ / Three.js | 🆕 NEW |
-| コレクション十七 | 20 | c17-001 ~ c17-020 | 2026-12-20 | 探索 / カジュアル / 日本語 | 🆕 NEW |
-| コレクション十八 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 探索 / 飛行 / 3D | 🆕 NEW |
-| コレクション十九 | 1 | c19-001 ~ c19-001 | 2026-12-20 | 弾幕 / 2.5D / ソースコード | 🆕 NEW |
+| コレクション十五 | 20 | c15-001 ~ c15-020 | 12-17 (15) + 12-18 (5) | 物理 / カジュアル / アクション | — |
+| コレクション十六 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | 日本語 / マルチプレイ / Three.js | — |
+| コレクション十七 | 20 | c17-001 ~ c17-020 | 2026-12-20 | 探索 / カジュアル / 日本語 | — |
+| コレクション十八 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 探索 / 飛行 / 3D | — |
+| コレクション十九 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | レース / 探索 / マルチプレイ | 🆕 +19 |
+| コレクション二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / レース / 日本語 | 🆕 NEW |
+| コレクション二十一 | 5 | c21-001 ~ c21-005 | 2026-12-22 | カジュアル / 月 / プラットフォーマー | 🆕 NEW |
 
-> 本文はコレクション一〜八のみ展開。コレクション九〜十九は `games.yaml` に収録済みで、12-15 以降の追加分にはスクリーンショットを追加していません。
+> 本文はコレクション一〜八のみ展開。コレクション九〜二十一は `games.yaml` に収録済みで、12-15 以降の追加分にはスクリーンショットを追加していません。
 
 </details>
 
@@ -120,7 +131,7 @@
 <a id="prompts"></a>
 ## 公開プロンプト抜粋
 
-> コピー可能な指示ユニットは計 197 個：従来の 165 個（95 + 70）、12-18 に 23 個、12-20 に 9 個追加。1 つの元ポストに複数ラウンドの指示が含まれるため、197 ゲームではありません。以下は 5 件の抜粋で、全文・メタ情報・コピー可能な指示ブロックはプロンプトファイルにあります。
+> コピー可能な指示ユニットは計 207 個：GPT-6.3 Astra 200 個（12-22 に 3 個追加）、GPT-Ada 3 個、Claude Opus 5.6 4 個。1 つの元ポストに複数ラウンドの指示が含まれるため、207 ゲームではありません。以下は 5 件の抜粋で、全文・メタ情報・コピー可能な指示ブロックはプロンプトファイルにあります。
 
 | id | テーマ / ラウンド | プロンプト抜粋 | 言語 | 原文完全性 | 全文 |
 |---|---|---|---|---|---|
@@ -130,7 +141,34 @@
 | p1-037 | 凡人修仙伝 · 虚天鼎の戦い | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 公開原文 | [原文を見る](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | ゴシック桜 · ゲームUI/HUD一式 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 公開原文 | [原文を見る](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[全プロンプトを見る：197 個の指示ユニット、省略なし全文 →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[全プロンプトを見る：207 個の指示ユニット、省略なし全文 →](02-GPT-6.3-Astra-提示词.md)**
+
+---
+
+<a id="ada"></a>
+## GPT-Ada
+
+> 2 件 · 2026-12-22 初収録｜独立モデル専用の記録で、他モデルの帰属は継承しません。公式リサーチプレビューはダウンロード入口（Unreal 制作、約 1.8GB）でブラウザ即時プレイではなく、今回はダウンロード応答ヘッダのみ確認。完全なメタ情報と公開指示は [01-GPT-Ada-游戏链接.md](01-GPT-Ada-游戏链接.md) と [02-GPT-Ada-提示词.md](02-GPT-Ada-提示词.md) を参照。
+
+- **[CRITTERZ（映画世界のリサーチプレビュー）](https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/CRITTERZ-Mac.zip)** — リサーチプレビュー / ダウンロード / Unreal｜ダウンロード応答ヘッダにアクセス可（未ダウンロード・未実行）｜`c20-015`
+- **[Bite Size Town（ホッチキスが街を飲み込む）](https://cdn.openai.com/ctf-cdn/4a172efc-478c-48d4-ba3b-7f69664f7ba0/Bite-Size-Town-Mac.zip)** — リサーチプレビュー / ダウンロード / Unreal｜ダウンロード応答ヘッダにアクセス可（未ダウンロード・未実行）｜`c20-016`
+
+---
+
+<a id="opus"></a>
+## Claude Opus 5.6
+
+> 9 件 · 2026-12-22 初収録｜独立モデル専用の記録で、他モデルの帰属は継承しません。Claude Opus 5.6 のみを収録し、Sonnet 5.6・旧 Opus・Astra 対照版は混入しません。完全なメタ情報と公開指示は [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) と [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md) を参照。
+
+- **[Perigee（月になる）](https://tempura-code.github.io/perigee/)** — 探索 / モデル比較｜ページアクセス可（未プレイ）｜`c20-017`
+- **[Cookie Hunter / Tidebloom](https://quimmedes.github.io/tidebloom/)** — カジュアル / ブラウザ｜ページアクセス可（未プレイ）｜`c20-018`
+- **[Retro 3D Maze（Opus 対照サンプル）](https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/)** — 迷宮 / モデル比較｜ページアクセス可（未プレイ）｜`c20-019`
+- **[Chimera（旧作修復）](https://chimera-game.marcindudek.dev/)** — ガチャ / 旧作修復｜ページアクセス可（未プレイ）｜`c20-020`
+- **[Keep the Moon](https://yellowsunsystems.com/games/keep-the-moon/)** — カジュアル / 月｜ページアクセス可（未プレイ）｜`c21-001`
+- **[Dye Trying（リズムプラットフォーマー・App Store）](https://apps.apple.com/us/app/dye-trying-rhythm-platformer/id6849964677)** — プラットフォーマー / リズム / iOS｜対象外のストアトップへ遷移（対象アプリ未確認・未インストール）｜`c21-002`
+- **[HARROW（SFサバイバルホラー）](https://opengame.io/g/z7fcke5zr5)** — ホラー / WebGPU / Blender｜ページアクセス可（未プレイ）｜`c21-003`
+- **[Skate City（Roblox）](https://roblox.com/games/138935927635820/Skate-City)** — スケートボード / Roblox｜地域により Roblox トップへ遷移（ゲームアクセス未確認）｜`c21-004`
+- **[Flisk · Opus 5.6 ゲーム絞り込みページ](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — コレクション / モデル絞り込み｜コレクション／ポータルページアクセス可（個別プレイ未検証）｜`c21-005`
 
 ---
 

@@ -2,15 +2,15 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-blue)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## [GPT-6.3 Astra Game Collection — 🎯 361 Entries ✅]
-> Continuously collecting the newest browser-playable AI / experimental / indie mini-games, all made with GPT-6.3 Astra or comparable models.
+## [GPT-6.3 Astra Game Collection — 🎯 405 Entries ✅]
+> Continuously collecting the newest browser-playable AI / experimental / indie mini-games across GPT-6.3 Astra, GPT-Ada, Claude Opus 5.6 and comparable models; each entry is labelled with its model.
 > Community-curated and unofficial. We only collect links and short descriptions; no game content is mirrored.
-> The latest round follows authors' public model declarations. Access statuses are a 2026-12-20 link-check snapshot, not per-game playtest results.
+> The latest round follows authors' public model declarations; every games.yaml entry carries a model field. Access statuses are a 2026-12-22 link-check snapshot, not per-game playtest results.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/Games-361-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--20-blue)]()
+[![Games](https://img.shields.io/badge/Games-405-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra games infographic" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -22,6 +22,8 @@
 - [Online Website](#site)
 - [Recent Updates](#recent)
 - [Featured Public Prompts](#prompts)
+- [GPT-Ada](#ada)
+- [Claude Opus 5.6](#opus)
 - [Collection 1](#c1)
 - [Collection 2](#c2)
 - [Collection 3](#c3)
@@ -48,12 +50,18 @@
 <a id="recent"></a>
 ## Recent Updates
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--20-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-66%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-197%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-19-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
 
-🆕 66 new entries and 32 instruction units added on 12-18~20; now 361 entries / 19 collections / 197 units.
+🆕 44 new entries and 10 instruction units added on 12-20~22; now 405 entries / 21 collections / 207 units.
 
 <details>
 <summary>Expand: Release Notes and all collection details</summary>
+
+### 📢 Release Note · 2026-12-22 (backfill for 12-20 evening, 12-21, 12-22)
+
+- 🆕 **33 new confirmed entries for GPT-6.3 Astra**: 28 games / playable prototypes + 5 related entries; 367 confirmed entries in total
+- 🆕 **First collection of new models**: GPT-Ada 2 entries (OpenAI research preview downloads: CRITTERZ, Bite Size Town) and Claude Opus 5.6 9 entries (7 games / playable prototypes + 2 related entries)
+- 🔥 **10 new public instruction units**: GPT-6.3 Astra 3 + GPT-Ada 3 + Claude Opus 5.6 4; 207 units in total (Astra 200 + Ada 3 + Opus 5.6 4)
 
 ### 📢 Release Note · 2026-12-20 (backfill for 12-19, 12-20)
 
@@ -80,14 +88,15 @@
 
 | Date | Name | Collection | Tags |
 |---|---|---|---|
-| 🆕 NEW 2026-12-20 | 43 new entries (Compute Frontier v4.4, Birds Coast, etc.) | Collections 15–19 | Exploration / Flying / Management / Japanese |
+| 🆕 NEW 2026-12-22 | 44 new entries (Skywake Festival Run, Perigee, CRITTERZ, etc.) | Collections 19–21 | Puzzle / Racing / Exploration / Model Comparison |
+| 🆕 2026-12-20 | 43 new entries (Compute Frontier v4.4, Birds Coast, etc.) | Collections 15–19 | Exploration / Flying / Management / Japanese |
 | 🆕 2026-12-18 | 23 new entries (Scrapjaw, Voyage, 水浒点将录, etc.) | Collections 15–16 | Casual / Flying / Three.js |
 | 2026-12-17 | 80 backfilled entries (Rooftop Rush, Nightline · Coast Drive, Purrsuit, etc.) | Collections 11–15 | 3D / Three.js / Racing / Driving / Board Game |
 | 🔥 HOT 2026-12-15 | 61 new entries (Starglade Astra, Riff Riot, Midtown Mayhem, etc.) | Collections 8–11 | MOBA / Racing / 3D / Puzzle / Scene |
 | 2026-12-14 | 98 new entries (HOLLOW WAKE 2.0, SHUTO: EDENFALL, etc.) | Collections 3–8 | Indie Game / 3D / Exploration / Racing / Shooter |
 | 2026-12-13 | 56 entries (Aftershock, Mossmere, Jozi Rush, etc.) | Collections 1–3 | Casual / 3D / Simulation / Art Experiment / Shooter |
 
-### 📚 All Current Collections (`games.yaml` · 19 collections / 361 entries)
+### 📚 All Current Collections (`games.yaml` · 21 collections / 405 entries)
 
 | Collection | Entries | ID range | Added | Top tags | Mark |
 |---|---|---|---|---|---|
@@ -105,13 +114,15 @@
 | Collection 12 | 20 | c12-001 ~ c12-020 | 2026-12-17 | Mini-game / Board Game / Model Comparison | — |
 | Collection 13 | 20 | c13-001 ~ c13-020 | 2026-12-17 | 3D / Driving / Board Game | — |
 | Collection 14 | 20 | c14-001 ~ c14-020 | 2026-12-17 | Three.js / 3D / Exploration | — |
-| Collection 15 | 20 | c15-001 ~ c15-020 | 12-17 (15) + 12-18 (5) | Physics / Casual / Action | 🆕 +5 |
-| Collection 16 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | Japanese / Multiplayer / Three.js | 🆕 NEW |
-| Collection 17 | 20 | c17-001 ~ c17-020 | 2026-12-20 | Exploration / Casual / Japanese | 🆕 NEW |
-| Collection 18 | 20 | c18-001 ~ c18-020 | 2026-12-20 | Exploration / Flying / 3D | 🆕 NEW |
-| Collection 19 | 1 | c19-001 ~ c19-001 | 2026-12-20 | Bullet Hell / 2.5D / Source Code | 🆕 NEW |
+| Collection 15 | 20 | c15-001 ~ c15-020 | 12-17 (15) + 12-18 (5) | Physics / Casual / Action | — |
+| Collection 16 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | Japanese / Multiplayer / Three.js | — |
+| Collection 17 | 20 | c17-001 ~ c17-020 | 2026-12-20 | Exploration / Casual / Japanese | — |
+| Collection 18 | 20 | c18-001 ~ c18-020 | 2026-12-20 | Exploration / Flying / 3D | — |
+| Collection 19 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | Racing / Exploration / Multiplayer | 🆕 +19 |
+| Collection 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | Exploration / Racing / Japanese | 🆕 NEW |
+| Collection 21 | 5 | c21-001 ~ c21-005 | 2026-12-22 | Casual / Moon / Platformer | 🆕 NEW |
 
-> The README body still expands Collections 1–8; Collections 9–19 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
+> The README body still expands Collections 1–8; Collections 9–21 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
 
 </details>
 
@@ -120,7 +131,7 @@
 <a id="prompts"></a>
 ## Featured Public Prompts
 
-> 197 copyable instruction units: the original 165 (95 + 70), plus 23 added on 12-18 and 9 on 12-20. One source may span multiple rounds, so this is not 197 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
+> 207 copyable instruction units: GPT-6.3 Astra 200 (including 3 added on 12-22), GPT-Ada 3, Claude Opus 5.6 4. One source may span multiple rounds, so this is not 207 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
 
 | id | Topic / Round | Prompt excerpt | Language | Completeness | Full text |
 |---|---|---|---|---|---|
@@ -130,7 +141,34 @@
 | p1-037 | A Record of a Mortal's Journey · Xu Tian Ding Battle | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | Gothic Sakura · Game UI & HUD Kit | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[View all prompts: 197 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[View all prompts: 207 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
+
+---
+
+<a id="ada"></a>
+## GPT-Ada
+
+> 2 records · first collected on 2026-12-22 | Model-exclusive records; no cross-model attribution is inherited. Official research previews are download links (built in Unreal, ~1.8 GB), not instant browser play; this round only checked download response headers. Full metadata and public prompts: [01-GPT-Ada-游戏链接.md](01-GPT-Ada-游戏链接.md) and [02-GPT-Ada-提示词.md](02-GPT-Ada-提示词.md).
+
+- **[CRITTERZ (Film-World Research Preview)](https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/CRITTERZ-Mac.zip)** — Research Preview / Download / Unreal｜Download headers accessible (not downloaded/executed)｜`c20-015`
+- **[Bite Size Town (Stapler Devours the City)](https://cdn.openai.com/ctf-cdn/4a172efc-478c-48d4-ba3b-7f69664f7ba0/Bite-Size-Town-Mac.zip)** — Research Preview / Download / Unreal｜Download headers accessible (not downloaded/executed)｜`c20-016`
+
+---
+
+<a id="opus"></a>
+## Claude Opus 5.6
+
+> 9 records · first collected on 2026-12-22 | Model-exclusive records; no cross-model attribution is inherited. Only Claude Opus 5.6 is included — no Sonnet 5.6, older Opus, or Astra comparison builds. Full metadata and public prompts: [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) and [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md).
+
+- **[Perigee (Play as the Moon)](https://tempura-code.github.io/perigee/)** — Exploration / Model Comparison｜Page accessible (not playtested)｜`c20-017`
+- **[Cookie Hunter / Tidebloom](https://quimmedes.github.io/tidebloom/)** — Casual / Browser｜Page accessible (not playtested)｜`c20-018`
+- **[Retro 3D Maze (Opus Comparison Sample)](https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/)** — Maze / Model Comparison｜Page accessible (not playtested)｜`c20-019`
+- **[Chimera (Old-Game Fix)](https://chimera-game.marcindudek.dev/)** — Gacha / Old-game fix｜Page accessible (not playtested)｜`c20-020`
+- **[Keep the Moon](https://yellowsunsystems.com/games/keep-the-moon/)** — Casual / Moon｜Page accessible (not playtested)｜`c21-001`
+- **[Dye Trying (Rhythm Platformer · App Store)](https://apps.apple.com/us/app/dye-trying-rhythm-platformer/id6849964677)** — Platformer / Rhythm / iOS｜Redirects to a store home page, not the target app (app unconfirmed / not installed)｜`c21-002`
+- **[HARROW (Sci-Fi Survival Horror)](https://opengame.io/g/z7fcke5zr5)** — Horror / WebGPU / Blender｜Page accessible (not playtested)｜`c21-003`
+- **[Skate City (Roblox)](https://roblox.com/games/138935927635820/Skate-City)** — Skateboarding / Roblox｜Region-redirects to the Roblox home page (game access unconfirmed)｜`c21-004`
+- **[Flisk · Opus 5.6 Game Filter Page](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — Collection / Model Filter｜Collection/portal page accessible (not playtested item by item)｜`c21-005`
 
 ---
 

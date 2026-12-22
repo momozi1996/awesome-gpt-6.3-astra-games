@@ -1,5 +1,6 @@
 - id: c1-001
   collection: 1
+  model: GPT-6.3 Astra
   title: Aftershock（火箭筒拆城市）
   url: https://spawn.co/@mattshumer/aftershock
   tags:
@@ -13,6 +14,7 @@
   source: https://x.com/mattshumer_/status/2131579748094501333
 - id: c1-002
   collection: 1
+  model: GPT-6.3 Astra
   title: Mossmere（看小村庄自己长大）
   url: https://mossmere.netlify.app
   tags:
@@ -25,6 +27,7 @@
   author: Ethan Mollick
 - id: c1-003
   collection: 1
+  model: GPT-6.3 Astra
   title: OpenShanshui（飞越水墨山水）
   url: https://flowith-ai.github.io/OpenShanshui/examples/web/
   tags:
@@ -38,6 +41,7 @@
   source: https://github.com/flowith-ai/OpenShanshui
 - id: c1-004
   collection: 1
+  model: GPT-6.3 Astra
   title: 'Emberfall: The Hollow Below（像素风动作 RPG）'
   url: https://emberfall-hollow-playtest.openai.chatgpt.site
   tags:
@@ -50,6 +54,7 @@
   author: Thomas Ricouard (@Dimillian)
 - id: c1-005
   collection: 1
+  model: GPT-6.3 Astra
   title: 日式小村庄
   url: https://koharu-village.pages.dev
   tags:
@@ -61,6 +66,7 @@
   note: 漫步日式小村庄的氛围探索
 - id: c1-006
   collection: 1
+  model: GPT-6.3 Astra
   title: FOUNDRY SHIFT（6v6 机器人枪战）
   url: https://foundry-shift.vraserx.chatgpt.site
   tags:
@@ -73,6 +79,7 @@
   author: VraserX
 - id: c1-007
   collection: 1
+  model: GPT-6.3 Astra
   title: Vespers of the Drowned（哥特大教堂魂系 RPG）
   url: https://vespers-requiem.tokengremlin.chatgpt.site
   tags:
@@ -85,6 +92,7 @@
   author: Token Gremlin
 - id: c1-008
   collection: 1
+  model: GPT-6.3 Astra
   title: AI 写的 4KB 小动画
   url: https://demobench.janekm.com
   tags:
@@ -96,6 +104,7 @@
   note: 极小体积的 AI 生成动画演示
 - id: c1-009
   collection: 1
+  model: GPT-6.3 Astra
   title: Whisker Bay（当一只橘猫）
   url: https://play.blcnyy.dev/whisker-bay
   tags:
@@ -109,6 +118,7 @@
   source: https://x.com/BLCNYY/status/2131511491702518091
 - id: c1-010
   collection: 1
+  model: GPT-6.3 Astra
   title: 'Moonpaws: Northern Forest（像素小狼冒险）'
   url: https://moonpaws-northern-forest.alina3am.chatgpt.site
   tags:
@@ -121,6 +131,7 @@
   author: alina3am
 - id: c1-011
   collection: 1
+  model: GPT-6.3 Astra
   title: 找规律卡牌
   url: https://set-game-bay.vercel.app
   tags:
@@ -132,6 +143,7 @@
   note: 经典 SET 找规律卡牌游戏
 - id: c1-012
   collection: 1
+  model: GPT-6.3 Astra
   title: 能转的像素保时捷
   url: https://github.com/danielwh2/sprite-stacking
   tags:
@@ -143,6 +155,7 @@
   note: sprite-stacking 像素堆叠 3D 展示，开源可玩
 - id: c1-013
   collection: 1
+  model: GPT-6.3 Astra
   title: 'BLACK RAIN: Requiem（丧尸围城射击）'
   url: https://blackrain-last-district-7gz.tokengremlin.chatgpt.site
   tags:
@@ -156,6 +169,7 @@
   source: https://x.com/TokenGremlin/status/2131546330287784256
 - id: c1-014
   collection: 1
+  model: GPT-6.3 Astra
   title: 蜘蛛侠画风小镇
   url: https://beyond-the-spiderverse.vercel.app
   tags:
@@ -167,6 +181,7 @@
   note: 蜘蛛侠平行宇宙画风的小镇漫游
 - id: c1-015
   collection: 1
+  model: GPT-6.3 Astra
   title: 扔球砸玻璃
   url: https://play-glasswork-home.notf0208.chatgpt.site
   tags:
@@ -178,6 +193,7 @@
   note: 物理扔球砸碎玻璃的解压小游戏
 - id: c1-016
   collection: 1
+  model: GPT-6.3 Astra
   title: 和过去的自己一起解谜
   url: https://futsalife24-bot.github.io/echo-play/
   tags:
@@ -189,6 +205,7 @@
   note: 与过去自己协作的时间回溯解谜
 - id: c1-017
   collection: 1
+  model: GPT-6.3 Astra
   title: 风吹 4 万片树叶
   url: https://github.com/lovisdotio/living-trees
   tags:
@@ -201,6 +218,7 @@
   author: lovisdotio
 - id: c1-018
   collection: 1
+  model: GPT-6.3 Astra
   title: 飞蛾电台歌剧
   url: https://moth-radio-night-band.fondagate65.chatgpt.site
   tags:
@@ -212,6 +230,7 @@
   note: 飞蛾、电台与歌剧的怪奇氛围实验
 - id: c1-019
   collection: 1
+  model: GPT-6.3 Astra
   title: 激光无人机打蜘蛛
   url: https://railgun-drone-game.vercel.app
   tags:
@@ -223,6 +242,7 @@
   note: 操控激光无人机对抗巨型蜘蛛
 - id: c1-020
   collection: 1
+  model: GPT-6.3 Astra
   title: 当一只鸭子
   url: https://ducksphere.com/game/duck-simulator
   tags:
@@ -234,6 +254,7 @@
   note: 鸭子模拟器
 - id: c2-001
   collection: 2
+  model: GPT-6.3 Astra
   title: Slopwater（开小潜艇探外星海底）
   url: https://games.tslop.org/slopwater/
   tags:
@@ -246,6 +267,7 @@
   author: tslop
 - id: c2-002
   collection: 2
+  model: GPT-6.3 Astra
   title: Sunwind（山谷里骑自行车）
   url: https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site
   tags:
@@ -258,6 +280,7 @@
   author: Token Gremlin
 - id: c2-003
   collection: 2
+  model: GPT-6.3 Astra
   title: 'Afterlight: Piscine des Ormes（逛一座光影泳池）'
   url: https://afterlight-piscine-des-ormes.openai.chatgpt.site
   tags:
@@ -270,6 +293,7 @@
   author: Thomas Ricouard
 - id: c2-004
   collection: 2
+  model: GPT-6.3 Astra
   title: 80 年代街机风打牌
   url: https://truco-argentino-pampa-arcade.firt.chatgpt.site
   tags:
@@ -281,6 +305,7 @@
   note: 阿根廷 Truco 卡牌街机版
 - id: c2-005
   collection: 2
+  model: GPT-6.3 Astra
   title: Métro Paris Simulator（开巴黎地铁）
   url: https://metro-paris-simulator.openai.chatgpt.site
   tags:
@@ -292,6 +317,7 @@
   note: 1:1 巴黎地铁模拟
 - id: c2-006
   collection: 2
+  model: GPT-6.3 Astra
   title: 布宜诺斯艾利斯枪战
   url: https://sudestada.firt.chatgpt.site
   tags:
@@ -303,6 +329,7 @@
   note: 布宜诺斯艾利斯街头的动作射击
 - id: c2-007
   collection: 2
+  model: GPT-6.3 Astra
   title: The Wandering House（开着会走路的房子）
   url: https://patch.gg/blendi/the-wandering-house
   tags:
@@ -315,6 +342,7 @@
   author: blendi
 - id: c2-008
   collection: 2
+  model: GPT-6.3 Astra
   title: 山地速降自行车
   url: https://bike.daracloud.uk
   tags:
@@ -326,6 +354,7 @@
   note: 山地速降骑行
 - id: c2-009
   collection: 2
+  model: GPT-6.3 Astra
   title: Keyboard Skies（在键盘上跑酷）
   url: https://kevintngo.github.io/keyboard-skies/
   tags:
@@ -338,6 +367,7 @@
   author: kevintngo
 - id: c2-010
   collection: 2
+  model: GPT-6.3 Astra
   title: 小机器人飞越光圈
   url: https://astraboy-sky-circuit.vercel.app
   tags:
@@ -349,6 +379,7 @@
   note: 空中光圈竞速
 - id: c2-011
   collection: 2
+  model: GPT-6.3 Astra
   title: 梵高画里开车
   url: https://sepehr071.github.io/sunflower-drive
   tags:
@@ -361,6 +392,7 @@
   author: sepehr071
 - id: c2-012
   collection: 2
+  model: GPT-6.3 Astra
   title: Stillwater Aquarium（养一缸鱼）
   url: https://stillwater-aquarium.vercel.app
   tags:
@@ -372,6 +404,7 @@
   note: 3D 水族箱模拟
 - id: c2-013
   collection: 2
+  model: GPT-6.3 Astra
   title: 云冠谷（骑坐骑找遗失的钟声）
   url: https://ygg.lanshuagent.com
   tags:
@@ -383,6 +416,7 @@
   note: 支持双坐骑的奇幻冒险探索
 - id: c2-014
   collection: 2
+  model: GPT-6.3 Astra
   title: Stay Tuned（后室恐怖）
   url: https://kevintngo.github.io/stay-tuned/
   tags:
@@ -395,6 +429,7 @@
   author: kevintngo
 - id: c2-015
   collection: 2
+  model: GPT-6.3 Astra
   title: Wake Up（跟着一滴水穿越时空）
   url: https://spawn.co/@robot/wake-up
   tags:
@@ -406,6 +441,7 @@
   note: 一滴水的时空之旅
 - id: c2-016
   collection: 2
+  model: GPT-6.3 Astra
   title: 海边便利店
   url: https://bubbbly.com/games/konbini.html
   tags:
@@ -417,6 +453,7 @@
   note: 海边 konbini 经营模拟
 - id: c2-017
   collection: 2
+  model: GPT-6.3 Astra
   title: 海盗船海战
   url: https://blacktide.ododo1981.chatgpt.site
   tags:
@@ -428,6 +465,7 @@
   note: 海盗船海上炮战
 - id: c2-018
   collection: 2
+  model: GPT-6.3 Astra
   title: 会自己演化的小镇
   url: https://admirable-profiterole-8df2f4.netlify.app
   tags:
@@ -439,6 +477,7 @@
   note: 自行演化的奇幻小镇观察
 - id: c2-019
   collection: 2
+  model: GPT-6.3 Astra
   title: Pocket Fleet（端着载具当枪打）
   url: https://aigame.news/zh/games/pocket-fleet
   tags:
@@ -450,6 +489,7 @@
   note: 把载具当武器投掷的休闲射击
 - id: c2-020
   collection: 2
+  model: GPT-6.3 Astra
   title: 开老菲亚特跑山路
   url: https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/
   tags:
@@ -461,6 +501,7 @@
   note: 老菲亚特 Uno 跑巴西山路
 - id: c3-001
   collection: 3
+  model: GPT-6.3 Astra
   title: Jozi Rush（南非出租车大战）
   url: https://jozi-rush-by-thami.thami.chatgpt.site
   tags:
@@ -474,6 +515,7 @@
   source: https://x.com/thami_tsa/status/2131589720597807214
 - id: c3-002
   collection: 3
+  model: GPT-6.3 Astra
   title: Pixtown（手机里的 3000 人活城）
   url: https://pixtown.asfarlab.fun
   tags:
@@ -487,6 +529,7 @@
   source: https://x.com/ashthepeasant/status/2131587217126547506
 - id: c3-003
   collection: 3
+  model: GPT-6.3 Astra
   title: Downtown Stunts（破坏物理试玩场）
   url: https://name-downtown-stunts.finance501456.chatgpt.site
   tags:
@@ -500,6 +543,7 @@
   source: https://x.com/ImagineArt_X/status/2131581983147048972
 - id: c3-004
   collection: 3
+  model: GPT-6.3 Astra
   title: 云海四境
   url: https://lambent-frangollo-b5122a.netlify.app
   tags:
@@ -511,6 +555,7 @@
   note: 云海之上的 3D 意境探索
 - id: c3-005
   collection: 3
+  model: GPT-6.3 Astra
   title: Everything Eater（万物吞噬）
   url: https://everything-eater-3d.stunninglark33.chatgpt.site
   tags:
@@ -522,6 +567,7 @@
   note: 吞噬一切不断变大的 3D 进化玩法
 - id: c3-006
   collection: 3
+  model: GPT-6.3 Astra
   title: 'Frostline: Snow Chase（3D 滑雪竞速）'
   url: https://frostline-snow-chase.iamsonic-huang.chatgpt.site
   tags:
@@ -534,6 +580,7 @@
   author: iamsonic-huang
 - id: c3-007
   collection: 3
+  model: GPT-6.3 Astra
   title: Sunbreak Skate Bay（3D 滑板）
   url: https://sunbreak-skate-bay.toastydish.chatgpt.site
   tags:
@@ -546,6 +593,7 @@
   author: toastydish
 - id: c3-008
   collection: 3
+  model: GPT-6.3 Astra
   title: Duskward（3D 暗黑 Boss 挑战）
   url: https://duskward-3js.vercel.app
   tags:
@@ -557,6 +605,7 @@
   note: 3D 暗黑风格 Boss 挑战
 - id: c3-009
   collection: 3
+  model: GPT-6.3 Astra
   title: 'Gulmarg: Kashmir（3D 漫游克什米尔）'
   url: https://gulmarg-kashmir.netlify.app
   tags:
@@ -568,6 +617,7 @@
   note: 自由漫游 3D 化的克什米尔雪山小镇
 - id: c3-010
   collection: 3
+  model: GPT-6.3 Astra
   title: Ikorodu Garage（拉各斯自由驾驶）
   url: https://ikorodu-garage.pages.dev
   tags:
@@ -579,6 +629,7 @@
   note: 在尼日利亚拉各斯街头自由驾驶的本地化开放世界
 - id: c3-011
   collection: 3
+  model: GPT-6.3 Astra
   title: 花火绘
   url: https://fire.bbshare.cc
   tags:
@@ -590,6 +641,7 @@
   note: 自己画烟花，然后看它在夜空中绽放
 - id: c3-012
   collection: 3
+  model: GPT-6.3 Astra
   title: 'Tidal Coil: Dragon Snake（奇幻贪吃蛇）'
   url: https://aigameshare.com/games/tidal-coil-dragon-snake-game?play=1&mode=fullscreen
   tags:
@@ -601,6 +653,7 @@
   note: 奇幻版贪吃蛇，还能挑战 Boss
 - id: c3-013
   collection: 3
+  model: GPT-6.3 Astra
   title: 'Honeydrop: Idle Pachinko（蜜蜂弹珠）'
   url: https://aigameshare.com/games/honeydrop-idle-pachinko?play=1&mode=fullscreen
   tags:
@@ -612,6 +665,7 @@
   note: 蜜蜂主题的放置弹珠游戏
 - id: c3-014
   collection: 3
+  model: GPT-6.3 Astra
   title: Formula Racer（拉斯维加斯街道赛）
   url: https://formula.mindblown.ai
   tags:
@@ -625,6 +679,7 @@
   source: https://neongamewall.com/game/formula-racer
 - id: c3-015
   collection: 3
+  model: GPT-6.3 Astra
   title: Corvin '56（布达佩斯街垒防守）
   url: https://1956.litbase.hu
   tags:
@@ -638,6 +693,7 @@
   source: https://neongamewall.com/game/corvin-56
 - id: c3-016
   collection: 3
+  model: GPT-6.3 Astra
   title: 'LAST LIGHT: MANHATTAN（曼哈顿日落丧尸）'
   url: https://play-last-light.kumodeckreview.chatgpt.site
   tags:
@@ -651,6 +707,7 @@
   source: https://neongamewall.com/game/last-light-manhattan
 - id: c3-017
   collection: 3
+  model: GPT-6.3 Astra
   title: HOLLOW WAKE 2.0（科幻生存恐怖）
   url: https://hollow-wake.tokengremlin.chatgpt.site/
   tags:
@@ -664,6 +721,7 @@
   source: https://x.com/TokenGremlin/status/2132350678731215344
 - id: c3-018
   collection: 3
+  model: GPT-6.3 Astra
   title: 'SHUTO: EDENFALL（赛博朋克开放世界赛车）'
   url: https://shuto-edenfall.tokengremlin.chatgpt.site/
   tags:
@@ -677,6 +735,7 @@
   source: https://x.com/TokenGremlin/status/2132062028676112460
 - id: c3-019
   collection: 3
+  model: GPT-6.3 Astra
   title: Swing City / 2.5D（蛛丝摆荡）
   url: https://swing.earthtojake.com/
   tags:
@@ -690,6 +749,7 @@
   source: https://x.com/earthtojake/status/2131870709098107222
 - id: c3-020
   collection: 3
+  model: GPT-6.3 Astra
   title: Veyra（骑龙飞越浮岛）
   url: https://games.algobear.ai/veyra
   tags:
@@ -701,6 +761,7 @@
   source: https://x.com/rahilbhansali/status/2132383217286013312
 - id: c4-001
   collection: 4
+  model: GPT-6.3 Astra
   title: Six Shot Sheriff（六枪警长）
   url: https://sixshotsheriff.com/
   tags:
@@ -712,6 +773,7 @@
   source: https://x.com/chongdashu/status/2131715650477584773
 - id: c4-002
   collection: 4
+  model: GPT-6.3 Astra
   title: STRADA · Passo Sera（山海公路驾驶）
   url: https://strada-passo-sera.lexn8.chatgpt.site/
   tags:
@@ -723,6 +785,7 @@
   source: https://x.com/LexnLin/status/2132279413462974506
 - id: c4-003
   collection: 4
+  model: GPT-6.3 Astra
   title: ねこもりアイス（猫咪冰淇淋堆叠）
   url: https://nekomori-ice.pages.dev/
   tags:
@@ -734,6 +797,7 @@
   source: https://x.com/OnwUh12/status/2131655096811622860
 - id: c4-004
   collection: 4
+  model: GPT-6.3 Astra
   title: Starcream（暗能量与中子星探索）
   url: https://starcream.space/
   tags:
@@ -746,6 +810,7 @@
   source: https://x.com/deyvium/status/2132133088125931774
 - id: c4-005
   collection: 4
+  model: GPT-6.3 Astra
   title: Training（足球训练）
   url: https://training-by-jav.vercel.app/
   tags:
@@ -758,6 +823,7 @@
   source: https://x.com/javpixel_art/status/2132270443876778172
 - id: c4-006
   collection: 4
+  model: GPT-6.3 Astra
   title: 暴力摩托风格游戏（下载文件）
   url: https://drive.google.com/file/d/1ZmhVh75Mx_oW9NSODG0d6Bj5HzKjlBca/view?usp=drivesdk
   tags:
@@ -769,6 +835,7 @@
   source: https://x.com/PixelBro_Z/status/2132375104063430673
 - id: c4-007
   collection: 4
+  model: GPT-6.3 Astra
   title: Skytide Abyss（人类与修格斯战斗）
   url: https://skytide-abyss-731.tangguo.chatgpt.site/
   tags:
@@ -781,6 +848,7 @@
   source: https://x.com/1122Tang/status/2132138111086023075
 - id: c4-008
   collection: 4
+  model: GPT-6.3 Astra
   title: Last Escape（死亡的胜利画中求生）
   url: https://last-escape.julianwhatif.chatgpt.site/
   tags:
@@ -793,6 +861,7 @@
   source: https://x.com/julianwhatif/status/2131749934319739329
 - id: c4-009
   collection: 4
+  model: GPT-6.3 Astra
   title: Windup Bay（赛车角色养成）
   url: https://windupbay.vercel.app/
   tags:
@@ -804,6 +873,7 @@
   source: https://x.com/DeryaTR_/status/2131878174145528269
 - id: c4-010
   collection: 4
+  model: GPT-6.3 Astra
   title: Shibuya Afterglow（涩谷雨夜驾驶）
   url: https://sites.uravation.com/shibuya-afterglow
   tags:
@@ -816,6 +886,7 @@
   source: https://x.com/SuguruKun_ai/status/2131953259095204072
 - id: c4-011
   collection: 4
+  model: GPT-6.3 Astra
   title: Doom Temple（古庙跑酷）
   url: https://doom-temple.orlandopedro.chatgpt.site/
   tags:
@@ -827,6 +898,7 @@
   source: https://x.com/orlandopedro/status/2131820877918716030
 - id: c4-012
   collection: 4
+  model: GPT-6.3 Astra
   title: BaroviAstra（D&D巴洛维亚飞行）
   url: https://lazyluigi.github.io/BaroviAstra/
   tags:
@@ -839,6 +911,7 @@
   source: https://x.com/theLazyLuigi/status/2131795643161252294
 - id: c4-013
   collection: 4
+  model: GPT-6.3 Astra
   title: Youpo Noodle Cat（猫咪油泼面）
   url: https://youpo-noodle-cat-396.jadepuppy6.chatgpt.site/
   tags:
@@ -850,6 +923,7 @@
   source: https://x.com/ShiMengKitchen/status/2131971131989196984
 - id: c4-014
   collection: 4
+  model: GPT-6.3 Astra
   title: 长风（机甲飞行）
   url: https://changfeng-guizang.op7418.chatgpt.site/
   tags:
@@ -862,6 +936,7 @@
   source: https://x.com/op7418/status/2132077646934888751
 - id: c4-015
   collection: 4
+  model: GPT-6.3 Astra
   title: Slow Lane（驾驶原型）
   url: https://slowlane-omega.vercel.app/
   tags:
@@ -874,6 +949,7 @@
   source: https://x.com/prasad_pilla/status/2131765295484424657
 - id: c4-016
   collection: 4
+  model: GPT-6.3 Astra
   title: Gali Gali Market（市场模拟）
   url: https://gali-gali-market.vercel.app/
   tags:
@@ -885,6 +961,7 @@
   source: https://x.com/DennisonBertram/status/2131773351743926700
 - id: c4-017
   collection: 4
+  model: GPT-6.3 Astra
   title: Great Tomorrow Astrocade（GTA风格开放世界）
   url: https://www.astrocade.com/games/great-tomorrow-astrocade/01M9JKZ0SJNT9CH3GKP4P0WETY
   tags:
@@ -897,6 +974,7 @@
   source: https://x.com/VibeCreAI/status/2131875000630051148
 - id: c4-018
   collection: 4
+  model: GPT-6.3 Astra
   title: 三体·水滴与大爆炸
   url: https://droplet-cosmos-7k6.magic-stoat-9222.chatgpt.site/
   tags:
@@ -909,6 +987,7 @@
   source: https://x.com/KinGao476942/status/2132136770573849081
 - id: c4-019
   collection: 4
+  model: GPT-6.3 Astra
   title: Bajamar（写实FPS）
   url: https://juanjosc.es/bajamar/Bajamar.html
   tags:
@@ -920,6 +999,7 @@
   source: https://x.com/JuanjoSC/status/2131678778355077358
 - id: c4-020
   collection: 4
+  model: GPT-6.3 Astra
   title: Eclipse Tokyo Afterglow
   url: https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/
   tags:
@@ -931,6 +1011,7 @@
   source: https://x.com/shimao0114/status/2132393786018038029
 - id: c5-001
   collection: 5
+  model: GPT-6.3 Astra
   title: 朧町／Play v121（原创世界探索）
   url: https://play-v121.workspace-999917.chatgpt.site/
   tags:
@@ -942,6 +1023,7 @@
   source: https://x.com/EMPTYgamefoo/status/2131601376056934424
 - id: c5-002
   collection: 5
+  model: GPT-6.3 Astra
   title: Pixel Pop（视觉重做版）
   url: https://pixel-pop.pages.dev/
   tags:
@@ -953,6 +1035,7 @@
   source: https://x.com/forecho/status/2132374972471603281
 - id: c5-003
   collection: 5
+  model: GPT-6.3 Astra
   title: STILL（乡村叙事游戏）
   url: https://cosmintrica.itch.io/still
   tags:
@@ -965,6 +1048,7 @@
   source: https://x.com/cosmintrica/status/2131552730711728204
 - id: c5-004
   collection: 5
+  model: GPT-6.3 Astra
   title: Riftfall（外星入侵）
   url: https://riftfall-pi.vercel.app/
   tags:
@@ -976,6 +1060,7 @@
   source: https://x.com/Lummox_eth/status/2131767529282376074
 - id: c5-005
   collection: 5
+  model: GPT-6.3 Astra
   title: 'Jacob: Threads of Promise（圣经故事）'
   url: https://danielkaplan.itch.io/jacob-threads-of-promise
   tags:
@@ -987,6 +1072,7 @@
   source: https://x.com/DSKBooks/status/2132136169458769973
 - id: c5-006
   collection: 5
+  model: GPT-6.3 Astra
   title: 暴れまわる3D动作游戏
   url: https://web-app-100-site.pages.dev/apps/902/
   tags:
@@ -998,6 +1084,7 @@
   source: https://x.com/apurishimono/status/2132045379659264412
 - id: c5-007
   collection: 5
+  model: GPT-6.3 Astra
   title: Iron Harbor City（城市破坏）
   url: https://iron-harbor-city.notf0208.chatgpt.site/
   tags:
@@ -1009,6 +1096,7 @@
   source: https://x.com/notf/status/2131562506388955328
 - id: c5-008
   collection: 5
+  model: GPT-6.3 Astra
   title: Hyde Street Ball Lab（坡道滚球）
   url: https://hyde-street-ball-lab.notf0208.chatgpt.site/
   tags:
@@ -1022,6 +1110,7 @@
   source: https://x.com/notf/status/2131681866696835389
 - id: c5-009
   collection: 5
+  model: GPT-6.3 Astra
   title: Second Sun
   url: https://second-sun-play.jimalos.chatgpt.site/
   tags:
@@ -1033,6 +1122,7 @@
   source: https://x.com/TawohAwa/status/2131726071565365317
 - id: c5-010
   collection: 5
+  model: GPT-6.3 Astra
   title: Soft Landing（韩文互动原型）
   url: https://soft-landing.xxlog.chatgpt.site/
   tags:
@@ -1046,6 +1136,7 @@
   source: https://x.com/nuruk_log/status/2132020197720523168
 - id: c5-011
   collection: 5
+  model: GPT-6.3 Astra
   title: Vertical Tower（随机层塔楼游戏）
   url: https://vertical-tower-rpn.rpn24.chatgpt.site/
   tags:
@@ -1058,6 +1149,7 @@
   source: https://x.com/rpnickson/status/2131504090370970072
 - id: c5-012
   collection: 5
+  model: GPT-6.3 Astra
   title: Pocket Atlas（国家变台球桌）
   url: https://pocketatlas.vercel.app/play
   tags:
@@ -1069,6 +1161,7 @@
   source: https://x.com/yorkeccak/status/2131731409853370508
 - id: c5-013
   collection: 5
+  model: GPT-6.3 Astra
   title: Oasis 3ditions（3D开放世界体验）
   url: https://3ditions.com/watch/dune-oasis/
   tags:
@@ -1082,6 +1175,7 @@
   source: https://x.com/chetanankola/status/2132068458120847505
 - id: c5-014
   collection: 5
+  model: GPT-6.3 Astra
   title: HolyMolly 3D原型
   url: https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en
   tags:
@@ -1093,6 +1187,7 @@
   source: https://x.com/HolyMolly_AI/status/2131813199985192998
 - id: c5-015
   collection: 5
+  model: GPT-6.3 Astra
   title: 電卓忍者 外伝：双影一閃
   url: https://tttu732.github.io/dennin/Souei3D.html
   tags:
@@ -1105,6 +1200,7 @@
   source: https://x.com/swipaholic2026/status/2132376531901317314
 - id: c5-016
   collection: 5
+  model: GPT-6.3 Astra
   title: Beautiful Lake（湖畔互动）
   url: https://www.spawn.co/@tiger/beautiful-lake
   tags:
@@ -1117,6 +1213,7 @@
   source: https://x.com/TAbrodi/status/2131879741959315526
 - id: c5-017
   collection: 5
+  model: GPT-6.3 Astra
   title: It Takes Two风格协作原型
   url: https://opengame.io/g/yskty5w7im
   tags:
@@ -1128,6 +1225,7 @@
   source: https://x.com/ahmedfahim21_/status/2131739596396400821
 - id: c5-018
   collection: 5
+  model: GPT-6.3 Astra
   title: Rock Bottom Quarry（采石增量游戏）
   url: https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site/
   tags:
@@ -1139,6 +1237,7 @@
   source: https://x.com/PokeBenchTV/status/2131880235645964698
 - id: c5-019
   collection: 5
+  model: GPT-6.3 Astra
   title: Trader Life Studio（交易员生活）
   url: https://trader-life-studio.scalygem256.chatgpt.site/
   tags:
@@ -1150,6 +1249,7 @@
   source: https://x.com/BybitMartin/status/2132387306220777654
 - id: c5-020
   collection: 5
+  model: GPT-6.3 Astra
   title: Kumba（小游戏）
   url: https://kumba.filparty.com
   tags:
@@ -1161,6 +1261,7 @@
   source: https://x.com/jessicanono1/status/2131775385234743472
 - id: c6-001
   collection: 6
+  model: GPT-6.3 Astra
   title: Spanworks（桥梁建造）
   url: https://spanworks.vercel.app/
   tags:
@@ -1172,6 +1273,7 @@
   source: https://x.com/askKlaus/status/2132389998959681544
 - id: c6-002
   collection: 6
+  model: GPT-6.3 Astra
   title: Kowloon Afterimage（九龙城动作）
   url: https://kowloon-afterimage.vercel.app/
   tags:
@@ -1183,6 +1285,7 @@
   source: https://x.com/0xTanlang/status/2131690583085527332
 - id: c6-003
   collection: 6
+  model: GPT-6.3 Astra
   title: Bonbon Rally（糖果赛车）
   url: https://bonbon-rally.vercel.app/
   tags:
@@ -1194,6 +1297,7 @@
   source: https://x.com/0xTanlang/status/2131949235105128635
 - id: c6-004
   collection: 6
+  model: GPT-6.3 Astra
   title: Bonjour High（蒙特利尔滑雪）
   url: https://bonjour-high.vercel.app/
   tags:
@@ -1205,6 +1309,7 @@
   source: https://x.com/KrisLachance/status/2131879754135408709
 - id: c6-005
   collection: 6
+  model: GPT-6.3 Astra
   title: Voidbloom（81座浮岛）
   url: https://alwayspriyesh.github.io/voidbloom/
   tags:
@@ -1217,6 +1322,7 @@
   source: https://x.com/alwayspriyesh/status/2131764510654640587
 - id: c6-006
   collection: 6
+  model: GPT-6.3 Astra
   title: Stellar Prompt（抽卡演出）
   url: https://gigabitgamelab.com/arcade/play/stellar-prompt/
   tags:
@@ -1229,6 +1335,7 @@
   source: https://x.com/gigabit_million/status/2131601732006486331
 - id: c6-007
   collection: 6
+  model: GPT-6.3 Astra
   title: Fastlane Open World Racing
   url: https://tesana.com/game/fastlane-open-world-racing/play
   tags:
@@ -1240,6 +1347,7 @@
   source: https://x.com/Rubzem/status/2131878649125343465
 - id: c6-008
   collection: 6
+  model: GPT-6.3 Astra
   title: Tree Toppers（树冠平台跳跃）
   url: https://tree-toppers.vercel.app/
   tags:
@@ -1251,6 +1359,7 @@
   source: https://x.com/JoshDaws/status/2131888120065069135
 - id: c6-009
   collection: 6
+  model: GPT-6.3 Astra
   title: 小小侦探社
   url: https://kids.zseven.cn/detective/
   tags:
@@ -1262,6 +1371,7 @@
   source: https://x.com/kayshen_xu/status/2131632030350008814
 - id: c6-010
   collection: 6
+  model: GPT-6.3 Astra
   title: 怪兽合唱团
   url: https://kids.zseven.cn/choir/
   tags:
@@ -1273,6 +1383,7 @@
   source: https://x.com/kayshen_xu/status/2131942690866745535
 - id: c6-011
   collection: 6
+  model: GPT-6.3 Astra
   title: Lazy Man（懒人互动游戏）
   url: https://lazy-man.kgy-production.xyz/
   tags:
@@ -1284,6 +1395,7 @@
   source: https://x.com/phil_kgy/status/2131776200079270212
 - id: c6-012
   collection: 6
+  model: GPT-6.3 Astra
   title: GEMs Cave Shooter（洞穴射击）
   url: https://gems-cave-shooter.flourishingseal128.chatgpt.site/
   tags:
@@ -1295,6 +1407,7 @@
   source: https://x.com/DonPudgy/status/2132360189563027528
 - id: c6-013
   collection: 6
+  model: GPT-6.3 Astra
   title: 'Rexblade: Prism Duel（剑战霸王龙）'
   url: https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site/
   tags:
@@ -1306,6 +1419,7 @@
   source: https://x.com/gadi_neelesh/status/2132376770200645834
 - id: c6-014
   collection: 6
+  model: GPT-6.3 Astra
   title: Vesperborn（Warframe风格）
   url: https://vesperborn.vercel.app/
   tags:
@@ -1318,6 +1432,7 @@
   source: https://x.com/Av1dlive/status/2132106300284878972
 - id: c6-015
   collection: 6
+  model: GPT-6.3 Astra
   title: Port Solana（开放世界）
   url: https://rezait00.github.io/port-solana/
   tags:
@@ -1330,6 +1445,7 @@
   source: https://x.com/RezAIT00/status/2132096974149104007
 - id: c6-016
   collection: 6
+  model: GPT-6.3 Astra
   title: Interstellar TARS（星际穿越对接）
   url: https://sepehr071.github.io/interstellar-tars/
   tags:
@@ -1341,6 +1457,7 @@
   source: https://x.com/looper_in_time/status/2132028190524621077
 - id: c6-017
   collection: 6
+  model: GPT-6.3 Astra
   title: Rage Room（解压房间）
   url: https://claude.ai/artifact/9sAWMq5vktAqAa5EVCUaCF
   tags:
@@ -1353,6 +1470,7 @@
   source: https://x.com/Shivs_AI/status/2131777614666981755
 - id: c6-018
   collection: 6
+  model: GPT-6.3 Astra
   title: Volt Rush（竞速）
   url: https://volt-rush-9xc.pages.dev/
   tags:
@@ -1364,6 +1482,7 @@
   source: https://x.com/DistinctLee/status/2131724303699730654
 - id: c6-019
   collection: 6
+  model: GPT-6.3 Astra
   title: 'SKYRIFT: Sky City Racing（空中城市赛车）'
   url: https://www.astrocade.com/games/skyrift-sky-city-racing/01M9MGKR15QHM0BNX8JVHV96E6
   tags:
@@ -1375,6 +1494,7 @@
   source: https://x.com/PlayAstrocade/status/2131795096723206491
 - id: c6-020
   collection: 6
+  model: GPT-6.3 Astra
   title: Heisei Game Castle（平成游戏合集）
   url: https://heisei-game-castle.pages.dev/
   tags:
@@ -1387,6 +1507,7 @@
   source: https://x.com/jigyodebug/status/2131909098488975433
 - id: c7-001
   collection: 7
+  model: GPT-6.3 Astra
   title: 'ABYSSAL: The Last Transmission（水下探索）'
   url: https://abyssal.shwetakaushal.com/
   tags:
@@ -1398,6 +1519,7 @@
   source: https://x.com/shweta__kaushal/status/2132137879363297455
 - id: c7-002
   collection: 7
+  model: GPT-6.3 Astra
   title: Echo Bat（蝙蝠游戏）
   url: https://echo-bat-afterlight.kbanc.chatgpt.site/
   tags:
@@ -1409,6 +1531,7 @@
   source: https://x.com/kamilbanc/status/2131776786098995525
 - id: c7-003
   collection: 7
+  model: GPT-6.3 Astra
   title: Alpenrush（圣加仑GTA风格）
   url: https://agoeldi.com/alpenrush/
   tags:
@@ -1420,6 +1543,7 @@
   source: https://x.com/agoeldi/status/2131809366533865654
 - id: c7-004
   collection: 7
+  model: GPT-6.3 Astra
   title: Akiba Vacuum（吸尽秋叶原）
   url: https://akiba-vacuum.haizai-info.workers.dev
   tags:
@@ -1432,6 +1556,7 @@
   source: https://x.com/haiz_ai/status/2132124044703273370
 - id: c7-005
   collection: 7
+  model: GPT-6.3 Astra
   title: OG Warfare
   url: https://opengame.io/@fate/og-warfare
   tags:
@@ -1444,6 +1569,7 @@
   source: https://x.com/0xRishi/status/2131805386512507293
 - id: c7-006
   collection: 7
+  model: GPT-6.3 Astra
   title: Giantess Arena（巨人破坏多人游戏）
   url: https://arena.gtsfun.com/
   tags:
@@ -1455,6 +1581,7 @@
   source: https://x.com/gtsplayground/status/2131813319468302489
 - id: c7-007
   collection: 7
+  model: GPT-6.3 Astra
   title: Halcyon Reach（开放世界）
   url: https://www.astrocade.com/games/halcyon-reach/01M9MV9Y39CZA95YBFTSRQH3P0
   tags:
@@ -1466,6 +1593,7 @@
   source: https://x.com/PlayAstrocade/status/2131949947163717930
 - id: c7-008
   collection: 7
+  model: GPT-6.3 Astra
   title: Neko Rush（猫咪横版闯关）
   url: https://neko-rush.nuon9951.chatgpt.site/
   tags:
@@ -1477,6 +1605,7 @@
   source: https://x.com/shenghouxuyao/status/2131676496238719338
 - id: c7-009
   collection: 7
+  model: GPT-6.3 Astra
   title: 'Eternity Mart: Night Shift（便利店叙事）'
   url: https://eternity-mart-night-shift.openai.chatgpt.site/
   tags:
@@ -1488,6 +1617,7 @@
   source: https://x.com/angelbrodin/status/2131849794754908369
 - id: c7-010
   collection: 7
+  model: GPT-6.3 Astra
   title: Joyce Pocket Cat（模拟刷推）
   url: https://joyce-pocket-cat.metricflare.chatgpt.site/
   tags:
@@ -1499,6 +1629,7 @@
   source: https://x.com/joyce24beats/status/2132019358495076491
 - id: c7-011
   collection: 7
+  model: GPT-6.3 Astra
   title: Skybound（自由创意游戏）
   url: https://skybound.apps.grok.bot/
   tags:
@@ -1511,6 +1642,7 @@
   source: https://x.com/aGim_asf/status/2131704449731018900
 - id: c7-012
   collection: 7
+  model: GPT-6.3 Astra
   title: Dubai Open World Racing（迪拜赛车）
   url: https://racemycity.com/
   tags:
@@ -1523,6 +1655,7 @@
   source: https://x.com/abhagsain/status/2131659049246581024
 - id: c7-013
   collection: 7
+  model: GPT-6.3 Astra
   title: Kowloon 1989（九龙城恐怖）
   url: https://nailai-ai-dll.github.io/kowloon/
   tags:
@@ -1535,6 +1668,7 @@
   source: https://x.com/VIBEQUIRKLABS/status/2132347918061609036
 - id: c7-014
   collection: 7
+  model: GPT-6.3 Astra
   title: Ashen Pass（类只狼）
   url: https://ashenpass.com/
   tags:
@@ -1546,6 +1680,7 @@
   source: https://x.com/daniel_nguyenx/status/2132135005736579397
 - id: c7-015
   collection: 7
+  model: GPT-6.3 Astra
   title: Emerald Fable（3D塔防）
   url: https://emerald-fable-f7hd.here.now/
   tags:
@@ -1557,6 +1692,7 @@
   source: https://x.com/awe0_io/status/2132098601501507747
 - id: c7-016
   collection: 7
+  model: GPT-6.3 Astra
   title: Paper Snow（纸雪游戏）
   url: https://k2s1.github.io/paper-snow/
   tags:
@@ -1568,6 +1704,7 @@
   source: https://x.com/k2sbhai/status/2131773419624796487
 - id: c7-017
   collection: 7
+  model: GPT-6.3 Astra
   title: SOL（科幻邮差飞行）
   url: https://app.usecrayon.ai/play/sol
   tags:
@@ -1579,6 +1716,7 @@
   source: https://x.com/usecrayon/status/2131821598143566268
 - id: c7-018
   collection: 7
+  model: GPT-6.3 Astra
   title: Asgard Flying Sim（阿斯加德飞行）
   url: https://app.usecrayon.ai/play/asgard-sunwing
   tags:
@@ -1591,6 +1729,7 @@
   source: https://x.com/aniketjart/status/2132272999688737101
 - id: c7-019
   collection: 7
+  model: GPT-6.3 Astra
   title: 渔光群岛（海岛钓鱼）
   url: https://yuguang-islands.pages.dev/
   tags:
@@ -1603,6 +1742,7 @@
   source: https://x.com/Jason23818126/status/2131924566218006818
 - id: c7-020
   collection: 7
+  model: GPT-6.3 Astra
   title: Apex Coast（跑车海岸）
   url: https://rokumongames.com/play/apex-coast
   tags:
@@ -1615,6 +1755,7 @@
   source: https://x.com/Sarut0biSasuke/status/2132138999632343248
 - id: c8-001
   collection: 8
+  model: GPT-6.3 Astra
   title: Solstice Lantern Drift（灯笼漂流）
   url: https://solstice-lantern-drift.multiballer.chatgpt.site/
   tags:
@@ -1628,6 +1769,7 @@
   source: https://x.com/HumblyAlex/status/2132134906192863515
 - id: c8-002
   collection: 8
+  model: GPT-6.3 Astra
   title: Back Door（丧尸竞技场）
   url: https://www.spawn.co/@25th/back-door/play
   tags:
@@ -1640,6 +1782,7 @@
   source: https://x.com/25THPRMR/status/2131526072986460421
 - id: c8-003
   collection: 8
+  model: GPT-6.3 Astra
   title: Paris Metro Driver（另一地铁游戏）
   url: https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen
   tags:
@@ -1651,6 +1794,7 @@
   source: https://x.com/_nilni/status/2131881125442420767
 - id: c8-004
   collection: 8
+  model: GPT-6.3 Astra
   title: 鹈鹕骑自行车
   url: https://tihu.4564hkg7jt.workers.dev
   tags:
@@ -1663,6 +1807,7 @@
   source: https://x.com/nanajiang8888/status/2131520787329020036
 - id: c8-005
   collection: 8
+  model: GPT-6.3 Astra
   title: Pelican Run（鹈鹕逃出实验室）
   url: https://pelicanrun.pages.dev/
   tags:
@@ -1675,6 +1820,7 @@
   source: https://x.com/MacArray/status/2131737379740496167
 - id: c8-006
   collection: 8
+  model: GPT-6.3 Astra
   title: Ravenlight Spire（幻想动作）
   url: https://ravenlight-spire.terese1993.workers.dev
   tags:
@@ -1686,6 +1832,7 @@
   source: https://x.com/R_alilili/status/2131698906891526265
 - id: c8-007
   collection: 8
+  model: GPT-6.3 Astra
   title: Sunbreak GT（逐晴赛车）
   url: https://sunbreak-gt.vercel.app/
   tags:
@@ -1697,6 +1844,7 @@
   source: https://x.com/0xTanlang/status/2131751172973400122
 - id: c8-008
   collection: 8
+  model: GPT-6.3 Astra
   title: Hydro（水模拟）
   url: https://patch.gg/blendi/hydro
   tags:
@@ -1709,6 +1857,7 @@
   source: https://x.com/BlendiByl/status/2131872051397062794
 - id: c8-009
   collection: 8
+  model: GPT-6.3 Astra
   title: Vesper 3D（概念图世界）
   url: https://vesper-3d.vercel.app/
   tags:
@@ -1723,6 +1872,7 @@
   source: https://x.com/tandavas/status/2131685855060512934
 - id: c8-010
   collection: 8
+  model: GPT-6.3 Astra
   title: Jiangwan Last Train（末班车丧尸）
   url: https://jiangwan-last-train.vercel.app/
   tags:
@@ -1735,6 +1885,7 @@
   source: https://x.com/0xTanlang/status/2131767279511805982
 - id: c8-011
   collection: 8
+  model: GPT-6.3 Astra
   title: Pelagos（水下殖民模拟）
   url: https://pelagos.zcw44.com/
   tags:
@@ -1746,6 +1897,7 @@
   source: https://x.com/zwb44/status/2131778634713080109
 - id: c8-012
   collection: 8
+  model: GPT-6.3 Astra
   title: Astra63 3D Worlds（可步行世界）
   url: https://astra63-3d-worlds.midori-tatsuta.workers.dev
   tags:
@@ -1759,6 +1911,7 @@
   source: https://x.com/midori_tatsuta/status/2131616322828288062
 - id: c8-013
   collection: 8
+  model: GPT-6.3 Astra
   title: Shotmaker（街头篮球）
   url: https://three-point-club-shotmaker.vercel.app/
   tags:
@@ -1771,6 +1924,7 @@
   source: https://x.com/DeryaTR_/status/2132218410947756193
 - id: c8-014
   collection: 8
+  model: GPT-6.3 Astra
   title: Apex Court（3D篮球）
   url: https://apex-court.brandontroberts.chatgpt.site/
   tags:
@@ -1783,6 +1937,7 @@
 
 - id: c8-015
   collection: 8
+  model: GPT-6.3 Astra
   title: Starglade Astra（MOBA竞技场）
   url: https://kevintngo.github.io/starglade-astra/
   tags:
@@ -1797,6 +1952,7 @@
 
 - id: c8-016
   collection: 8
+  model: GPT-6.3 Astra
   title: Riff Riot（3D节奏游戏）
   url: https://riff-riot-iota.vercel.app/
   tags:
@@ -1811,6 +1967,7 @@
 
 - id: c8-017
   collection: 8
+  model: GPT-6.3 Astra
   title: The Toy Court（双人同键盘）
   url: https://the-toy-court.pageofzk.chatgpt.site/
   tags:
@@ -1825,6 +1982,7 @@
 
 - id: c8-018
   collection: 8
+  model: GPT-6.3 Astra
   title: Low Sun 3.0（撞车竞速）
   url: https://low-sun-five.vercel.app/
   tags:
@@ -1839,6 +1997,7 @@
 
 - id: c8-019
   collection: 8
+  model: GPT-6.3 Astra
   title: 潮鐘の王国（潮钟王国）
   url: https://plicy.net/GamePlay/244100
   tags:
@@ -1853,6 +2012,7 @@
 
 - id: c8-020
   collection: 8
+  model: GPT-6.3 Astra
   title: Midtown Mayhem（8人城市破坏）
   url: https://ryft.fun/games/mug9nw-midtown-mayhem
   tags:
@@ -1867,6 +2027,7 @@
 
 - id: c9-001
   collection: 9
+  model: GPT-6.3 Astra
   title: Sea Worthy（佛罗里达钓鱼）
   url: https://sea-worthy-marina.moistjewel16.chatgpt.site/
   tags:
@@ -1881,6 +2042,7 @@
 
 - id: c9-002
   collection: 9
+  model: GPT-6.3 Astra
   title: Dead Signal（丧尸射击）
   url: https://deadsignalzombies.com/
   tags:
@@ -1895,6 +2057,7 @@
 
 - id: c9-003
   collection: 9
+  model: GPT-6.3 Astra
   title: 飞檐 IX.1 · 凌江追舟
   url: https://feiyan.chuanhongli800.chatgpt.site/
   tags:
@@ -1909,6 +2072,7 @@
 
 - id: c9-004
   collection: 9
+  model: GPT-6.3 Astra
   title: 'Çanakkale 1915: Son Telgraf'
   url: https://canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site/
   tags:
@@ -1923,6 +2087,7 @@
 
 - id: c9-005
   collection: 9
+  model: GPT-6.3 Astra
   title: OVERSLOP（肉鸽FPS）
   url: https://overslop.nathanschroeder.dev/
   tags:
@@ -1937,6 +2102,7 @@
 
 - id: c9-006
   collection: 9
+  model: GPT-6.3 Astra
   title: Ridgeline（单板滑雪）
   url: https://ridgeline.lol/
   tags:
@@ -1951,6 +2117,7 @@
 
 - id: c9-007
   collection: 9
+  model: GPT-6.3 Astra
   title: Dvaraka（德瓦尔卡城漫游）
   url: https://dvaraka-3d.vercel.app/
   tags:
@@ -1965,6 +2132,7 @@
 
 - id: c9-008
   collection: 9
+  model: GPT-6.3 Astra
   title: Jamsimanyo（地狱通勤）
   url: https://tahooki.com/games/jamsimanyo/
   tags:
@@ -1979,6 +2147,7 @@
 
 - id: c9-009
   collection: 9
+  model: GPT-6.3 Astra
   title: Chronicle of Conquest（4X策略）
   url: https://chronicleofconquest.com/
   tags:
@@ -1993,6 +2162,7 @@
 
 - id: c9-010
   collection: 9
+  model: GPT-6.3 Astra
   title: SUNDIVE（赶末班渡轮）
   url: https://sundive-pulse.silkensardine6.chatgpt.site/play
   tags:
@@ -2007,6 +2177,7 @@
 
 - id: c9-011
   collection: 9
+  model: GPT-6.3 Astra
   title: Parkour with Guns（轨道射击跑酷）
   url: https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros
   tags:
@@ -2021,6 +2192,7 @@
 
 - id: c9-012
   collection: 9
+  model: GPT-6.3 Astra
   title: SKYRIFT（Risk of Rain 2风格）
   url: https://immike.github.io/SKYRIFT/
   tags:
@@ -2035,6 +2207,7 @@
 
 - id: c9-013
   collection: 9
+  model: GPT-6.3 Astra
   title: Astra Vice（浏览器GTA风格）
   url: https://omgaigames.com/g/astra-vice
   tags:
@@ -2049,6 +2222,7 @@
 
 - id: c9-014
   collection: 9
+  model: GPT-6.3 Astra
   title: GTA07（里约多人驾驶）
   url: https://gta07.com/
   tags:
@@ -2063,6 +2237,7 @@
 
 - id: c9-015
   collection: 9
+  model: GPT-6.3 Astra
   title: Miralan / Inkbloom（墨迹战斗）
   url: https://inkbloom.contenthornbill32.chatgpt.site/
   tags:
@@ -2077,6 +2252,7 @@
 
 - id: c9-016
   collection: 9
+  model: GPT-6.3 Astra
   title: Paper Atlas（纸艺兔子）
   url: https://paper-atlas-a-letter-home.andrewwaterworth366.chatgpt.site/
   tags:
@@ -2091,6 +2267,7 @@
 
 - id: c9-017
   collection: 9
+  model: GPT-6.3 Astra
   title: SILK & CHROME（艺伎格斗）
   url: https://silk-and-chrome.auburnclay16.chatgpt.site/
   tags:
@@ -2104,6 +2281,7 @@
 
 - id: c9-018
   collection: 9
+  model: GPT-6.3 Astra
   title: TORQ（设计工作室赛车）
   url: https://lab.37degr.ee/torq
   tags:
@@ -2118,6 +2296,7 @@
 
 - id: c9-019
   collection: 9
+  model: GPT-6.3 Astra
   title: Duskward（浏览器VFX战斗）
   url: https://playduskward.com/
   tags:
@@ -2132,6 +2311,7 @@
 
 - id: c9-020
   collection: 9
+  model: GPT-6.3 Astra
   title: Tu Barrio Street Racing（自选街区）
   url: https://davidhurtadoai.github.io/tu-barrio-street-racing/
   tags:
@@ -2146,6 +2326,7 @@
 
 - id: c10-001
   collection: 10
+  model: GPT-6.3 Astra
   title: Loop Park（儿童编程游戏）
   url: https://nikhilramesh.org/loop-park/
   tags:
@@ -2160,6 +2341,7 @@
 
 - id: c10-002
   collection: 10
+  model: GPT-6.3 Astra
   title: Quarter Mile（直线加速赛）
   url: https://nitzan.games/desktop-games/quarter-mile/index.html
   tags:
@@ -2173,6 +2355,7 @@
 
 - id: c10-003
   collection: 10
+  model: GPT-6.3 Astra
   title: F1 Ameeet（F1赛车）
   url: https://f1.ameeet.dev
   tags:
@@ -2187,6 +2370,7 @@
 
 - id: c10-004
   collection: 10
+  model: GPT-6.3 Astra
   title: APEX · San Francisco 2086
   url: https://sf-f1.vercel.app/
   tags:
@@ -2201,6 +2385,7 @@
 
 - id: c10-005
   collection: 10
+  model: GPT-6.3 Astra
   title: Slipstream · Kestrel Pass
   url: https://slipstream-kestrel-run.jetcoot.chatgpt.site/
   tags:
@@ -2214,6 +2399,7 @@
 
 - id: c10-006
   collection: 10
+  model: GPT-6.3 Astra
   title: 'Tidebound: Sunshard Isles'
   url: https://tidebound-sunshard-isles.tweedychaff128.chatgpt.site/
   tags:
@@ -2228,6 +2414,7 @@
 
 - id: c10-007
   collection: 10
+  model: GPT-6.3 Astra
   title: Free Pairs（配对消除）
   url: https://dock-or-crash.pages.dev/ep87
   tags:
@@ -2241,6 +2428,7 @@
 
 - id: c10-008
   collection: 10
+  model: GPT-6.3 Astra
   title: Jigsaw（拼图）
   url: https://dock-or-crash.pages.dev/ep86
   tags:
@@ -2254,6 +2442,7 @@
 
 - id: c10-009
   collection: 10
+  model: GPT-6.3 Astra
   title: POND PIXELS（作者称数织）
   url: https://dock-or-crash.pages.dev/ep85/
   tags:
@@ -2267,6 +2456,7 @@
 
 - id: c10-010
   collection: 10
+  model: GPT-6.3 Astra
   title: POND WORDS（猜单词）
   url: https://dock-or-crash.pages.dev/ep83/
   tags:
@@ -2280,6 +2470,7 @@
 
 - id: c10-011
   collection: 10
+  model: GPT-6.3 Astra
   title: Wind Archery（风向射箭）
   url: https://dock-or-crash.pages.dev/ep78
   tags:
@@ -2293,6 +2484,7 @@
 
 - id: c10-012
   collection: 10
+  model: GPT-6.3 Astra
   title: Tile Link（连连看）
   url: https://dock-or-crash.pages.dev/ep76
   tags:
@@ -2306,6 +2498,7 @@
 
 - id: c10-013
   collection: 10
+  model: GPT-6.3 Astra
   title: POND BRIDGE（画桥）
   url: https://dock-or-crash.pages.dev/ep72/
   tags:
@@ -2319,6 +2512,7 @@
 
 - id: c10-014
   collection: 10
+  model: GPT-6.3 Astra
   title: POND FLAP（青蛙穿缝）
   url: https://dock-or-crash.pages.dev/ep60/
   tags:
@@ -2332,6 +2526,7 @@
 
 - id: c10-015
   collection: 10
+  model: GPT-6.3 Astra
   title: REWIND（回溯小游戏）
   url: https://playrewind.pages.dev/
   tags:
@@ -2345,6 +2540,7 @@
 
 - id: c10-016
   collection: 10
+  model: GPT-6.3 Astra
   title: El Camino de Brochero（历史冒险）
   url: https://ezefdeil.github.io/el-camino-de-brochero/
   tags:
@@ -2359,6 +2555,7 @@
 
 - id: c10-017
   collection: 10
+  model: GPT-6.3 Astra
   title: Tiger Mountain Flight（滑翔伞）
   url: https://tiger-mountain-flight.zachweezy.chatgpt.site/
   tags:
@@ -2373,6 +2570,7 @@
 
 - id: c10-018
   collection: 10
+  model: GPT-6.3 Astra
   title: Mandato（经营模拟）
   url: https://mandato.g4oscloud.com/?jornada=b
   tags:
@@ -2387,6 +2585,7 @@
 
 - id: c10-019
   collection: 10
+  model: GPT-6.3 Astra
   title: Pocket Mumbai（城市原型）
   url: https://pocketmumbai.online/
   tags:
@@ -2400,6 +2599,7 @@
 
 - id: c10-020
   collection: 10
+  model: GPT-6.3 Astra
   title: 远海 Yuanhai（海洋航行）
   url: https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/
   tags:
@@ -2414,6 +2614,7 @@
 
 - id: c11-001
   collection: 11
+  model: GPT-6.3 Astra
   title: 晴湾泳社（游泳游戏）
   url: https://www.taptap.cn/app/1157284?os=pc
   tags:
@@ -2428,6 +2629,7 @@
 
 - id: c11-002
   collection: 11
+  model: GPT-6.3 Astra
   title: Canyon Overdrive（Dreamcast下载）
   url: https://drive.google.com/drive/folders/1vPyVnAUgoLAS17Ih_oEkLC_45_06Tqz2
   tags:
@@ -2442,6 +2644,7 @@
 
 - id: c11-003
   collection: 11
+  model: GPT-6.3 Astra
   title: Spectral Legion（2v2射击）
   url: https://playspectrallegion.com/
   tags:
@@ -2456,6 +2659,7 @@
 
 - id: c11-004
   collection: 11
+  model: GPT-6.3 Astra
   title: The Arcade（可玩作品集）
   url: https://arcade.dude.work/
   tags:
@@ -2470,6 +2674,7 @@
 
 - id: c11-005
   collection: 11
+  model: GPT-6.3 Astra
   title: 雨后中国南方老街
   url: https://fanhhh1103.github.io/rainy-chinese-alley-3d/
   tags:
@@ -2484,6 +2689,7 @@
 
 - id: c11-006
   collection: 11
+  model: GPT-6.3 Astra
   title: 3D to Pixel Tennis（渲染对照）
   url: https://fanhhh1103.github.io/ai-girls-3d-to-pixel-tennis/
   tags:
@@ -2498,6 +2704,7 @@
 
 - id: c11-007
   collection: 11
+  model: GPT-6.3 Astra
   title: Pinevale Alpine Railway（箱庭小镇）
   url: https://pinevale-alpine-railway.richard-mart-0470.chatgpt.site/
   tags:
@@ -2512,6 +2719,7 @@
 
 - id: c11-008
   collection: 11
+  model: GPT-6.3 Astra
   title: 梅田地下迷宫（导航场景）
   url: https://umeda.zizly.co/
   tags:
@@ -2526,6 +2734,7 @@
 
 - id: c11-009
   collection: 11
+  model: GPT-6.3 Astra
   title: Gimnasia La Plata球场漫游
   url: https://tribunatripera.com/estadio
   tags:
@@ -2540,6 +2749,7 @@
 
 - id: c11-010
   collection: 11
+  model: GPT-6.3 Astra
   title: Nintendo Space World 1996（虚拟展馆）
   url: https://spaceworld.homerow.club/
   tags:
@@ -2554,6 +2764,7 @@
 
 - id: c11-011
   collection: 11
+  model: GPT-6.3 Astra
   title: Bohmerwald Horror Hotel（旅馆场景）
   url: https://u-zastavky-3d.artistictang8.chatgpt.site/
   tags:
@@ -2568,6 +2779,7 @@
 
 - id: c11-012
   collection: 11
+  model: GPT-6.3 Astra
   title: House of the Ninth Bell（无限城漫游）
   url: https://house-of-the-ninth-bell.yashasvi-0427.chatgpt.site/
   tags:
@@ -2582,6 +2794,7 @@
 
 - id: c11-013
   collection: 11
+  model: GPT-6.3 Astra
   title: TT Roadster 8N（3D车辆演示）
   url: https://tt-roadster-8n-3d.fine-elk-8486.chatgpt.site/
   tags:
@@ -2596,6 +2809,7 @@
 
 - id: c11-014
   collection: 11
+  model: GPT-6.3 Astra
   title: Lumen Basin（水模拟）
   url: https://lumen-basin-3d-n7q.workspace-553057.chatgpt.site/
   tags:
@@ -2610,6 +2824,7 @@
 
 - id: c11-015
   collection: 11
+  model: GPT-6.3 Astra
   title: Apartment 20（Friends公寓重建）
   url: https://apartment20.determinedaria8.chatgpt.site/
   tags:
@@ -2625,6 +2840,7 @@
 
 - id: c11-016
   collection: 11
+  model: GPT-6.3 Astra
   title: Rooftop Rush（楼顶跑酷）
   url: https://rooftop-rush-alpha.vercel.app/
   tags:
@@ -2639,6 +2855,7 @@
 
 - id: c11-017
   collection: 11
+  model: GPT-6.3 Astra
   title: Nitro Drift Arena 3D（漂移竞技场）
   url: https://playgama.com/game/74dgvcu5gjdutn?from=playgama-ai
   tags:
@@ -2653,6 +2870,7 @@
 
 - id: c11-018
   collection: 11
+  model: GPT-6.3 Astra
   title: 四望岛 · 四岸观景与海面
   url: https://gicp.fun/s/zpw1jz/
   tags:
@@ -2667,6 +2885,7 @@
 
 - id: c11-019
   collection: 11
+  model: GPT-6.3 Astra
   title: Online Tennis（在线网球）
   url: https://tennis.adorable.run
   tags:
@@ -2681,6 +2900,7 @@
 
 - id: c11-020
   collection: 11
+  model: GPT-6.3 Astra
   title: Finn（剧情游戏）
   url: https://www.samaote.com/game/finn/
   tags:
@@ -2694,6 +2914,7 @@
 
 - id: c12-001
   collection: 12
+  model: GPT-6.3 Astra
   title: WFG · Enter the Dream
   url: https://wfg-astra.tobenot.workers.dev/
   tags:
@@ -2707,6 +2928,7 @@
 
 - id: c12-002
   collection: 12
+  model: GPT-6.3 Astra
   title: 駅前ビラ配り！（车站传单）
   url: https://ekimae-bira.kangaeruinu.workers.dev/play
   tags:
@@ -2721,6 +2943,7 @@
 
 - id: c12-003
   collection: 12
+  model: GPT-6.3 Astra
   title: HUNDRED（100款游戏合集）
   url: https://dock-or-crash.pages.dev/ep100/
   tags:
@@ -2734,6 +2957,7 @@
 
 - id: c12-004
   collection: 12
+  model: GPT-6.3 Astra
   title: Soranagi Post（飞机向船投递）
   url: https://soranagi-post-7ef3.pi-douga.workers.dev/
   tags:
@@ -2748,6 +2972,7 @@
 
 - id: c12-005
   collection: 12
+  model: GPT-6.3 Astra
   title: Kriosity · 7款小游戏合集
   url: https://games.kriosity.in
   tags:
@@ -2761,6 +2986,7 @@
 
 - id: c12-006
   collection: 12
+  model: GPT-6.3 Astra
   title: Coast Rush（海岸竞速）
   url: https://coastrushplay.com/
   tags:
@@ -2774,6 +3000,7 @@
 
 - id: c12-007
   collection: 12
+  model: GPT-6.3 Astra
   title: Mech游戏（FireSilicon）
   url: https://super.firesilicon.com/arena
   tags:
@@ -2787,6 +3014,7 @@
 
 - id: c12-008
   collection: 12
+  model: GPT-6.3 Astra
   title: Astra vs Neon · JS神经网络坦克
   url: https://github.com/bebuu-998/astra-vs-neon-tank-battle
   tags:
@@ -2801,6 +3029,7 @@
 
 - id: c12-009
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Gomoku（池塘五子棋）
   url: https://dock-or-crash.pages.dev/ep96/
   tags:
@@ -2814,6 +3043,7 @@
 
 - id: c12-010
   collection: 12
+  model: GPT-6.3 Astra
   title: 16 Worlds · 淘汰生存模式
   url: https://opengame.io/g/zunpkg3h46?c=12f77e
   tags:
@@ -2828,6 +3058,7 @@
 
 - id: c12-011
   collection: 12
+  model: GPT-6.3 Astra
   title: Dark Agents（逻辑推理）
   url: https://playdarkagents.com/
   tags:
@@ -2841,6 +3072,7 @@
 
 - id: c12-012
   collection: 12
+  model: GPT-6.3 Astra
   title: Afterglow Mumbai（孟买驾驶）
   url: https://yashasvi0427.github.io/afterglow-mumbai/
   tags:
@@ -2855,6 +3087,7 @@
 
 - id: c12-013
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Crossword（每日填字）
   url: https://dock-or-crash.pages.dev/ep88/
   tags:
@@ -2868,6 +3101,7 @@
 
 - id: c12-014
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Memory（记忆配对）
   url: https://dock-or-crash.pages.dev/ep89/
   tags:
@@ -2881,6 +3115,7 @@
 
 - id: c12-015
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Sliding（滑块拼图）
   url: https://dock-or-crash.pages.dev/ep91/
   tags:
@@ -2894,6 +3129,7 @@
 
 - id: c12-016
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Word Search（单词搜索）
   url: https://dock-or-crash.pages.dev/ep92/
   tags:
@@ -2907,6 +3143,7 @@
 
 - id: c12-017
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Hangman（猜词救青蛙）
   url: https://dock-or-crash.pages.dev/ep93/
   tags:
@@ -2920,6 +3157,7 @@
 
 - id: c12-018
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Connect Four（四子连线）
   url: https://dock-or-crash.pages.dev/ep94/
   tags:
@@ -2933,6 +3171,7 @@
 
 - id: c12-019
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Reversi（黑白棋）
   url: https://dock-or-crash.pages.dev/ep95/
   tags:
@@ -2946,6 +3185,7 @@
 
 - id: c12-020
   collection: 12
+  model: GPT-6.3 Astra
   title: Pond Tic-Tac-Toe（扩展井字棋）
   url: https://dock-or-crash.pages.dev/ep97/
   tags:
@@ -2959,6 +3199,7 @@
 
 - id: c13-001
   collection: 13
+  model: GPT-6.3 Astra
   title: Pond Checkers（跳棋）
   url: https://dock-or-crash.pages.dev/ep98/
   tags:
@@ -2972,6 +3213,7 @@
 
 - id: c13-002
   collection: 13
+  model: GPT-6.3 Astra
   title: Pond Dots and Boxes（点格棋）
   url: https://dock-or-crash.pages.dev/ep99/
   tags:
@@ -2985,6 +3227,7 @@
 
 - id: c13-003
   collection: 13
+  model: GPT-6.3 Astra
   title: Nightline · Coast Drive（海岸驾驶）
   url: https://nightline-coast-drive.basicdough1.chatgpt.site/
   tags:
@@ -2999,6 +3242,7 @@
 
 - id: c13-004
   collection: 13
+  model: GPT-6.3 Astra
   title: GiftDrop（圣诞投递·双版本）
   url: https://gift-drop-3nf.pages.dev
   tags:
@@ -3013,6 +3257,7 @@
 
 - id: c13-005
   collection: 13
+  model: GPT-6.3 Astra
   title: Windwing（飞行与魔法战斗）
   url: https://satyaxbt.github.io/play-windwing/
   tags:
@@ -3027,6 +3272,7 @@
 
 - id: c13-006
   collection: 13
+  model: GPT-6.3 Astra
   title: Pinball · Siv3D C++（源码）
   url: https://gist.github.com/Reputeless/b2c3d1df080fdb04a0f8722119da1b1b
   tags:
@@ -3042,6 +3288,7 @@
 
 - id: c13-007
   collection: 13
+  model: GPT-6.3 Astra
   title: Zombie Fire Lane（双臂首领）
   url: https://zombiefirelane.com
   tags:
@@ -3056,6 +3303,7 @@
 
 - id: c13-008
   collection: 13
+  model: GPT-6.3 Astra
   title: Cold Signal（电影感FPS）
   url: https://x3js.com/creations/cold-signal
   tags:
@@ -3070,6 +3318,7 @@
 
 - id: c13-009
   collection: 13
+  model: GPT-6.3 Astra
   title: Liveblocks多人游戏
   url: https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0
   tags:
@@ -3083,6 +3332,7 @@
 
 - id: c13-010
   collection: 13
+  model: GPT-6.3 Astra
   title: Monaco Riviera Time Trial（摩纳哥驾驶）
   url: https://monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site/
   tags:
@@ -3097,6 +3347,7 @@
 
 - id: c13-011
   collection: 13
+  model: GPT-6.3 Astra
   title: Atlas（地球规模开放世界）
   url: https://atlas-by-talkaboutdesign.designhunt.chatgpt.site/
   tags:
@@ -3111,6 +3362,7 @@
 
 - id: c13-012
   collection: 13
+  model: GPT-6.3 Astra
   title: Inhabitats（月面栖息地）
   url: https://inhabitats.solo.engineer/
   tags:
@@ -3125,6 +3377,7 @@
 
 - id: c13-013
   collection: 13
+  model: GPT-6.3 Astra
   title: 余迹07 · 南岸旧城区
   url: https://zingy-medley-nwg6.here.now/
   tags:
@@ -3139,6 +3392,7 @@
 
 - id: c13-014
   collection: 13
+  model: GPT-6.3 Astra
   title: 海隙 · Tidefall（下载目录）
   url: https://github.com/win4r/Tidefall
   tags:
@@ -3153,6 +3407,7 @@
 
 - id: c13-015
   collection: 13
+  model: GPT-6.3 Astra
   title: Rick and Morty（跨维度粉丝游戏）
   url: https://rick-and-morty-game-ten.vercel.app/
   tags:
@@ -3167,6 +3422,7 @@
 
 - id: c13-016
   collection: 13
+  model: GPT-6.3 Astra
   title: Sunbreak（快艇竞速）
   url: https://sunbreak.reinvent-labs.com/
   tags:
@@ -3181,6 +3437,7 @@
 
 - id: c13-017
   collection: 13
+  model: GPT-6.3 Astra
   title: Age of Vibe Coders / Earthworks RTS
   url: https://linuskon.github.io/earthworks-rts/
   tags:
@@ -3194,6 +3451,7 @@
 
 - id: c13-018
   collection: 13
+  model: GPT-6.3 Astra
   title: 长夜回声 / Aftertide（太空探索）
   url: https://aftertide.chuanhongli800.chatgpt.site
   tags:
@@ -3208,6 +3466,7 @@
 
 - id: c13-019
   collection: 13
+  model: GPT-6.3 Astra
   title: Unlucky 25
   url: https://unlucky-25.marlonnik.chatgpt.site
   tags:
@@ -3221,6 +3480,7 @@
 
 - id: c13-020
   collection: 13
+  model: GPT-6.3 Astra
   title: Monsoon（雨夜·手势语音）
   url: https://monsoon.quickcric.online/
   tags:
@@ -3235,6 +3495,7 @@
 
 - id: c14-001
   collection: 14
+  model: GPT-6.3 Astra
   title: Humanoit（游戏角色资产工具）
   url: https://humanoit.dev/
   tags:
@@ -3249,6 +3510,7 @@
 
 - id: c14-002
   collection: 14
+  model: GPT-6.3 Astra
   title: Fortsembly
   url: https://fortsembly.com/
   tags:
@@ -3262,6 +3524,7 @@
 
 - id: c14-003
   collection: 14
+  model: GPT-6.3 Astra
   title: Maximum Suspension（车辆悬挂）
   url: https://www.echohive.ai/experiments/maximum-suspension
   tags:
@@ -3275,6 +3538,7 @@
 
 - id: c14-004
   collection: 14
+  model: GPT-6.3 Astra
   title: Mil Hojas（程序化MOBA）
   url: https://m4ndingo.github.io/games/mil-hojas/
   tags:
@@ -3288,6 +3552,7 @@
 
 - id: c14-005
   collection: 14
+  model: GPT-6.3 Astra
   title: Kathmandu（加德满都驾驶）
   url: https://safa-temp.vercel.app/
   tags:
@@ -3302,6 +3567,7 @@
 
 - id: c14-006
   collection: 14
+  model: GPT-6.3 Astra
   title: Sierra Water（实时河流模拟）
   url: https://patch.gg/rehan/sierra-water
   tags:
@@ -3316,6 +3582,7 @@
 
 - id: c14-007
   collection: 14
+  model: GPT-6.3 Astra
   title: 终电游戏 · 新宿版v3
   url: https://demo.csadvan.com/ai_game3/v3.html
   tags:
@@ -3330,6 +3597,7 @@
 
 - id: c14-008
   collection: 14
+  model: GPT-6.3 Astra
   title: Chroma Burn
   url: https://www.astrocade.com/games/chromaburn/01M9Y1Z9NQK2FEGM5JZ9BDK5Y3
   tags:
@@ -3343,6 +3611,7 @@
 
 - id: c14-009
   collection: 14
+  model: GPT-6.3 Astra
   title: Ashen Bell III（骑龙中世纪RPG）
   url: https://ashen-bell-iii.tokengremlin.chatgpt.site/
   tags:
@@ -3357,6 +3626,7 @@
 
 - id: c14-010
   collection: 14
+  model: GPT-6.3 Astra
   title: Leech Outbreak（俯视生存射击）
   url: https://leechoutbreak.pages.dev/
   tags:
@@ -3371,6 +3641,7 @@
 
 - id: c14-011
   collection: 14
+  model: GPT-6.3 Astra
   title: 'Contested Order: Europe（实时策略）'
   url: https://contested-order-europe.vercel.app/
   tags:
@@ -3385,6 +3656,7 @@
 
 - id: c14-012
   collection: 14
+  model: GPT-6.3 Astra
   title: Puff Hop
   url: https://games.aretebase.com/puffhop/
   tags:
@@ -3398,6 +3670,7 @@
 
 - id: c14-013
   collection: 14
+  model: GPT-6.3 Astra
   title: Tide Engine（无尽跑酷）
   url: https://tideengine.vearah.com
   tags:
@@ -3411,6 +3684,7 @@
 
 - id: c14-014
   collection: 14
+  model: GPT-6.3 Astra
   title: Eat Everything（七岛吞噬）
   url: https://eat-everything-two.vercel.app/
   tags:
@@ -3425,6 +3699,7 @@
 
 - id: c14-015
   collection: 14
+  model: GPT-6.3 Astra
   title: Powderhound（雪地游戏）
   url: https://powderhound.radiantbay2.chatgpt.site
   tags:
@@ -3439,6 +3714,7 @@
 
 - id: c14-016
   collection: 14
+  model: GPT-6.3 Astra
   title: Kestrel Open Skies（蛛丝摆荡）
   url: https://kestrel-open-skies.kestrelstudios.workers.dev/
   tags:
@@ -3453,6 +3729,7 @@
 
 - id: c14-017
   collection: 14
+  model: GPT-6.3 Astra
   title: 鹏城浮仙录（手机操作版）
   url: https://shenzhen-shanhai.juicyfox8.chatgpt.site
   tags:
@@ -3467,6 +3744,7 @@
 
 - id: c14-018
   collection: 14
+  model: GPT-6.3 Astra
   title: Big Whale Hunter（柯基销售经理）
   url: https://big-whale-hunter-deepline.vercel.app/
   tags:
@@ -3480,6 +3758,7 @@
 
 - id: c14-019
   collection: 14
+  model: GPT-6.3 Astra
   title: Aurora Atelier（开放世界赛车）
   url: https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51
   tags:
@@ -3494,6 +3773,7 @@
 
 - id: c14-020
   collection: 14
+  model: GPT-6.3 Astra
   title: 'Kenzu: Neon Colossus'
   url: https://kenzu-neon-colossus.lambdaclass-2364.chatgpt.site/
   tags:
@@ -3508,6 +3788,7 @@
 
 - id: c15-001
   collection: 15
+  model: GPT-6.3 Astra
   title: Exotherm（特效迭代）
   url: https://play.exotherm.app
   tags:
@@ -3522,6 +3803,7 @@
 
 - id: c15-002
   collection: 15
+  model: GPT-6.3 Astra
   title: AFTERBURN（垂直驾驶与推进器）
   url: https://afterburn-gold.vercel.app/
   tags:
@@ -3536,6 +3818,7 @@
 
 - id: c15-003
   collection: 15
+  model: GPT-6.3 Astra
   title: The Lake and the Fish（湖中演化）
   url: https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/
   tags:
@@ -3550,6 +3833,7 @@
 
 - id: c15-004
   collection: 15
+  model: GPT-6.3 Astra
   title: Snow Castle（冰雪城堡）
   url: https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/
   tags:
@@ -3563,6 +3847,7 @@
 
 - id: c15-005
   collection: 15
+  model: GPT-6.3 Astra
   title: Retro War
   url: https://arcade.ronkiehn.dev/retro-war
   tags:
@@ -3576,6 +3861,7 @@
 
 - id: c15-006
   collection: 15
+  model: GPT-6.3 Astra
   title: Driver Larry（Outrun风格竞速）
   url: https://driver-larry.turbolarry.chatgpt.site/
   tags:
@@ -3589,6 +3875,7 @@
 
 - id: c15-007
   collection: 15
+  model: GPT-6.3 Astra
   title: School Run（晨间接送）
   url: https://playschoolrun.com/
   tags:
@@ -3602,6 +3889,7 @@
 
 - id: c15-008
   collection: 15
+  model: GPT-6.3 Astra
   title: 'Tailwake: Motorbike Highway（App Store）'
   url: https://apps.apple.com/us/app/tailwake-motorbike-highway/id6847005663
   tags:
@@ -3616,6 +3904,7 @@
 
 - id: c15-009
   collection: 15
+  model: GPT-6.3 Astra
   title: Christmas Adventure（英语课堂游戏）
   url: https://teachermadeapps.pages.dev/games/christmas-adventure/
   tags:
@@ -3630,6 +3919,7 @@
 
 - id: c15-010
   collection: 15
+  model: GPT-6.3 Astra
   title: Mermaid Lagoon（人鱼泻湖）
   url: https://www.astrocade.com/games/mermaid-lagoon/01MA0AAR5F1BPJF158K6EKBQ9A
   tags:
@@ -3644,6 +3934,7 @@
 
 - id: c15-011
   collection: 15
+  model: GPT-6.3 Astra
   title: Infinite Blade Realm（无限剑域）
   url: https://infinite-blade-realm.artistichutch8.chatgpt.site/
   tags:
@@ -3658,6 +3949,7 @@
 
 - id: c15-012
   collection: 15
+  model: GPT-6.3 Astra
   title: Last Signal（科幻恐怖）
   url: https://www.playdrop.ai/@olivier/last-signal
   tags:
@@ -3672,6 +3964,7 @@
 
 - id: c15-013
   collection: 15
+  model: GPT-6.3 Astra
   title: Tree Lab（树木生长模拟）
   url: https://patch.gg/blendi/tree-lab
   tags:
@@ -3686,6 +3979,7 @@
 
 - id: c15-014
   collection: 15
+  model: GPT-6.3 Astra
   title: Supercell（龙卷风模拟）
   url: https://patch.gg/blendi/supercell
   tags:
@@ -3700,6 +3994,7 @@
 
 - id: c15-015
   collection: 15
+  model: GPT-6.3 Astra
   title: Purrsuit（两分钟摸猫）
   url: https://purrsuit.danieldafoe.com
   tags:
@@ -3714,6 +4009,7 @@
 
 - id: c15-016
   collection: 15
+  model: GPT-6.3 Astra
   title: Scrapjaw（兽人太空射击）
   url: https://scrapjaw.vercel.app/
   tags:
@@ -3728,6 +4024,7 @@
 
 - id: c15-017
   collection: 15
+  model: GPT-6.3 Astra
   title: Voyage（太空探索）
   url: https://voyage-gamma-seven.vercel.app
   tags:
@@ -3742,6 +4039,7 @@
 
 - id: c15-018
   collection: 15
+  model: GPT-6.3 Astra
   title: SaylorRun（比特币曲线跑酷）
   url: https://saylorrun.com/
   tags:
@@ -3755,6 +4053,7 @@
 
 - id: c15-019
   collection: 15
+  model: GPT-6.3 Astra
   title: Flyby（飞行游戏）
   url: https://flyby.rafalofficialyt.chatgpt.site/
   tags:
@@ -3768,6 +4067,7 @@
 
 - id: c15-020
   collection: 15
+  model: GPT-6.3 Astra
   title: Kotoba no Mori（言叶之森）
   url: https://kotoba-no-mori-f7x.itnavi.chatgpt.site/
   tags:
@@ -3781,6 +4081,7 @@
 
 - id: c16-001
   collection: 16
+  model: GPT-6.3 Astra
   title: NOËL DRIVE（银座夜间驾驶）
   url: https://noel-drive.ikarashiasei.workers.dev/
   tags:
@@ -3795,6 +4096,7 @@
 
 - id: c16-002
   collection: 16
+  model: GPT-6.3 Astra
   title: RIPTIDE（动漫风在线动作）
   url: https://youdianse.brisktortoise8.chatgpt.site/
   tags:
@@ -3809,6 +4111,7 @@
 
 - id: c16-003
   collection: 16
+  model: GPT-6.3 Astra
   title: The Last Warmth（丧尸生存）
   url: https://the-last-warmth.vercel.app/
   tags:
@@ -3823,6 +4126,7 @@
 
 - id: c16-004
   collection: 16
+  model: GPT-6.3 Astra
   title: Meshy Island Racing（开放世界赛车）
   url: https://meshy.land/g/mrc-meshy-rally-championship-xpa4bapetyl7
   tags:
@@ -3837,6 +4141,7 @@
 
 - id: c16-005
   collection: 16
+  model: GPT-6.3 Astra
   title: Dead Rush
   url: https://dead-rush.itnavi.chatgpt.site/
   tags:
@@ -3850,6 +4155,7 @@
 
 - id: c16-006
   collection: 16
+  model: GPT-6.3 Astra
   title: Nocturne（1930年代装饰艺术城市）
   url: https://patch.gg/games/blendi/nocturne
   tags:
@@ -3863,6 +4169,7 @@
 
 - id: c16-007
   collection: 16
+  model: GPT-6.3 Astra
   title: Whisperwood Travelers（HD2D像素RPG）
   url: https://whisperwood-travelers.nano-live2d-studio.workers.dev/
   tags:
@@ -3877,6 +4184,7 @@
 
 - id: c16-008
   collection: 16
+  model: GPT-6.3 Astra
   title: Nocturne Ocean（夜间发光海面）
   url: https://nocturne-ocean.tips-hk.workers.dev
   tags:
@@ -3891,6 +4199,7 @@
 
 - id: c16-009
   collection: 16
+  model: GPT-6.3 Astra
   title: NamelessShino · 多模型日文游戏
   url: https://polite-taffy-3b1336.netlify.app
   tags:
@@ -3904,6 +4213,7 @@
 
 - id: c16-010
   collection: 16
+  model: GPT-6.3 Astra
   title: Nightglass · Afterstrike（战斗特效源码）
   url: https://github.com/kevintngo/nightglass-afterstrike
   tags:
@@ -3918,6 +4228,7 @@
 
 - id: c16-011
   collection: 16
+  model: GPT-6.3 Astra
   title: Ravine Express（飞行演出源码）
   url: https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express
   tags:
@@ -3932,6 +4243,7 @@
 
 - id: c16-012
   collection: 16
+  model: GPT-6.3 Astra
   title: Thunder Passage（未上线预告）
   url: https://3ditions.com/notify/thunder-passage/
   tags:
@@ -3946,6 +4258,7 @@
 
 - id: c16-013
   collection: 16
+  model: GPT-6.3 Astra
   title: Bicycle Kicks（4v4街机足球）
   url: https://bicycle-kicks-e179jl.uat.rive.to/
   tags:
@@ -3960,6 +4273,7 @@
 
 - id: c16-014
   collection: 16
+  model: GPT-6.3 Astra
   title: Mazen Zwin · 3D洞穴FPS
   url: https://www.mazenzwin.com/play
   tags:
@@ -3974,6 +4288,7 @@
 
 - id: c16-015
   collection: 16
+  model: GPT-6.3 Astra
   title: Germs（Spore细胞阶段风格）
   url: https://undogames.cz/#game=germs
   tags:
@@ -3988,6 +4303,7 @@
 
 - id: c16-016
   collection: 16
+  model: GPT-6.3 Astra
   title: Sky Dunk
   url: https://zappigames.com/sky-dunk
   tags:
@@ -4001,6 +4317,7 @@
 
 - id: c16-017
   collection: 16
+  model: GPT-6.3 Astra
   title: Imposter Game
   url: https://zappigames.com/imposter-game
   tags:
@@ -4014,6 +4331,7 @@
 
 - id: c16-018
   collection: 16
+  model: GPT-6.3 Astra
   title: 水浒点将录（联机策略页游）
   url: https://shuibo.mianbaoai.com/
   tags:
@@ -4028,6 +4346,7 @@
 
 - id: c16-019
   collection: 16
+  model: GPT-6.3 Astra
   title: Compute Frontier v4.4（算力公司经营）
   url: https://compute-frontier.eggsyzac85545.chatgpt.site/
   tags:
@@ -4041,6 +4360,7 @@
 
 - id: c16-020
   collection: 16
+  model: GPT-6.3 Astra
   title: Bench（维修店经营）
   url: https://bench-gg.netlify.app/
   tags:
@@ -4054,6 +4374,7 @@
 
 - id: c17-001
   collection: 17
+  model: GPT-6.3 Astra
   title: Ward Call（废弃医院探索）
   url: https://xenithone.github.io/unfiled/games/ward-call/
   tags:
@@ -4068,6 +4389,7 @@
 
 - id: c17-002
   collection: 17
+  model: GPT-6.3 Astra
   title: 白汐市（二次元开放世界）
   url: https://baixi-city-17.lwt-980916.chatgpt.site/
   tags:
@@ -4081,6 +4403,7 @@
 
 - id: c17-003
   collection: 17
+  model: GPT-6.3 Astra
   title: Catstack（猫咪堆叠）
   url: https://catstack-justinlll.bonnylemur256.chatgpt.site/
   tags:
@@ -4094,6 +4417,7 @@
 
 - id: c17-004
   collection: 17
+  model: GPT-6.3 Astra
   title: Undead（丧尸回合生存）
   url: https://undead.vishalmenda.com/
   tags:
@@ -4107,6 +4431,7 @@
 
 - id: c17-005
   collection: 17
+  model: GPT-6.3 Astra
   title: Long Way Home · Hooghly（家乡驾驶）
   url: https://long-way-home-hooghly.trueoatmeal256.chatgpt.site/
   tags:
@@ -4120,6 +4445,7 @@
 
 - id: c17-006
   collection: 17
+  model: GPT-6.3 Astra
   title: Pico Arcade（3款小游戏合集）
   url: https://kouemu.github.io/pico-arcade/
   tags:
@@ -4133,6 +4459,7 @@
 
 - id: c17-007
   collection: 17
+  model: GPT-6.3 Astra
   title: 山之时 / Yamanotoki（富士山登山）
   url: https://yamanotoki.jp/?lang=ja&src=x
   tags:
@@ -4146,6 +4473,7 @@
 
 - id: c17-008
   collection: 17
+  model: GPT-6.3 Astra
   title: 日月潭 / Lake（开放世界联机）
   url: https://lake.ryo.lu/
   tags:
@@ -4160,6 +4488,7 @@
 
 - id: c17-009
   collection: 17
+  model: GPT-6.3 Astra
   title: Old London Bridge 1600（旧伦敦桥）
   url: https://old-london-bridge-1600.denis-shiryaev.chatgpt.site/
   tags:
@@ -4173,6 +4502,7 @@
 
 - id: c17-010
   collection: 17
+  model: GPT-6.3 Astra
   title: Chickie Latte
   url: https://chicksmithstudio.com/chickie-latte
   tags:
@@ -4186,6 +4516,7 @@
 
 - id: c17-011
   collection: 17
+  model: GPT-6.3 Astra
   title: Street Dash（街道跑酷）
   url: https://play.vibegamebox.com/demos/street-dash-cab6fb5f/index.html
   tags:
@@ -4199,6 +4530,7 @@
 
 - id: c17-012
   collection: 17
+  model: GPT-6.3 Astra
   title: Graffiti City（涂鸦城市）
   url: https://justplayweb.com/game/graffiti-city/
   tags:
@@ -4212,6 +4544,7 @@
 
 - id: c17-013
   collection: 17
+  model: GPT-6.3 Astra
   title: Alderford ARPG（开发技能/资产工作流）
   url: https://github.com/MengTo/Skills#alderford-game-skills
   tags:
@@ -4226,6 +4559,7 @@
 
 - id: c17-014
   collection: 17
+  model: GPT-6.3 Astra
   title: Circuit Ruins（Astra Worlds项目页）
   url: https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-799e21df5dbf1b515b88f33765f082d23879c6da
   tags:
@@ -4239,6 +4573,7 @@
 
 - id: c17-015
   collection: 17
+  model: GPT-6.3 Astra
   title: Pitch（5v5在线足球）
   url: https://pitch.designhunt.chatgpt.site/
   tags:
@@ -4253,6 +4588,7 @@
 
 - id: c17-016
   collection: 17
+  model: GPT-6.3 Astra
   title: Coinstronauts Moon Run（加密题材游戏）
   url: https://coinstronauts-moon-run.luckycabin11.chatgpt.site/
   tags:
@@ -4267,6 +4603,7 @@
 
 - id: c17-017
   collection: 17
+  model: GPT-6.3 Astra
   title: Snowbound · Frost Ridge（滑雪）
   url: https://snowbound-frost-ridge.andrewandsong401235.chatgpt.site/
   tags:
@@ -4280,6 +4617,7 @@
 
 - id: c17-018
   collection: 17
+  model: GPT-6.3 Astra
   title: Two Seouls（双重首尔）
   url: https://two-seouls.foliyo.workers.dev
   tags:
@@ -4293,6 +4631,7 @@
 
 - id: c17-019
   collection: 17
+  model: GPT-6.3 Astra
   title: Quisqueya（多米尼加历史平台游戏）
   url: https://enzovezzaro.github.io/Quisqueya/
   tags:
@@ -4307,6 +4646,7 @@
 
 - id: c17-020
   collection: 17
+  model: GPT-6.3 Astra
   title: Flaxo · 3D游戏原型
   url: https://dist-gamma-ten-52.vercel.app/
   tags:
@@ -4320,6 +4660,7 @@
 
 - id: c18-001
   collection: 18
+  model: GPT-6.3 Astra
   title: Caldera Residence（可玩世界）
   url: https://caldera-residence.heapedcrest6.chatgpt.site/
   tags:
@@ -4333,6 +4674,7 @@
 
 - id: c18-002
   collection: 18
+  model: GPT-6.3 Astra
   title: Where the Woods Walk（萤火与橡树）
   url: https://where-the-woods-walk.remarkablerat8.chatgpt.site/
   tags:
@@ -4346,6 +4688,7 @@
 
 - id: c18-003
   collection: 18
+  model: GPT-6.3 Astra
   title: 潇湘八景（沿江互动演出）
   url: https://ents1008.github.io/mengxi-eight-views/
   tags:
@@ -4360,6 +4703,7 @@
 
 - id: c18-004
   collection: 18
+  model: GPT-6.3 Astra
   title: Prypiat · Polissia（潜行者风格）
   url: https://prypiat-polissia.branchingsorbet16.chatgpt.site/
   tags:
@@ -4373,6 +4717,7 @@
 
 - id: c18-005
   collection: 18
+  model: GPT-6.3 Astra
   title: Do You Hear（圣诞填字）
   url: https://do-you-hear-crossword.epoch-3293.chatgpt.site/
   tags:
@@ -4386,6 +4731,7 @@
 
 - id: c18-006
   collection: 18
+  model: GPT-6.3 Astra
   title: Tidewing · Riviera（飞行竞速）
   url: https://tidewing-riviera.fullchub28.chatgpt.site/
   tags:
@@ -4399,6 +4745,7 @@
 
 - id: c18-007
   collection: 18
+  model: GPT-6.3 Astra
   title: Dear Shopkeeper（记得你的店员）
   url: https://dear-shopkeeper.purplemile8.chatgpt.site/
   tags:
@@ -4412,6 +4759,7 @@
 
 - id: c18-008
   collection: 18
+  model: GPT-6.3 Astra
   title: U Zastávky · Šumava（酒馆与林地）
   url: https://u-zastavky-sumava.artistictang8.chatgpt.site/
   tags:
@@ -4425,6 +4773,7 @@
 
 - id: c18-009
   collection: 18
+  model: GPT-6.3 Astra
   title: 星星消失之后（粒子网页演出）
   url: https://afterglow-quiet-lights.open-horse-0998.chatgpt.site/
   tags:
@@ -4439,6 +4788,7 @@
 
 - id: c18-010
   collection: 18
+  model: GPT-6.3 Astra
   title: Longjiang Footspa（足浴模拟）
   url: https://longjiang-footspa.abloom-gecko-8329.chatgpt.site/
   tags:
@@ -4452,6 +4802,7 @@
 
 - id: c18-011
   collection: 18
+  model: GPT-6.3 Astra
   title: Aether Vivus（色彩配对）
   url: https://aether-vivus.white-alder-8468.chatgpt.site/
   tags:
@@ -4465,6 +4816,7 @@
 
 - id: c18-012
   collection: 18
+  model: GPT-6.3 Astra
   title: Puruppu Park（HD2D重制）
   url: https://puruppu-park-k27.mutedmacaron10.chatgpt.site/
   tags:
@@ -4478,6 +4830,7 @@
 
 - id: c18-013
   collection: 18
+  model: GPT-6.3 Astra
   title: Theme Park Empire（乐园经营）
   url: https://theme-park-empire.foamyhull8.chatgpt.site/
   tags:
@@ -4491,6 +4844,7 @@
 
 - id: c18-014
   collection: 18
+  model: GPT-6.3 Astra
   title: Sustain（90年代的自己）
   url: https://sustain.q32.chatgpt.site/
   tags:
@@ -4504,6 +4858,7 @@
 
 - id: c18-015
   collection: 18
+  model: GPT-6.3 Astra
   title: Echo Wing · 昨日僚机
   url: https://echo-wing-last-train.nimblehoneydew512.chatgpt.site/
   tags:
@@ -4517,6 +4872,7 @@
 
 - id: c18-016
   collection: 18
+  model: GPT-6.3 Astra
   title: Midnight Sleigh（圣诞雪橇）
   url: https://midnight-sleigh-sk25.glitteringrobin16.chatgpt.site/
   tags:
@@ -4531,6 +4887,7 @@
 
 - id: c18-017
   collection: 18
+  model: GPT-6.3 Astra
   title: Hotlap RB22（风洞工具）
   url: https://hotlap-rb22-wind-tunnel.hutek-1448.chatgpt.site/
   tags:
@@ -4544,6 +4901,7 @@
 
 - id: c18-018
   collection: 18
+  model: GPT-6.3 Astra
   title: Birds Coast（青岛海岸画线落鸟）
   url: https://birds-coast-v6.boxybug8.chatgpt.site/
   tags:
@@ -4558,6 +4916,7 @@
 
 - id: c18-019
   collection: 18
+  model: GPT-6.3 Astra
   title: Highwater（饥饿游戏风格开放世界）
   url: https://highwater-jade.vercel.app/
   tags:
@@ -4572,6 +4931,7 @@
 
 - id: c18-020
   collection: 18
+  model: GPT-6.3 Astra
   title: Runway 26 · F/A-18 Hornet飞行模拟
   url: https://runway-26-hornet.jlo357628.chatgpt.site/
   tags:
@@ -4586,6 +4946,7 @@
 
 - id: c19-001
   collection: 19
+  model: GPT-6.3 Astra
   title: Magic Circle Unicorn（13KB弹幕源码）
   url: https://github.com/Nkent46/magic-circle-unicorn
   tags:
@@ -4597,3 +4958,585 @@
   note: 原作者公开Astra6.3制作声明、完整一句输入及GitHub；入口是源码仓库，不猜写浏览器部署地址。13KB是作者输入约束与说明，未下载运行核验。
   author: 24IMOTARO
   source: https://x.com/24IMOTARO/status/2134230461593633247
+- id: c19-002
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Dan Luu · 自由设计解谜
+  url: https://danluu.com/game/ss/
+  tags:
+  - 解谜
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者让Astra6.3自行决定设计与类型；真实试玩与作者公开声明已取得，未完成谜题通关。
+  author: Dan Luu
+  source: https://x.com/danluu/status/2134802487332991411
+- id: c19-003
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Skywake Festival Run
+  url: https://app.usecrayon.ai/play/skywake-festival-run
+  tags:
+  - 竞速
+  - 联机
+  - Crayon
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3+Crayon+Three.js制作多人竞速；不是Astra独立素材生成。
+  author: Aniket J
+  source: https://x.com/aniketjart/status/2135178522725691413
+- id: c19-004
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Rascal Rush
+  url: https://rascal-rush.hestrny.chatgpt.site/
+  tags:
+  - 竞速
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者声明Astra6.3制作24车手48地图与赛道编辑；数字和联机效果未独立验收。
+  author: Henry Tuwhangai
+  source: https://x.com/Hestrny/status/2134961346475413546
+- id: c19-005
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Make a Game with Astra Simulator
+  url: https://www.meshy.ai/land/g/make-a-game-with-astra-6-3-simulator-fmorfoi2bwzy
+  tags:
+  - 模拟
+  - 讽刺
+  status: HTTP 403（未确认访问）
+  added: '2026-12-22'
+  note: 作者自己制作的Astra做游戏主题讽刺小游戏，预设Prompt是游戏机制，不冒充公开生产输入。
+  author: Raster Rain
+  source: https://x.com/RasterRain/status/2134885911427256824
+- id: c19-006
+  collection: 19
+  model: GPT-6.3 Astra
+  title: The Line · Dusk
+  url: https://the-line-dusk.plum-plume-1878.chatgpt.site/
+  tags:
+  - 探索
+  - 3D
+  status: HTTP 401（未确认访问）
+  added: '2026-12-22'
+  note: 以原作者明确Astra6.3声明和实际链接纳入；具体玩法以落地页核验为准，未试玩。
+  author: Jakob Counts | Creative Strategist
+  source: https://x.com/jakobcounts123/status/2135101428746289556
+- id: c19-007
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Dead Tide · Kasumi Run
+  url: https://dead-tide-kasumi-run.vercel.app/
+  tags:
+  - 动作
+  - 动漫
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作并公开可玩入口，另有技能仓库；不把同帖源码或模板再算新游戏。
+  author: AmirMušić
+  source: https://x.com/AmirMushich/status/2135098699131068844
+- id: c19-008
+  collection: 19
+  model: GPT-6.3 Astra
+  title: BLR Lunch Rush
+  url: https://blrlunchrush.pages.dev/
+  tags:
+  - 休闲
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-22'
+  note: 作者公开型号与网址；未独立核算耗时或品质，项目名按URL及落地页确认。
+  author: Priyal Bansal
+  source: https://x.com/PriyalTweets/status/2135215906355818822
+- id: c19-009
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Ninth Street（流浪猫故事）
+  url: https://www.meshy.ai/3d-games/ninth-street
+  tags:
+  - 猫咪
+  - 叙事
+  - Meshy
+  status: HTTP 403（未确认访问）
+  added: '2026-12-22'
+  note: 作者明确Astra写代码、Meshy生成242模型，两天为作者说法；不得说模型全部由Astra生成。
+  author: Zhanyuan Yao
+  source: https://x.com/Zhanyuan0701/status/2135206273956315645
+- id: c19-010
+  collection: 19
+  model: GPT-6.3 Astra
+  title: AREA WARS（拉各斯街头格斗）
+  url: https://d3fo5z9fxobr63.cloudfront.net/
+  tags:
+  - 格斗
+  - 尼日利亚
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者原帖显示areawars.vercel.app，公开短链实际转到CloudFront；保留原别名，语气/文化品质未试玩核实。
+  author: ELNas
+  source: https://x.com/TefloNNas/status/2135192257653342509
+- id: c19-011
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Misaligned（工厂机器人）
+  url: https://misaligned.eprice18.chatgpt.site/
+  tags:
+  - 动作
+  - 机器人
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者CodexCloud内让Astra6.3做初版后又多次改动，不是纯one-shot。
+  author: Bananasaurus Rex
+  source: https://x.com/Bananasaur_Rex/status/2135190997722153280
+- id: c19-012
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Bird Heights（城市飞鸟）
+  url: https://birdheights.birnimal.net/
+  tags:
+  - 飞行
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者公开AstraWorlds参赛与型号归属，另给楼梯音乐细节；参赛/性能未经后台验证。
+  author: birnimal
+  source: https://x.com/birnimal/status/2135179060930392191
+- id: c19-013
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Windbell Hollow（温馨游戏）
+  url: https://windbellhollow.com/
+  tags:
+  - 温馨
+  - 经营
+  status: HTTP 406（未确认访问）
+  added: '2026-12-22'
+  note: 作者明确七天Astra6.3制作；未通关，不把完美cozy评价当独立结论。
+  author: Robert S
+  source: https://x.com/tr0p/status/2135178045476782188
+- id: c19-014
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Hatch A Zoo（旧作移植）
+  url: https://www.spawn.co/@forge_golem_24/hatch-a-zoo
+  tags:
+  - 经营
+  - 移植
+  status: HTTP 403（未确认访问）
+  added: '2026-12-22'
+  note: 作者把Hytopia旧代码/项目交给Astra6.3，一天移植到Spawn；不能当作从零原创。
+  author: AI Developer
+  source: https://x.com/AIOnlyDeveloper/status/2135162768236126469
+- id: c19-015
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Moonwake（扮演小船）
+  url: https://tempura-code.github.io/moonwake/
+  tags:
+  - 探索
+  - 模型对照
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 同作者同Prompt对照，明确Moonwake是Astra版、Perigee是Opus版，不跨URL继承模型。
+  author: Xdontbanme
+  source: https://x.com/iwueysixbsbxmjs/status/2135162313712005286
+- id: c19-016
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Tesla多人竞速入口
+  url: https://tes.games/
+  tags:
+  - 竞速
+  - 车载浏览器
+  status: 合集/门户页可访问（未逐项试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作，入口落地为Tesla游戏门户，按合集/项目入口计数；没有车机或多人测试，不把门户自动当游戏客户端。
+  author: Leon
+  source: https://x.com/leonschwanitz/status/2135154163881214247
+- id: c19-017
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Sayan Pass（计时赛）
+  url: https://sayan-pass.beadedounce7.chatgpt.site/
+  tags:
+  - 竞速
+  - Three.js
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3+Three.js并给39.3秒成绩，提醒未优化手机；本轮不验证成绩。
+  author: EgorBo
+  source: https://x.com/EgorBo/status/2134995686857023664
+- id: c19-018
+  collection: 19
+  model: GPT-6.3 Astra
+  title: 星夜旅人 · 三星堆第一章
+  url: https://rloyd.github.io/starry-traveler/
+  tags:
+  - RPG
+  - Godot
+  - Blender
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 原作者参考Re7_AI的HD2D实现，用GPT6.3Astra开发回合RPG，Godot+Blender+ImageGen+Python；参考项目非原创素材，不说Astra独立图像输出。
+  author: 电烙铁大师兄
+  source: https://x.com/stellaeai099/status/2135174622907887889
+- id: c19-019
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Mochi Orb · 微星团子
+  url: https://mochi-orb.pages.dev/
+  tags:
+  - 温馨
+  - 音乐
+  - 交互
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作并参赛，45只团子和PNG藏演出为作者说明，未独立验证保存机制。
+  author: cutepanda
+  source: https://x.com/cutepanda/status/2135043209059574182
+- id: c19-020
+  collection: 19
+  model: GPT-6.3 Astra
+  title: Vértice Racing
+  url: https://vertice-racing-breno.eagerowlet24.chatgpt.site/
+  tags:
+  - 竞速
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确让GPT6.3Astra制作写实赛车，漂亮/真实是作者评价，不是本轮质量验收。
+  author: Breno
+  source: https://x.com/brenocooler98/status/2135145754343711134
+- id: c20-001
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Classic Mini Mk3（拆解与竞速）
+  url: https://classic-mini-mk3.axialmarmot8.chatgpt.site/
+  tags:
+  - 汽车
+  - 拆解
+  - 竞速
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者以自己车辆为主题，Astra6.3制作，Explore与逐螺栓维修和赛道驾驶来自原帖；未机械准确性审计。
+  author: Ryan
+  source: https://x.com/ryan13mt/status/2135116880473989493
+- id: c20-002
+  collection: 20
+  model: GPT-6.3 Astra
+  title: A Little Christmas in Köln
+  url: https://sternenschnee-wintermarkt.gr-shin5.chatgpt.site/
+  tags:
+  - 探索
+  - 圣诞
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作，可走进科隆雪景球；按探索场景而非完整游戏循环计数。
+  author: GrShin5
+  source: https://x.com/GrShin5/status/2135081169775686129
+- id: c20-003
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Inline Four DOHC（车辆引擎演示）
+  url: https://inline-four-dohc.knitjam4.chatgpt.site/
+  tags:
+  - 车辆资产
+  - 工程可视化
+  status: 相关演示页可访问（非完整游戏）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作的汽车工程演示，相关车辆资产展示，不计可玩游戏。
+  author: yash
+  source: https://x.com/yashrajavi/status/2135071964108931500
+- id: c20-004
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Rainline ∞ Gundeck
+  url: https://gundeck.quietmesa8192.chatgpt.site/
+  tags:
+  - 射击
+  - 无尽
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3实现的360度瞄准/六管加特林游戏，规则与演出未独立验收。
+  author: エリュシオン
+  source: https://x.com/ruutaq/status/2135039148054774037
+- id: c20-005
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Mosswood · 苔藓森林
+  url: https://mosswood.bronzygleam128.chatgpt.site/
+  tags:
+  - 温馨
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作可玩森林，叶舟送信和种花来自作者公开描述；未跨天测试。
+  author: Hinata_moon
+  source: https://x.com/Hinatatsuki_/status/2135026176506871997
+- id: c20-006
+  collection: 20
+  model: GPT-6.3 Astra
+  title: 'MicroDuck: The Last Pollinator'
+  url: https://microduck.ribbedglove1024.chatgpt.site/
+  tags:
+  - 开放世界
+  - 探索
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3Worlds参赛的3D浏览器游戏；不把参赛当官方质量或实际运行确认。
+  author: Anantha Subramanya
+  source: https://x.com/asub927/status/2134876932911305030
+- id: c20-007
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Sillage Snowboard
+  url: https://sillage-snowboard.beadedgranola32.chatgpt.site/
+  tags:
+  - 滑雪
+  - 竞速
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确GPT6.3AstraCodex制作，31.4秒与906km/h是作者/机器人测试自述，未独立验证真实物理。
+  author: glenn
+  source: https://x.com/nelgossem_/status/2134868072271921337
+- id: c20-008
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Ecos de Orth（深渊冒险）
+  url: https://jugar-ecos-de-orth.alonc-4103.chatgpt.site/
+  tags:
+  - 冒险
+  - 解谜
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确GPT6.3Astra制作，Made in Abyss风格参考，首次项目不完美；不是官方IP产品。
+  author: Jeffs
+  source: https://x.com/jeffstrav/status/2134837542356926804
+- id: c20-009
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Meniscus · 水滴成长模拟
+  url: https://meniscus-morning-drop-k7m4.admirabledove34.chatgpt.site/
+  tags:
+  - 模拟
+  - 水体
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3制作，操控0.1mm窗上水滴成长到坠落，iPhone支持未独立验证。
+  author: Slid
+  source: https://x.com/STBLCN/status/2134759582899597513
+- id: c20-010
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Cherry Blossom Hollow
+  url: https://cherry-blossom-hollow.icyleopard1.chatgpt.site/
+  tags:
+  - 探索
+  - 原型
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Astra6.3周末原型且存在一致性问题，按探索场景不当完整游戏。
+  author: Maeva
+  source: https://x.com/mahina_/status/2134732996590834041
+- id: c20-011
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Skybreak（浮空城与悬浮板）
+  url: https://skybreak.merryfancy33.chatgpt.site/
+  tags:
+  - 探索
+  - C++
+  - 演出
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者既说30秒动画又说可玩3D世界；按相关探索场景保守分类，不把视频成品当完整游戏。
+  author: Rahul Dahre
+  source: https://x.com/RahulDahre/status/2134696101718712524
+- id: c20-012
+  collection: 20
+  model: GPT-6.3 Astra
+  title: Midnight · 深夜送迎
+  url: https://simutopia-midnight-taxi-726.moltencorn2048.chatgpt.site/
+  tags:
+  - 恐怖
+  - 驾驶
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确GPT6.3Astra制作深夜出租车恐怖游戏，6结局为作者说明，未全部通关。
+  author: わたぬきちゃん
+  source: https://x.com/watanuki2021/status/2134602265914958046
+- id: c20-013
+  collection: 20
+  model: GPT-6.3 Astra
+  title: AEONBREAK（地球历史弹球）
+  url: https://aeonbreak.valid-mango-4309.chatgpt.site/
+  tags:
+  - 街机
+  - 历史假设
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确GPT6.3Astra制作，以球拍和球构想其他地球历史；虚构恐龙/章鱼文明非历史事实。
+  author: steffen
+  source: https://x.com/pxstudiogg/status/2135023857731833946
+- id: c20-014
+  collection: 20
+  model: GPT-6.3 Astra
+  title: 雾隐山门（Roguelike动作）
+  url: https://wuyin-shanmen.op7418.chatgpt.site/
+  tags:
+  - Roguelike
+  - 武侠
+  - Three.js
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 归藏本人明确Astra6.3持续模式37小时/20亿token，之前Fable5.2项目的游戏化改造；108组合/27地图等为作者说明，不独立验证，也不说从零单模型原创。
+  author: 歸藏(guizang.ai)
+  source: https://x.com/op7418/status/2134840940666003521
+- id: c20-015
+  collection: 20
+  model: GPT-Ada
+  title: CRITTERZ（电影世界研究预览）
+  url: https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/CRITTERZ-Mac.zip
+  tags:
+  - 研究预览
+  - 下载
+  - Unreal
+  status: 下载响应头可访问（未下载/执行）
+  added: '2026-12-22'
+  note: 官方与Native Foreign/Amersia合作，输入电影片段和概念图，用GPT-Ada在Unreal中实现角色/环境/任务；研究预览约1.8GB，不保证所有设备运行。本轮只核验下载链接，未下载或执行。 两平台是同一作品，计一个作品入口。
+  author: OpenAI（制作方）
+  source: https://x.com/OpenAI/status/2135014459173445999
+- id: c20-016
+  collection: 20
+  model: GPT-Ada
+  title: Bite Size Town（订书机吞噬城市）
+  url: https://cdn.openai.com/ctf-cdn/4a172efc-478c-48d4-ba3b-7f69664f7ba0/Bite-Size-Town-Mac.zip
+  tags:
+  - 研究预览
+  - 下载
+  - Unreal
+  status: 下载响应头可访问（未下载/执行）
+  added: '2026-12-22'
+  note: 官方使用GPT-Ada+Unreal5.9迭代原型；概念图来自ChatGPTImages2.6，木鸭破坏属于资产工作流。研究预览，Windows11/macOS14+为官方预期，未安装/试玩。 两平台是同一作品，计一个作品入口。
+  author: OpenAI（制作方）
+  source: https://x.com/OpenAI/status/2135014459173445999
+- id: c20-017
+  collection: 20
+  model: Claude Opus 5.6
+  title: Perigee（扮演月亮）
+  url: https://tempura-code.github.io/perigee/
+  tags:
+  - 探索
+  - 模型对照
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确这是ClaudeOpus5.6版本；Astra的Moonwake单独归档，两版共享公开Prompt但不同游戏URL。
+  author: Xdontbanme
+  source: https://x.com/iwueysixbsbxmjs/status/2135162313712005286
+- id: c20-018
+  collection: 20
+  model: Claude Opus 5.6
+  title: Cookie Hunter / Tidebloom
+  url: https://quimmedes.github.io/tidebloom/
+  tags:
+  - 休闲
+  - 浏览器
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者声明Opus5.6与纯JS制作，标题与URL不同按落地核验；First complete仅作者宣传，不独立确认首发。
+  author: Ark
+  source: https://x.com/quimedesu/status/2135150686715465897
+- id: c20-019
+  collection: 20
+  model: Claude Opus 5.6
+  title: Retro 3D Maze（Opus对照样本）
+  url: https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/
+  tags:
+  - 迷宫
+  - 模型对照
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 发布方明确Opus5.6对照Astra；此URL标明Opus版本，不把该地址计入Astra。
+  author: GameSlop
+  source: https://x.com/TheGameSlop/status/2135123322694512871
+- id: c20-020
+  collection: 20
+  model: Claude Opus 5.6
+  title: Chimera（旧作修复）
+  url: https://chimera-game.marcindudek.dev/
+  tags:
+  - 抽卡
+  - 旧作修复
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Opus5.6修复此前Opus4.8作品；只证明参与修复，不能说整个游戏由5.6从零生成。
+  author: Marcin Dudek | WordPress speed + AI
+  source: https://x.com/MythThrazz/status/2135157555840106696
+- id: c21-001
+  collection: 21
+  model: Claude Opus 5.6
+  title: Keep the Moon
+  url: https://yellowsunsystems.com/games/keep-the-moon/
+  tags:
+  - 休闲
+  - 月亮
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: 作者明确Opus5.6聊天界面数分钟制作；流畅性与制作时间为作者说法。
+  author: Roland Fernandez
+  source: https://x.com/rolandalong/status/2135176949358272789
+- id: c21-002
+  collection: 21
+  model: Claude Opus 5.6
+  title: Dye Trying（节奏平台·App Store）
+  url: https://apps.apple.com/us/app/dye-trying-rhythm-platformer/id6849964677
+  tags:
+  - 平台跳跃
+  - 节奏
+  - iOS
+  status: 跳转到非目标商店首页（未确认目标App/未安装）
+  added: '2026-12-22'
+  note: 原作者说Opus5.6一Prompt制作并上架；这里是商店链接，本轮请求跳到通用Today页，未确认目标App上架，未安装或验证审核过程。
+  author: Perry
+  source: https://x.com/YourGuyForAi/status/2135214062170747390
+- id: c21-003
+  collection: 21
+  model: Claude Opus 5.6
+  title: HARROW（科幻生存恐怖）
+  url: https://opengame.io/g/z7fcke5zr5
+  tags:
+  - 恐怖
+  - WebGPU
+  - Blender
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-22'
+  note: TokenGremlin本人声明Opus5.6 Max在Devin中开发，5.5小时、118.8MB及9专门助手是作者说法，不能视为本轮验证；真实入口在作者评论里。
+  author: Token Gremlin
+  source: https://x.com/TokenGremlin/status/2135207447035854885
+- id: c21-004
+  collection: 21
+  model: Claude Opus 5.6
+  title: Skate City（Roblox）
+  url: https://roblox.com/games/138935927635820/Skate-City
+  tags:
+  - 滑板
+  - Roblox
+  status: 地区跳转到Roblox首页（未确认游戏可访问）
+  added: '2026-12-22'
+  note: 作者明确Opus5.6制作并给完整Roblox地址；本轮地区跳转到Roblox首页，不把首页当游戏或说已试玩；两条输入未公开全文。
+  author: Vitor 🍃
+  source: https://x.com/vijc__/status/2135208369958932979
+- id: c21-005
+  collection: 21
+  model: Claude Opus 5.6
+  title: Flisk · Opus 5.6游戏筛选页
+  url: https://websites.flisk.si/?made=claude-opus-5-6&kind=games
+  tags:
+  - 合集
+  - 模型筛选
+  status: 合集/门户页可访问（未逐项试玩）
+  added: '2026-12-22'
+  note: 公开整理者给出Opus5.6 games筛选参数；只计一个合集入口，没有逐项验证每款型号、作者或可玩性。
+  author: hexawow
+  source: https://x.com/hexawow/status/2135137572406063528
