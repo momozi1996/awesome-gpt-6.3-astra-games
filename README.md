@@ -2860,7 +2860,7 @@ https://apex-court.brandontroberts.chatgpt.site/
 
 《三体》非商业同人即时策略游戏。操控一颗水滴拦截两千艘战舰，或指挥舰队分组突围，试试能否救出第三艘船。
 
-🏷️ 科幻 / 模拟 / 动作｜ 状态：✅ 可玩｜ 作者：pchuan42 ｜ [源码](https://github.com/cpan42/droplet2000) · [制作名单](https://github.com/cpan42/droplet2000/blob/main/src/config/credits.js)
+🏷️ 科幻 / 模拟 / 动作｜ 状态：✅ 可玩｜ 作者：cpan42 ｜ [源码](https://github.com/cpan42/droplet2000) · [制作名单](https://github.com/cpan42/droplet2000/blob/main/src/config/credits.js)
 
 <details><summary>复制原网址</summary>
 
