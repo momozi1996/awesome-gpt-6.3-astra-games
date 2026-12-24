@@ -5540,3 +5540,17 @@
   note: 公开整理者给出Opus5.6 games筛选参数；只计一个合集入口，没有逐项验证每款型号、作者或可玩性。
   author: hexawow
   source: https://x.com/hexawow/status/2135137572406063528
+- id: c21-006
+  collection: 21
+  model: GPT Astra + Gemini Neon
+  title: 末日之战：水滴（Droplet 2000）
+  url: https://droplet2000.com/
+  tags:
+  - 科幻
+  - 模拟
+  - 动作
+  status: 可玩
+  added: '2026-12-24'
+  note: 《三体》非商业同人即时策略游戏。操控一颗水滴拦截两千艘战舰，或指挥舰队分组突围，试试能否救出第三艘船。
+  author: cpan42
+  source: https://github.com/cpan42/droplet2000
