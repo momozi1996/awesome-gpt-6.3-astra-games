@@ -2,15 +2,15 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-blue)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## 【GPT-6.3 Astra ゲームコレクション、🎯 405 件収録 ✅】
+## 【GPT-6.3 Astra ゲームコレクション、🎯 406 件収録 ✅】
 > ブラウザですぐ遊べる最新の AI / 実験的 / インディーゲームを継続収集。GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 などのモデル別に収録し、各エントリにモデルを明記しています。
 > 本リポジトリはコミュニティによる非公式の整理です。リンクと簡単な紹介のみを収集し、ゲーム本体はミラーしません。
 > 最新ラウンドは「原作者が公開したモデル宣言」に従い（games.yaml の各エントリに model フィールドあり）、アクセス状態は 2026-12-22 のリンク確認スナップショットであり、全作品を試遊した結果ではありません。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/ゲーム-405-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
+[![Games](https://img.shields.io/badge/ゲーム-406-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--24-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra ゲームコレクション情報図" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -50,9 +50,9 @@
 <a id="recent"></a>
 ## 最近の更新
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--24-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-1%20new%20entry-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
 
-🆕 12-20〜22 に 44 入口・10 指示ユニットを追加。現在 405 件 / 21 コレクション / 207 ユニット。
+🆕 12-24 にゲームを 1 件追加。現在 406 件 / 21 コレクション / 207 ユニット。
 
 <details>
 <summary>展開：Release Note と全コレクション明細</summary>
@@ -88,7 +88,8 @@
 
 | 追加日 | 名称 | コレクション | タグ |
 |---|---|---|---|
-| 🆕 NEW 2026-12-22 | 44 件追加（Skywake Festival Run、Perigee、CRITTERZ など） | コレクション十九〜二十一 | パズル / レース / 探索 / モデル比較 |
+| 🆕 NEW 2026-12-24 | [深圳シミュレーター Online](https://shenzhen.seanyxie.com/)（作者推薦） | コレクション二十一 · `c21-007` | 3D / シミュレーション / マルチプレイ |
+| 🆕 2026-12-22 | 44 件追加（Skywake Festival Run、Perigee、CRITTERZ など） | コレクション十九〜二十一 | パズル / レース / 探索 / モデル比較 |
 | 🆕 2026-12-20 | 43 件追加（Compute Frontier v4.4、Birds Coast など） | コレクション十五〜十九 | 探索 / 飛行 / 経営 / 日本語 |
 | 🆕 2026-12-18 | 23 件追加（Scrapjaw、Voyage、水浒点将录 など） | コレクション十五〜十六 | カジュアル / 飛行 / Three.js |
 | 2026-12-17 | 80 件補録（Rooftop Rush、Nightline · Coast Drive、Purrsuit など） | コレクション十一〜十五 | 3D / Three.js / レース / 運転 / ボードゲーム |
@@ -96,7 +97,7 @@
 | 2026-12-14 | 98 件追加（HOLLOW WAKE 2.0、SHUTO: EDENFALL など） | コレクション三〜八 | インディーゲーム / 3D / 探索 / レース / シューティング |
 | 2026-12-13 | 56 件収録（Aftershock、Mossmere、Jozi Rush など） | コレクション一〜三 | カジュアル / 3D / シミュレーション / アート実験 / シューティング |
 
-### 📚 現在の全コレクション（`games.yaml` · 21 コレクション / 405 件）
+### 📚 現在の全コレクション（`games.yaml` · 21 コレクション / 406 件）
 
 | コレクション | 件数 | id 範囲 | 追加日 | 高頻度タグ | マーク |
 |---|---|---|---|---|---|
@@ -120,7 +121,7 @@
 | コレクション十八 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 探索 / 飛行 / 3D | — |
 | コレクション十九 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | レース / 探索 / マルチプレイ | 🆕 +19 |
 | コレクション二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / レース / 日本語 | 🆕 NEW |
-| コレクション二十一 | 5 | c21-001 ~ c21-005 | 2026-12-22 | カジュアル / 月 / プラットフォーマー | 🆕 NEW |
+| コレクション二十一 | 6 | c21-001 ~ c21-005, c21-007 | 12-22 (5) + 12-24 (1) | カジュアル / 月 / プラットフォーマー | 🆕 +1 |
 
 > 本文はコレクション一〜八のみ展開。コレクション九〜二十一は `games.yaml` に収録済みで、12-15 以降の追加分にはスクリーンショットを追加していません。
 
