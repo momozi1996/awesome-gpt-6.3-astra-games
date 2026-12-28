@@ -2,15 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-blue)](README-KR.md)
 
-## 【GPT-6.3 Astra 게임 컬렉션, 🎯 405건 수록 ✅】
+## 【GPT-6.3 Astra 게임 컬렉션, 🎯 452건 수록 ✅】
 > 브라우저에서 바로 즐길 수 있는 최신 AI / 실험적 / 인디 게임을 계속 수집합니다. GPT-6.3 Astra, GPT-Ada, Claude Opus 5.6 등 모델별로 수록하며 각 항목에 모델을 표기합니다.
 > 이 저장소는 커뮤니티가 정리한 비공식 프로젝트입니다. 링크와 짧은 소개만 수록하며 게임 콘텐츠는 미러링하지 않습니다.
-> 최근 라운드는 '원작자가 공개한 모델 선언'을 기준으로 하며(games.yaml 각 항목에 model 필드 포함), 접근 상태는 2026-12-22 링크 확인 스냅샷으로 전수 플레이 검증 결과가 아닙니다.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/게임-405-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
+[![Games](https://img.shields.io/badge/게임-452-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra 게임 컬렉션 정보도" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -50,12 +49,20 @@
 <a id="recent"></a>
 ## 최근 업데이트
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--28-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-47%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-215%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-23-informational)]()
 
-🆕 12-20~22에 44개 항목·10개 지시 유닛 추가. 현재 405건 / 21개 컬렉션 / 207유닛.
+🆕 12-22~28에 47개 항목·8개 지시 유닛 추가. 현재 452건 / 23개 컬렉션 / 215유닛.
 
 <details>
 <summary>펼치기: Release Note 및 전체 컬렉션 상세</summary>
+
+### 📢 Release Note · 2026-12-28 (12-22 야간~12-28 보충 수록)
+
+- 🆕 **GPT-6.3 Astra 신규 확인 항목 37개**: 게임 / 플레이 가능 프로토타입 32개 + 관련 항목 5개. 누적 404개 항목
+- 🆕 **Claude Opus 5.6 신규 확인 항목 10개**: 게임 / 플레이 가능 프로토타입 9개 + 예고 항목 1개. 누적 19개 항목; GPT-Ada는 이번 0개(공식 원문 3건 재확인, 변경 없음)
+- 🔗 **2모델 협업 동일 작품 3건**: Lill & Bell, Asunder, Cloudfall은 Astra와 Opus 5.6에 각 1건씩 기록(note에 분담 명시), 원본 데이터대로 유지하고 병합하지 않음
+- 🔥 **공개 지시 유닛 8개 추가**: GPT-6.3 Astra 5개 + Claude Opus 5.6 3개. 누적 215유닛(Astra 205 + Ada 3 + Opus 5.6 7)
+- 📄 이번 기록: [01-GPT-6.3-Astra-游戏链接-增量.md](01-GPT-6.3-Astra-游戏链接-增量.md) · [02-GPT-6.3-Astra-提示词-增量.md](02-GPT-6.3-Astra-提示词-增量.md). Opus 5.6 / GPT-Ada는 각 md의 12-22~28 증가분에 추가
 
 ### 📢 Release Note · 2026-12-22 (12-20 야간, 12-21, 12-22 보충 수록)
 
@@ -88,7 +95,8 @@
 
 | 추가일 | 이름 | 컬렉션 | 태그 |
 |---|---|---|---|
-| 🆕 NEW 2026-12-22 | 44건 추가 (Skywake Festival Run, Perigee, CRITTERZ 등) | 컬렉션 19~21 | 퍼즐 / 레이싱 / 탐험 / 모델 비교 |
+| 🆕 NEW 2026-12-28 | 47건 추가 (Ants of Empire, Solarpunk 2047, Saltlight 등) | 컬렉션 21~23 | Three.js / 레이싱 / 플랫포머 / 슈팅 |
+| 🆕 2026-12-22 | 44건 추가 (Skywake Festival Run, Perigee, CRITTERZ 등) | 컬렉션 19~21 | 퍼즐 / 레이싱 / 탐험 / 모델 비교 |
 | 🆕 2026-12-20 | 43건 추가 (Compute Frontier v4.4, Birds Coast 등) | 컬렉션 15~19 | 탐험 / 비행 / 경영 / 일본어 |
 | 🆕 2026-12-18 | 23건 추가 (Scrapjaw, Voyage, 水浒点将录 등) | 컬렉션 15~16 | 캐주얼 / 비행 / Three.js |
 | 2026-12-17 | 80건 보충 수록 (Rooftop Rush, Nightline · Coast Drive, Purrsuit 등) | 컬렉션 11~15 | 3D / Three.js / 레이싱 / 드라이빙 / 보드게임 |
@@ -96,7 +104,7 @@
 | 2026-12-14 | 98건 추가 (HOLLOW WAKE 2.0, SHUTO: EDENFALL 등) | 컬렉션 3~8 | 인디 게임 / 3D / 탐험 / 레이싱 / 슈팅 |
 | 2026-12-13 | 56건 수록 (Aftershock, Mossmere, Jozi Rush 등) | 컬렉션 1~3 | 캐주얼 / 3D / 시뮬레이션 / 아트 실험 / 슈팅 |
 
-### 📚 현재 전체 컬렉션 (`games.yaml` · 21개 컬렉션 / 405건)
+### 📚 현재 전체 컬렉션 (`games.yaml` · 23개 컬렉션 / 452건)
 
 | 컬렉션 | 건수 | id 범위 | 추가일 | 고빈도 태그 | 표시 |
 |---|---|---|---|---|---|
@@ -118,11 +126,13 @@
 | 컬렉션 16 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | 일본어 / 멀티플레이 / Three.js | — |
 | 컬렉션 17 | 20 | c17-001 ~ c17-020 | 2026-12-20 | 탐험 / 캐주얼 / 일본어 | — |
 | 컬렉션 18 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 탐험 / 비행 / 3D | — |
-| 컬렉션 19 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | 레이싱 / 탐험 / 멀티플레이 | 🆕 +19 |
-| 컬렉션 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 탐험 / 레이싱 / 일본어 | 🆕 NEW |
-| 컬렉션 21 | 5 | c21-001 ~ c21-005 | 2026-12-22 | 캐주얼 / 달 / 플랫포머 | 🆕 NEW |
+| 컬렉션 19 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | 레이싱 / 탐험 / 멀티플레이 | — |
+| 컬렉션 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 탐험 / 레이싱 / 일본어 | — |
+| 컬렉션 21 | 20 | c21-001 ~ c21-020 | 12-22 (5) + 12-28 (15) | 플랫포머 / 슈팅 / 리듬 | 🆕 +15 |
+| 컬렉션 22 | 20 | c22-001 ~ c22-020 | 2026-12-28 | Three.js / 레이싱 / 캐주얼 | 🆕 NEW |
+| 컬렉션 23 | 12 | c23-001 ~ c23-012 | 2026-12-28 | 협업 / 레이싱 / 산수 | 🆕 NEW |
 
-> 본문은 컬렉션 1~8까지만 전개하며, 컬렉션 9~21은 `games.yaml`에 수록되었고 12-15 이후 추가분에는 스크린샷을 추가하지 않았습니다.
+> 본문은 컬렉션 1~8까지만 전개하며, 컬렉션 9~23은 `games.yaml`에 수록되었고 12-15 이후 추가분에는 스크린샷을 추가하지 않았습니다.
 
 </details>
 
@@ -131,7 +141,7 @@
 <a id="prompts"></a>
 ## 공개 프롬프트 발췌
 
-> 복사 가능한 지시 유닛 총 207개: GPT-6.3 Astra 200개(12-22에 3개 추가), GPT-Ada 3개, Claude Opus 5.6 4개. 하나의 출처에 여러 라운드 지시가 포함될 수 있으므로 207개 게임은 아닙니다. 아래는 5건 발췌이며, 전문·메타정보·복사용 지시 블록은 프롬프트 파일에 있습니다.
+> 복사 가능한 지시 유닛 총 215개: GPT-6.3 Astra 205개(12-28에 5개 추가), GPT-Ada 3개, Claude Opus 5.6 7개(12-28에 3개 추가). 하나의 출처에 여러 라운드 지시가 포함될 수 있으므로 215개 게임은 아닙니다. 아래는 5건 발췌이며, 전문·메타정보·복사용 지시 블록은 프롬프트 파일에 있습니다.
 
 | id | 주제 / 라운드 | 프롬프트 발췌 | 언어 | 원문 완전성 | 전문 |
 |---|---|---|---|---|---|
@@ -141,7 +151,7 @@
 | p1-037 | 범인수선전 · 허천정 전투 | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 공개 원문 | [원문 보기](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | 고딕 벚꽃 · 게임 UI/HUD 키트 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 공개 원문 | [원문 보기](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[전체 프롬프트 보기: 207개 지시 유닛, 생략 없는 전문 →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[전체 프롬프트 보기: 215개 지시 유닛, 생략 없는 전문 →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 

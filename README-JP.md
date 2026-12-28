@@ -2,15 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-blue)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## 【GPT-6.3 Astra ゲームコレクション、🎯 405 件収録 ✅】
+## 【GPT-6.3 Astra ゲームコレクション、🎯 452 件収録 ✅】
 > ブラウザですぐ遊べる最新の AI / 実験的 / インディーゲームを継続収集。GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 などのモデル別に収録し、各エントリにモデルを明記しています。
 > 本リポジトリはコミュニティによる非公式の整理です。リンクと簡単な紹介のみを収集し、ゲーム本体はミラーしません。
-> 最新ラウンドは「原作者が公開したモデル宣言」に従い（games.yaml の各エントリに model フィールドあり）、アクセス状態は 2026-12-22 のリンク確認スナップショットであり、全作品を試遊した結果ではありません。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/ゲーム-405-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22-blue)]()
+[![Games](https://img.shields.io/badge/ゲーム-452-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra ゲームコレクション情報図" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -50,12 +49,20 @@
 <a id="recent"></a>
 ## 最近の更新
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--22-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-44%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-207%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-21-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--28-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-47%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-215%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-23-informational)]()
 
-🆕 12-20〜22 に 44 入口・10 指示ユニットを追加。現在 405 件 / 21 コレクション / 207 ユニット。
+🆕 12-22〜28 に 47 入口・8 指示ユニットを追加。現在 452 件 / 23 コレクション / 215 ユニット。
 
 <details>
 <summary>展開：Release Note と全コレクション明細</summary>
+
+### 📢 Release Note · 2026-12-28（12-22 夜〜12-28 の補録）
+
+- 🆕 **GPT-6.3 Astra 確認新規 37 入口**：ゲーム / 遊べるプロトタイプ 32 件 ＋ 関連入口 5 件。累計 404 入口
+- 🆕 **Claude Opus 5.6 確認新規 10 入口**：ゲーム / 遊べるプロトタイプ 9 件 ＋ 予告入口 1 件。累計 19 入口；GPT-Ada は今回 0 件（公式原文 3 本を再確認、変更なし）
+- 🔗 **2 モデル協作の同作 3 件**：Lill & Bell、Asunder、Cloudfall は Astra と Opus 5.6 の両方に各 1 件記録（note に分担を明記）、元データどおり統合せず保持
+- 🔥 **公開指示ユニット 8 個追加**：GPT-6.3 Astra 5 個 ＋ Claude Opus 5.6 3 個。累計 215 ユニット（Astra 205 ＋ Ada 3 ＋ Opus 5.6 7）
+- 📄 今回の記録：[01-GPT-6.3-Astra-游戏链接-增量.md](01-GPT-6.3-Astra-游戏链接-增量.md) · [02-GPT-6.3-Astra-提示词-增量.md](02-GPT-6.3-Astra-提示词-增量.md)。Opus 5.6 / GPT-Ada は各 md の 12-22〜28 増分段に追記
 
 ### 📢 Release Note · 2026-12-22（12-20 夜、12-21、12-22 の補録）
 
@@ -88,7 +95,8 @@
 
 | 追加日 | 名称 | コレクション | タグ |
 |---|---|---|---|
-| 🆕 NEW 2026-12-22 | 44 件追加（Skywake Festival Run、Perigee、CRITTERZ など） | コレクション十九〜二十一 | パズル / レース / 探索 / モデル比較 |
+| 🆕 NEW 2026-12-28 | 47 件追加（Ants of Empire、Solarpunk 2047、Saltlight など） | コレクション二十一〜二十三 | Three.js / レース / プラットフォーマー / シューティング |
+| 🆕 2026-12-22 | 44 件追加（Skywake Festival Run、Perigee、CRITTERZ など） | コレクション十九〜二十一 | パズル / レース / 探索 / モデル比較 |
 | 🆕 2026-12-20 | 43 件追加（Compute Frontier v4.4、Birds Coast など） | コレクション十五〜十九 | 探索 / 飛行 / 経営 / 日本語 |
 | 🆕 2026-12-18 | 23 件追加（Scrapjaw、Voyage、水浒点将录 など） | コレクション十五〜十六 | カジュアル / 飛行 / Three.js |
 | 2026-12-17 | 80 件補録（Rooftop Rush、Nightline · Coast Drive、Purrsuit など） | コレクション十一〜十五 | 3D / Three.js / レース / 運転 / ボードゲーム |
@@ -96,7 +104,7 @@
 | 2026-12-14 | 98 件追加（HOLLOW WAKE 2.0、SHUTO: EDENFALL など） | コレクション三〜八 | インディーゲーム / 3D / 探索 / レース / シューティング |
 | 2026-12-13 | 56 件収録（Aftershock、Mossmere、Jozi Rush など） | コレクション一〜三 | カジュアル / 3D / シミュレーション / アート実験 / シューティング |
 
-### 📚 現在の全コレクション（`games.yaml` · 21 コレクション / 405 件）
+### 📚 現在の全コレクション（`games.yaml` · 23 コレクション / 452 件）
 
 | コレクション | 件数 | id 範囲 | 追加日 | 高頻度タグ | マーク |
 |---|---|---|---|---|---|
@@ -118,11 +126,13 @@
 | コレクション十六 | 20 | c16-001 ~ c16-020 | 12-18 (18) + 12-20 (2) | 日本語 / マルチプレイ / Three.js | — |
 | コレクション十七 | 20 | c17-001 ~ c17-020 | 2026-12-20 | 探索 / カジュアル / 日本語 | — |
 | コレクション十八 | 20 | c18-001 ~ c18-020 | 2026-12-20 | 探索 / 飛行 / 3D | — |
-| コレクション十九 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | レース / 探索 / マルチプレイ | 🆕 +19 |
-| コレクション二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / レース / 日本語 | 🆕 NEW |
-| コレクション二十一 | 5 | c21-001 ~ c21-005 | 2026-12-22 | カジュアル / 月 / プラットフォーマー | 🆕 NEW |
+| コレクション十九 | 20 | c19-001 ~ c19-020 | 12-20 (1) + 12-22 (19) | レース / 探索 / マルチプレイ | — |
+| コレクション二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / レース / 日本語 | — |
+| コレクション二十一 | 20 | c21-001 ~ c21-020 | 12-22 (5) + 12-28 (15) | プラットフォーマー / シューティング / リズム | 🆕 +15 |
+| コレクション二十二 | 20 | c22-001 ~ c22-020 | 2026-12-28 | Three.js / レース / カジュアル | 🆕 NEW |
+| コレクション二十三 | 12 | c23-001 ~ c23-012 | 2026-12-28 | 協作 / レース / 算数 | 🆕 NEW |
 
-> 本文はコレクション一〜八のみ展開。コレクション九〜二十一は `games.yaml` に収録済みで、12-15 以降の追加分にはスクリーンショットを追加していません。
+> 本文はコレクション一〜八のみ展開。コレクション九〜二十三は `games.yaml` に収録済みで、12-15 以降の追加分にはスクリーンショットを追加していません。
 
 </details>
 
@@ -131,7 +141,7 @@
 <a id="prompts"></a>
 ## 公開プロンプト抜粋
 
-> コピー可能な指示ユニットは計 207 個：GPT-6.3 Astra 200 個（12-22 に 3 個追加）、GPT-Ada 3 個、Claude Opus 5.6 4 個。1 つの元ポストに複数ラウンドの指示が含まれるため、207 ゲームではありません。以下は 5 件の抜粋で、全文・メタ情報・コピー可能な指示ブロックはプロンプトファイルにあります。
+> コピー可能な指示ユニットは計 215 個：GPT-6.3 Astra 205 個（12-28 に 5 個追加）、GPT-Ada 3 個、Claude Opus 5.6 7 個（12-28 に 3 個追加）。1 つの元ポストに複数ラウンドの指示が含まれるため、215 ゲームではありません。以下は 5 件の抜粋で、全文・メタ情報・コピー可能な指示ブロックはプロンプトファイルにあります。
 
 | id | テーマ / ラウンド | プロンプト抜粋 | 言語 | 原文完全性 | 全文 |
 |---|---|---|---|---|---|
@@ -141,7 +151,7 @@
 | p1-037 | 凡人修仙伝 · 虚天鼎の戦い | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 公開原文 | [原文を見る](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | ゴシック桜 · ゲームUI/HUD一式 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 公開原文 | [原文を見る](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[全プロンプトを見る：207 個の指示ユニット、省略なし全文 →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[全プロンプトを見る：215 個の指示ユニット、省略なし全文 →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 
