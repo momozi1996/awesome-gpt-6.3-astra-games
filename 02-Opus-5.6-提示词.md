@@ -272,3 +272,171 @@ Build a Phantom Blade Zero style game sequence. Collect as many resources as pos
 - [公开来源](https://x.com/FrontierAndy/status/2135125048394744005)
 - [公开来源](https://x.com/Motion_Viz/status/2135185311508656608)
 - [官方发布页](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+<a id="refresh-2026-12-28"></a>
+## 12月22—28日增量更新（Claude Opus 5.6）
+
+- 本轮恢复写入时间：2026-12-28T10:51:14+08:00；检索从上次截止 2026-12-22T11:58:11+08:00 后开始，已保存25日结果继续使用原始抓取时间。
+- 原帖发布时间与本次added=2026-12-28分开；新增收录不等于今天才开始制作。
+- 最新、热门、多语种、类型/引擎/域名与作者评论均独立记录；不保证隐藏/折叠评论及搜索滚动上限之后无遗漏。
+- 型号核实以原作者/制作方公开声明为准，不是提供商后台审计。协作、旧作改造、源码/下载/预告/可玩类型分别标注。
+- URL为真实入口；source/link_source为公开证据。Prompt未取得真实游戏URL时game_url=null，不拿X链接顶替，不从演示反推输入。
+- 页面可访问≠已试玩。没有注册、授权第三方账号、进入后台、付费抓取、发送索取评论或安装执行游戏。
+
+**本轮新增3个公开指令单元**，累计7个；原文、作者节选、复用示例和非可玩演出分开，不是同等数量的新游戏。
+
+### 2026-12-23 · 0个指令
+
+| id | 主题 | 公开Prompt（不截断） | 类型 | 语言 / 完整性 | 发布时间（北京时间） | 真实游戏入口 | 公开来源 |
+|---|---|---|---|---|---|---|---|
+
+### 2026-12-24 · 1个指令
+
+| id | 主题 | 公开Prompt（不截断） | 类型 | 语言 / 完整性 | 发布时间（北京时间） | 真实游戏入口 | 公开来源 |
+|---|---|---|---|---|---|---|---|
+| p1-005 | [圣诞夜红色跑车 · 20秒演出概述](#p1-005) | <code>a red supercar driving home on christmas night. three.js, 20 seconds</code> | 游戏风格演出/视频（非可玩） | en / 作者公开描述节选 | 2026-12-24T06:08:17+08:00 | null / 未找到 | [原文](https://x.com/0chob/status/2135860070126653730) |
+
+### 2026-12-25 · 0个指令
+
+| id | 主题 | 公开Prompt（不截断） | 类型 | 语言 / 完整性 | 发布时间（北京时间） | 真实游戏入口 | 公开来源 |
+|---|---|---|---|---|---|---|---|
+
+### 2026-12-27 · 1个指令
+
+| id | 主题 | 公开Prompt（不截断） | 类型 | 语言 / 完整性 | 发布时间（北京时间） | 真实游戏入口 | 公开来源 |
+|---|---|---|---|---|---|---|---|
+| p1-006 | [Saltlight · 同题自由开发输入](#p1-006) | <code>make the most super detailed best browser game and host it . dont ask me anything just build yourself</code> | 游戏制作 | en / 作者公开引述的同题输入 | 2026-12-27T09:17:32+08:00 | [真实入口](https://saltlight.veltor.space) | [原文](https://x.com/F1nn_2010/status/2136994858925482376) |
+
+### 2026-12-28 · 1个指令
+
+| id | 主题 | 公开Prompt（不截断） | 类型 | 语言 / 完整性 | 发布时间（北京时间） | 真实游戏入口 | 公开来源 |
+|---|---|---|---|---|---|---|---|
+| p1-007 | [算术跳跃 · 公开题目节选](#p1-007) | <code>式が正しければジャンプ</code> | 游戏制作 | ja / 作者公开题目节选 | 2026-12-28T08:40:03+08:00 | [真实入口](https://ambivra.net/games/opus-56/) | [原文](https://x.com/nananaoto_Ambvr/status/2137347812694294709) |
+
+### 本轮Prompt metadata与可复制原文
+
+<a id="p1-005"></a>
+#### p1-005 · 圣诞夜红色跑车 · 20秒演出概述
+```yaml
+- id: p1-005
+  collection: 1
+  model: Claude Opus 5.6
+  title: 圣诞夜红色跑车 · 20秒演出概述
+  url: https://x.com/0chob/status/2135860070126653730
+  tags:
+  - 游戏风格演出/视频（非可玩）
+  - Claude Opus 5.6
+  status: 作者公开描述节选
+  added: '2026-12-28'
+  note: 原帖描述20秒Three.js演出同题对照，不是逐字完整输入；没有公开真实游戏入口，game_url为null。
+  author: Ochob
+  source: https://x.com/0chob/status/2135860070126653730
+  prompt_text: a red supercar driving home on christmas night. three.js, 20 seconds
+  language: en
+  prompt_completeness: 作者公开描述节选
+  kind: 游戏风格演出/视频（非可玩）
+  game_url: null
+  published_utc: '2026-12-23T22:08:17+00:00'
+  published_beijing: '2026-12-24T06:08:17+08:00'
+  date_group: '2026-12-24'
+  captured_at: '2026-12-25T10:32:01.393Z'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  related_game_id: null
+```
+
+```text
+a red supercar driving home on christmas night. three.js, 20 seconds
+```
+
+<a id="p1-006"></a>
+#### p1-006 · Saltlight · 同题自由开发输入
+```yaml
+- id: p1-006
+  collection: 1
+  model: Claude Opus 5.6
+  title: Saltlight · 同题自由开发输入
+  url: https://x.com/F1nn_2010/status/2136994858925482376
+  tags:
+  - 游戏制作
+  - Claude Opus 5.6
+  status: 作者公开引述的同题输入
+  added: '2026-12-28'
+  note: 作者引号内的同一句输入，两版网址明确区分；不将模型执行工具/时间或后续商业服务推广当成Prompt文本。
+  author: Finn
+  source: https://x.com/F1nn_2010/status/2136994858925482376
+  prompt_text: make the most super detailed best browser game and host it . dont ask me anything just build yourself
+  language: en
+  prompt_completeness: 作者公开引述的同题输入
+  kind: 游戏制作
+  game_url: https://saltlight.veltor.space
+  published_utc: '2026-12-27T01:17:32+00:00'
+  published_beijing: '2026-12-27T09:17:32+08:00'
+  date_group: '2026-12-27'
+  captured_at: '2026-12-28T02:27:48.303Z'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  related_game_id: c1-018
+```
+
+```text
+make the most super detailed best browser game and host it . dont ask me anything just build yourself
+```
+
+<a id="p1-007"></a>
+#### p1-007 · 算术跳跃 · 公开题目节选
+```yaml
+- id: p1-007
+  collection: 1
+  model: Claude Opus 5.6
+  title: 算术跳跃 · 公开题目节选
+  url: https://x.com/nananaoto_Ambvr/status/2137347812694294709
+  tags:
+  - 游戏制作
+  - Claude Opus 5.6
+  status: 作者公开题目节选
+  added: '2026-12-28'
+  note: 原作者引述的主题，非完整制作Prompt；制作方页面型号链接分别对应，不误归Fable版。
+  author: nananaoto｜Ambivra・NowNext開発中
+  source: https://x.com/nananaoto_Ambvr/status/2137347812694294709
+  prompt_text: 式が正しければジャンプ
+  language: ja
+  prompt_completeness: 作者公开题目节选
+  kind: 游戏制作
+  game_url: https://ambivra.net/games/opus-56/
+  published_utc: '2026-12-28T00:40:03+00:00'
+  published_beijing: '2026-12-28T08:40:03+08:00'
+  date_group: '2026-12-28'
+  captured_at: '2026-12-28T02:34:02.974Z'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  related_game_id: c1-019
+```
+
+```text
+式が正しければジャンプ
+```
+
+### 原文完整性边界
+
+- 原作者说one-shot、两条或single prompt，不等于已经公开所有输入；本轮不从演示反推。
+- 相同对照指令可以分别收录到两个模型，但game_url严格对应作者指定型号；未找到真实游戏地址时保留null。
+- 作者概述、引述节选、复用示例与非可玩演出都标注，不把模板当已实际执行的生产会话。
+
+### 检索记录
+
+[本模型最新/热门完整查询矩阵与故障边界](01-Opus-5.6-游戏链接.md#search-log-2026-12-28)。
+
+### Sources
+
+- [公开来源](https://x.com/niclasvestlund/status/2136383808857411667)
+- [公开来源](https://x.com/SestinaTW/status/2136302820014039460)
+- [公开来源](https://x.com/q_yeon_gyu_kim/status/2135530031732715714)
+- [公开来源](https://x.com/lee76joseph/status/2136406737095913962)
+- [公开来源](https://x.com/itsak1to/status/2136221746223075797)
+- [公开来源](https://x.com/vik_phx/status/2136303134100083165)
+- [公开来源](https://x.com/laurgrowth/status/2135405034997506299)
+- [公开来源](https://x.com/EloryAI/status/2135909561336733975)
+- [公开来源](https://x.com/F1nn_2010/status/2136994858925482376)
+- [公开来源](https://x.com/nananaoto_Ambvr/status/2137347812694294709)
+- [公开来源](https://x.com/0chob/status/2135860070126653730)

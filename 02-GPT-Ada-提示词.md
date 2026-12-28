@@ -233,3 +233,33 @@ Return the GLB and a preview.mp4 of the full effect in action with audio.
 - [公开来源](https://x.com/OpenAI/status/2135014459173445999)
 - [GPT-Ada / Voyager可用性](https://openai.com/index/voyager/)
 - [官方两款游戏与Prompt原文](https://openai.com/index/next-generation-game-development/)
+
+<a id="refresh-2026-12-28"></a>
+## 12月22—28日增量更新（GPT-Ada）
+
+- 本轮恢复写入时间：2026-12-28T10:51:14+08:00；检索从上次截止 2026-12-22T11:56:33+08:00 后开始，已保存25日结果继续使用原始抓取时间。
+- 原帖发布时间与本次added=2026-12-28分开；新增收录不等于今天才开始制作。
+- 最新、热门、多语种、类型/引擎/域名与作者评论均独立记录；不保证隐藏/折叠评论及搜索滚动上限之后无遗漏。
+- 型号核实以原作者/制作方公开声明为准，不是提供商后台审计。协作、旧作改造、源码/下载/预告/可玩类型分别标注。
+- URL为真实入口；source/link_source为公开证据。Prompt未取得真实游戏URL时game_url=null，不拿X链接顶替，不从演示反推输入。
+- 页面可访问≠已试玩。没有注册、授权第三方账号、进入后台、付费抓取、发送索取评论或安装执行游戏。
+
+**本轮新增0个公开指令单元**，累计3个；原文、作者节选、复用示例和非可玩演出分开，不是同等数量的新游戏。
+
+- 复查官方Prompt块与22日原文一致，没有把旧3条重复追加成新指令。未查到新确认不是证明全网没有。
+
+### 本轮Prompt metadata与可复制原文
+
+### 原文完整性边界
+
+- 原作者说one-shot、两条或single prompt，不等于已经公开所有输入；本轮不从演示反推。
+- 相同对照指令可以分别收录到两个模型，但game_url严格对应作者指定型号；未找到真实游戏地址时保留null。
+- 作者概述、引述节选、复用示例与非可玩演出都标注，不把模板当已实际执行的生产会话。
+
+### 检索记录
+
+[本模型最新/热门完整查询矩阵与故障边界](01-GPT-Ada-游戏链接.md#search-log-2026-12-28)。
+
+### Sources
+
+- [官方旧Prompt块复查（逐字不变）](https://openai.com/index/next-generation-game-development/)

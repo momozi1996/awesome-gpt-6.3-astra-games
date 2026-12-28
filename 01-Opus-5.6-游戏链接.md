@@ -579,3 +579,578 @@
 - [公开来源](https://x.com/FrontierAndy/status/2135125048394744005)
 - [公开来源](https://x.com/Motion_Viz/status/2135185311508656608)
 - [官方发布页](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+<a id="refresh-2026-12-28"></a>
+## 12月22—28日增量更新（Claude Opus 5.6）
+
+- 本轮恢复写入时间：2026-12-28T10:51:14+08:00；检索从上次截止 2026-12-22T11:58:11+08:00 后开始，已保存25日结果继续使用原始抓取时间。
+- 原帖发布时间与本次added=2026-12-28分开；新增收录不等于今天才开始制作。
+- 最新、热门、多语种、类型/引擎/域名与作者评论均独立记录；不保证隐藏/折叠评论及搜索滚动上限之后无遗漏。
+- 型号核实以原作者/制作方公开声明为准，不是提供商后台审计。协作、旧作改造、源码/下载/预告/可玩类型分别标注。
+- URL为真实入口；source/link_source为公开证据。Prompt未取得真实游戏URL时game_url=null，不拿X链接顶替，不从演示反推输入。
+- 页面可访问≠已试玩。没有注册、授权第三方账号、进入后台、付费抓取、发送索取评论或安装执行游戏。
+
+**本轮新增10个确认入口**（9游戏/可玩原型＋1相关入口），0项同作更新另列；累计19个确认入口。
+
+### 2026-12-23 · 2个入口
+
+| id | 项目 | 类型 / 标签 | 原帖时间（北京时间） | 真实入口 | 访问核验 | 作者来源 | Prompt |
+|---|---|---|---|---|---|---|---|
+| c1-012 | [Cloudfall（Zelda风格）](#c1-012) | 游戏/可玩原型 / 冒险、协作 | 2026-12-23T08:16:50+08:00 | [真实入口](https://cloudfall.code-yeon-gyu.workers.dev) | 访问失败（不等于永久失效） | [Yeongyu Kim (Q)](https://x.com/q_yeon_gyu_kim/status/2135530031732715714) | 未取得公开原文 |
+| c1-016 | [Night Cruise（夜间竞速）](#c1-016) | 游戏/可玩原型 / 竞速 | 2026-12-23T00:00:08+08:00 | [真实入口](https://aff.laurgrowth.com/night-cruise) | 访问失败（不等于永久失效） | [Laur](https://x.com/laurgrowth/status/2135405034997506299) | 未取得公开原文 |
+
+### 2026-12-24 · 1个入口
+
+| id | 项目 | 类型 / 标签 | 原帖时间（北京时间） | 真实入口 | 访问核验 | 作者来源 | Prompt |
+|---|---|---|---|---|---|---|---|
+| c1-017 | [Elory · 街头竞速预告](#c1-017) | 预告/介绍（非试玩） / 竞速、等待名单 | 2026-12-24T09:24:57+08:00 | [真实入口](https://elory.ai) | 项目介绍/预告页可访问（非即时试玩） | [Elory](https://x.com/EloryAI/status/2135909561336733975) | 未取得公开原文 |
+
+### 2026-12-25 · 5个入口
+
+| id | 项目 | 类型 / 标签 | 原帖时间（北京时间） | 真实入口 | 访问核验 | 作者来源 | Prompt |
+|---|---|---|---|---|---|---|---|
+| c1-010 | [Lill & Bell（旧作润色）](#c1-010) | 游戏/可玩原型 / 联机、儿童、协作 | 2026-12-25T16:49:26+08:00 | [真实入口](https://lillandbell.com) | 访问失败（不等于永久失效） | [Niclas Vestlund](https://x.com/niclasvestlund/status/2136383808857411667) | 未取得公开原文 |
+| c1-011 | [Asunder（竞技场射击）](#c1-011) | 游戏/可玩原型 / 射击、竞技场、协作 | 2026-12-25T11:27:37+08:00 | [真实入口](https://play.asunder.workers.dev) | 访问失败（不等于永久失效） | [Sestina](https://x.com/SestinaTW/status/2136302820014039460) | 未取得公开原文 |
+| c1-013 | [Demolition Crew 7（建筑破坏）](#c1-013) | 游戏/可玩原型 / 破坏、联机 | 2026-12-25T18:20:33+08:00 | [真实入口](https://demolitionteamno7.web.app) | 页面可访问（未实际试玩） | [Joseph Lee](https://x.com/lee76joseph/status/2136406737095913962) | 未取得公开原文 |
+| c1-014 | [Verano Bay（直升机闯门）](#c1-014) | 游戏/可玩原型 / 飞行、Three.js | 2026-12-25T06:05:28+08:00 | [真实入口](https://lag1r.github.io/verano-bay/) | 页面可访问（未实际试玩） | [Akito](https://x.com/itsak1to/status/2136221746223075797) | 未取得公开原文 |
+| c1-015 | [Cold Smoke（雪地摩托竞速）](#c1-015) | 游戏/可玩原型 / 竞速、雪地 | 2026-12-25T11:28:52+08:00 | [真实入口](https://cold-smoke-game.vercel.app) | 页面可访问（未实际试玩） | [AIPlay](https://x.com/vik_phx/status/2136303134100083165) | 未取得公开原文 |
+
+### 2026-12-27 · 1个入口
+
+| id | 项目 | 类型 / 标签 | 原帖时间（北京时间） | 真实入口 | 访问核验 | 作者来源 | Prompt |
+|---|---|---|---|---|---|---|---|
+| c1-018 | [Saltlight（Opus对照版）](#c1-018) | 游戏/可玩原型 / 探索、模型对照 | 2026-12-27T09:17:32+08:00 | [真实入口](https://saltlight.veltor.space) | 页面可访问（未实际试玩） | [Finn](https://x.com/F1nn_2010/status/2136994858925482376) | [p1-006](02-Opus-5.6-提示词.md#p1-006) |
+
+### 2026-12-28 · 1个入口
+
+| id | 项目 | 类型 / 标签 | 原帖时间（北京时间） | 真实入口 | 访问核验 | 作者来源 | Prompt |
+|---|---|---|---|---|---|---|---|
+| c1-019 | [ノハラノサウルス（恐龙成长·Opus版）](#c1-019) | 游戏/可玩原型 / 算术、平台跳跃、日文 | 2026-12-28T08:40:03+08:00 | [真实入口](https://ambivra.net/games/opus-56/) | 页面可访问（未实际试玩） | [nananaoto｜Ambivra・NowNext開発中](https://x.com/nananaoto_Ambvr/status/2137347812694294709) | [p1-007](02-Opus-5.6-提示词.md#p1-007) |
+
+### 同作更新（不增加新作品数量）
+
+| 更新ID | 旧记录 | 内容 | 原帖时间 | 新入口 | 来源 |
+|---|---|---|---|---|---|
+
+### 归属不足 / 非新增候选（不计入确认数量）
+
+| 线索 | 候选网址 | 来源 | 原因 |
+|---|---|---|---|
+| Rustblock | [候选网址](https://stage3d.site.creght.cn/scenes/rustblock.html) | [公开来源](https://x.com/hi_bysir/status/2135659235925234093) | 有分享者的型号声明，未明确原作者身份；不按一次分享自动确认。 |
+| Higgsfield 3v3 FPS | [候选网址](https://tordam.pages.dev/bu7cxgtbff4g/#Q7G8S9J) | [公开来源](https://x.com/sukyamii/status/2136388240567681466) | 帖子明确Higgsfield built it，当前分享者非制作方，未取得Higgsfield原始声明；保留fragment，不伪造试玩。 |
+| Dune Run素材包 | [候选网址](https://lummox-dune-run.vercel.app) | [公开来源](https://x.com/Lummox_eth/status/2136104976166596803) | 是受限下载素材套件而非取得真实游戏，未绕过关注/时间窗口。 |
+| Thin Air | [候选网址](https://thinair.hridya.tech/) | [公开来源](https://x.com/AlecInRealTime/status/2136847652625014892) | 转载者给出Astra/Opus协作，尚未取得制作人的模型分工。 |
+| Windline | [候选网址](https://manxlab.com/games/windline/) | [公开来源](https://x.com/sikaozhifu1/status/2137367319584354343) | 转载according to creator，作者型号证据未补齐。 |
+
+### 未取得真实入口的线索
+
+
+### 本轮新增及更新metadata
+
+<a id="c1-010"></a>
+#### c1-010 · Lill & Bell（旧作润色）
+```yaml
+- id: c1-010
+  collection: 1
+  model: Claude Opus 5.6
+  title: Lill & Bell（旧作润色）
+  url: https://lillandbell.com
+  tags:
+  - 联机
+  - 儿童
+  - 协作
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-28'
+  note: 原作者明确Astra6.3制作、Opus5.6润色；Opus只是参与润色，不说独立从零制作。与Astra同一作品按模型各自贡献记录。
+  author: Niclas Vestlund
+  source: https://x.com/niclasvestlund/status/2136383808857411667
+  link_source: https://x.com/niclasvestlund/status/2136383808857411667
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "For the past few weeks I've been building a game that just keeps growing \U0001F331\nIt's multiplayer,\
+    \ made for playing with your kids \U0001F49B\nTrains, helicopters, a submarine, dinosaurs \U0001F995\nBuilt\
+    \ with Astra 6.3, polished with Opus 5.6.\nLill & Bell \U0001F449 \nhttps://\nlillandbell.com"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-25T08:49:26+00:00'
+  published_beijing: '2026-12-25T16:49:26+08:00'
+  link_published_utc: '2026-12-25T08:49:26+00:00'
+  link_published_beijing: '2026-12-25T16:49:26+08:00'
+  date_group: '2026-12-25'
+  kind: game
+  captured_at: '2026-12-25T10:41:21.861Z'
+  found_in:
+  - astra-day25-live
+  - opus-recovery-game-top
+  - full-primary
+  link_in_author_reply: false
+  original_url: https://lillandbell.com
+  http_status: null
+  landing_title: ''
+  checked_at_utc: '2026-12-25T10:36:45.511421+00:00'
+  checked_at_beijing: '2026-12-25T18:36:45+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-011"></a>
+#### c1-011 · Asunder（竞技场射击）
+```yaml
+- id: c1-011
+  collection: 1
+  model: Claude Opus 5.6
+  title: Asunder（竞技场射击）
+  url: https://play.asunder.workers.dev
+  tags:
+  - 射击
+  - 竞技场
+  - 协作
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-28'
+  note: 原作者明确Opus5.6为创意/编程主导，Astra6.3用于美术与声音；同一作品跨模型按分工记，不跨作品借用型号。
+  author: Sestina
+  source: https://x.com/SestinaTW/status/2136302820014039460
+  link_source: https://x.com/SestinaTW/status/2136302820014039460
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: 'If you ever liked halo 2 or other arena shooters, check out my game!  Opus 5.6 as creative co-director
+    programming lead with Astra 6.3 for art and sound.
+
+
+
+    https://
+
+    x.com/SestinaTW/stat
+
+    us/2136302172220616966?Ow=VwpkanAvB4wSmfLxsZk&s=20
+
+    …
+
+
+
+    https://
+
+    play.asunder.workers.dev'
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-25T03:27:37+00:00'
+  published_beijing: '2026-12-25T11:27:37+08:00'
+  link_published_utc: '2026-12-25T03:27:37+00:00'
+  link_published_beijing: '2026-12-25T11:27:37+08:00'
+  date_group: '2026-12-25'
+  kind: game
+  captured_at: '2026-12-25T10:41:15.850Z'
+  found_in:
+  - astra-latest-live
+  - asunder-thread
+  - full-primary
+  link_in_author_reply: false
+  original_url: https://play.asunder.workers.dev
+  http_status: null
+  landing_title: ''
+  checked_at_utc: '2026-12-25T10:36:46.175764+00:00'
+  checked_at_beijing: '2026-12-25T18:36:46+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-012"></a>
+#### c1-012 · Cloudfall（Zelda风格）
+```yaml
+- id: c1-012
+  collection: 1
+  model: Claude Opus 5.6
+  title: Cloudfall（Zelda风格）
+  url: https://cloudfall.code-yeon-gyu.workers.dev
+  tags:
+  - 冒险
+  - 协作
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-28'
+  note: 原作者明确通过omo.dev联合Opus5.6与Astra6.3开发；不是Opus5.6独立从零作品，不用omo.dev工具首页代替真实游戏。
+  author: Yeongyu Kim (Q)
+  source: https://x.com/q_yeon_gyu_kim/status/2135530031732715714
+  link_source: https://x.com/q_yeon_gyu_kim/status/2135530031732715714
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "Opus 5.6 just dropped and it's insane at 3D graphics\n\nupdated to support opus 5.6 on \nhttps://\n\
+    omo.dev today\nand ran a swarm of Opus 5.6 and Astra 6.3\n\nno game engine,\nno assets,\nno audio\n\nfor this\
+    \ zelda like game\n\nyou can play here too\n\nhttps://\ncloudfall.code-yeon-gyu.workers.dev"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-23T00:16:50+00:00'
+  published_beijing: '2026-12-23T08:16:50+08:00'
+  link_published_utc: '2026-12-23T00:16:50+00:00'
+  link_published_beijing: '2026-12-23T08:16:50+08:00'
+  date_group: '2026-12-23'
+  kind: game
+  captured_at: '2026-12-25T10:48:58.337Z'
+  found_in:
+  - cloudfall-thread
+  - opus-recovery-game-top
+  link_in_author_reply: false
+  original_url: https://cloudfall.code-yeon-gyu.workers.dev
+  http_status: null
+  landing_title: ''
+  checked_at_utc: '2026-12-28T02:32:40.678360+00:00'
+  checked_at_beijing: '2026-12-28T10:32:40+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-013"></a>
+#### c1-013 · Demolition Crew 7（建筑破坏）
+```yaml
+- id: c1-013
+  collection: 1
+  model: Claude Opus 5.6
+  title: Demolition Crew 7（建筑破坏）
+  url: https://demolitionteamno7.web.app
+  tags:
+  - 破坏
+  - 联机
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-28'
+  note: 原作者明确ClaudeOpus5.6开发，灵感来自Aftershock；四场地/八玩家/免注册为作者说明，未多人试玩。
+  author: Joseph Lee
+  source: https://x.com/lee76joseph/status/2136406737095913962
+  link_source: https://x.com/lee76joseph/status/2136406737095913962
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: 'I made a game about knocking buildings down in a typhoon. Or in the snow, next to a snowman.
+
+
+    Demolition Crew 7 runs in your browser. 4 sites, up to 8 players, no sign-up.
+
+
+    Built with Claude Opus 5.6, inspired by Aftershock.
+
+
+    https://
+
+    demolitionteamno7.web.app
+
+    #indiegame'
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-25T10:20:33+00:00'
+  published_beijing: '2026-12-25T18:20:33+08:00'
+  link_published_utc: '2026-12-25T10:20:33+00:00'
+  link_published_beijing: '2026-12-25T18:20:33+08:00'
+  date_group: '2026-12-25'
+  kind: game
+  captured_at: '2026-12-25T10:49:16.608Z'
+  found_in:
+  - demolition-thread
+  - opus-short-games-live
+  link_in_author_reply: false
+  original_url: https://demolitionteamno7.web.app
+  http_status: 200
+  landing_title: 철거반 7호
+  checked_at_utc: '2026-12-28T02:32:41.169879+00:00'
+  checked_at_beijing: '2026-12-28T10:32:41+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-014"></a>
+#### c1-014 · Verano Bay（直升机闯门）
+```yaml
+- id: c1-014
+  collection: 1
+  model: Claude Opus 5.6
+  title: Verano Bay（直升机闯门）
+  url: https://lag1r.github.io/verano-bay/
+  tags:
+  - 飞行
+  - Three.js
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-28'
+  note: 公开帖子与制作方仓库互相链接：README明确Built with ClaudeOpus5.6并指向@itsak1to，九闸门和45.6秒为作者说明，不将No game engine误解为没有Three.js库。
+  author: Akito
+  source: https://x.com/itsak1to/status/2136221746223075797
+  link_source: https://x.com/itsak1to/status/2136221746223075797
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "Opus 5.6 ships F*CKING 3D games on its own once you plug the right prompt and idea into it\n\n\
+    no game engine, just code\na whole city, live traffic, land on any roof\n\n45.6 sec is the time to beat\n\n\
+    code: \nhttps://\ngithub.com/lag1r/verano-b\nay\n…\nplay: \nhttps://\nlag1r.github.io/verano-bay/\n\nbookmark\
+    \ and follow so you don't miss what's next"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-24T22:05:28+00:00'
+  published_beijing: '2026-12-25T06:05:28+08:00'
+  link_published_utc: '2026-12-24T22:05:28+00:00'
+  link_published_beijing: '2026-12-25T06:05:28+08:00'
+  date_group: '2026-12-25'
+  kind: game
+  captured_at: '2026-12-25T10:49:51.769Z'
+  found_in:
+  - opus-recovery-game-top
+  - verano-thread
+  link_in_author_reply: false
+  original_url: https://lag1r.github.io/verano-bay/
+  http_status: 200
+  landing_title: Verano Bay
+  checked_at_utc: '2026-12-28T02:32:41.296888+00:00'
+  checked_at_beijing: '2026-12-28T10:32:41+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-015"></a>
+#### c1-015 · Cold Smoke（雪地摩托竞速）
+```yaml
+- id: c1-015
+  collection: 1
+  model: Claude Opus 5.6
+  title: Cold Smoke（雪地摩托竞速）
+  url: https://cold-smoke-game.vercel.app
+  tags:
+  - 竞速
+  - 雪地
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-28'
+  note: 作者明确ClaudeCode中Opus5.6制作，怀俄明山地、七对手和熊来自作者说明，未验收真实地图和物理。
+  author: AIPlay
+  source: https://x.com/vik_phx/status/2136303134100083165
+  link_source: https://x.com/vik_phx/status/2136303134100083165
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "#ClaudeCode  Opus 5.6 built this snowmobile racing game.\n\nReal Wyoming mountains, seven rivals,\
+    \ one bad-tempered bear. \n\nPlay it free: \nhttps://\ncold-smoke-game.vercel.app"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-25T03:28:52+00:00'
+  published_beijing: '2026-12-25T11:28:52+08:00'
+  link_published_utc: '2026-12-25T03:28:52+00:00'
+  link_published_beijing: '2026-12-25T11:28:52+08:00'
+  date_group: '2026-12-25'
+  kind: game
+  captured_at: '2026-12-28T02:19:33.993Z'
+  found_in:
+  - coldsmoke-thread
+  - opus-simple-types-live
+  link_in_author_reply: false
+  original_url: https://cold-smoke-game.vercel.app
+  http_status: 200
+  landing_title: Cold Smoke
+  checked_at_utc: '2026-12-28T02:32:42.301818+00:00'
+  checked_at_beijing: '2026-12-28T10:32:42+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-016"></a>
+#### c1-016 · Night Cruise（夜间竞速）
+```yaml
+- id: c1-016
+  collection: 1
+  model: Claude Opus 5.6
+  title: Night Cruise（夜间竞速）
+  url: https://aff.laurgrowth.com/night-cruise
+  tags:
+  - 竞速
+  status: 访问失败（不等于永久失效）
+  added: '2026-12-28'
+  note: 作者明确自己用Opus5.6制作且提供项目URL；20分钟/onePrompt是作者说法，未后台复算；公开页面不是自动可信性能证明。
+  author: Laur
+  source: https://x.com/laurgrowth/status/2135405034997506299
+  link_source: https://x.com/laurgrowth/status/2135405034997506299
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "Claude Opus 5.6 just F*CKED actual game developers.\n\nI just made this 3D NIGHTSCAPE style racing\
+    \ game with ONE prompt\n\nopus 5.6 built this from scratch in 20 minutes whereas it would take game devs MONTHS\
+    \ to code this\n\n- > \nhttp://\naff.laurgrowth.com/night-cruise\n\ndropping the link here + FULL PROMPT used\
+    \ to make this for anyone that wants to give it a run (feedback in comments is welcome)"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-22T16:00:08+00:00'
+  published_beijing: '2026-12-23T00:00:08+08:00'
+  link_published_utc: '2026-12-22T16:00:08+00:00'
+  link_published_beijing: '2026-12-23T00:00:08+08:00'
+  date_group: '2026-12-23'
+  kind: game
+  captured_at: '2026-12-28T02:20:02.630Z'
+  found_in:
+  - nightcruise-thread
+  - opus-simple-types-top
+  link_in_author_reply: false
+  original_url: https://aff.laurgrowth.com/night-cruise
+  http_status: null
+  landing_title: ''
+  checked_at_utc: '2026-12-28T02:32:44.014978+00:00'
+  checked_at_beijing: '2026-12-28T10:32:44+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-017"></a>
+#### c1-017 · Elory · 街头竞速预告
+```yaml
+- id: c1-017
+  collection: 1
+  model: Claude Opus 5.6
+  title: Elory · 街头竞速预告
+  url: https://elory.ai
+  tags:
+  - 竞速
+  - 等待名单
+  status: 项目介绍/预告页可访问（非即时试玩）
+  added: '2026-12-28'
+  note: 制作方明确Opus5.6开发12小时并说Soon可玩/重混；当前Elory站是等待名单而不是实际游戏客户端，未注册或订阅，不能称已试玩。
+  author: Elory
+  source: https://x.com/EloryAI/status/2135909561336733975
+  link_source: https://x.com/EloryAI/status/2135909561336733975
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "Opus 5.6 built this street racing game in 12 hours.\n\nSoon you can play and remix it for free\
+    \ on Elory.\n\nJoin the waitlist for early access:\n\n→ \nhttps://\nelory.ai"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-24T01:24:57+00:00'
+  published_beijing: '2026-12-24T09:24:57+08:00'
+  link_published_utc: '2026-12-24T01:24:57+00:00'
+  link_published_beijing: '2026-12-24T09:24:57+08:00'
+  date_group: '2026-12-24'
+  kind: intro
+  captured_at: '2026-12-28T02:20:18.741Z'
+  found_in:
+  - elory-thread
+  - opus-simple-types-top
+  link_in_author_reply: false
+  original_url: https://elory.ai
+  http_status: 200
+  landing_title: Elory
+  checked_at_utc: '2026-12-28T02:32:44.427874+00:00'
+  checked_at_beijing: '2026-12-28T10:32:44+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids: []
+```
+
+<a id="c1-018"></a>
+#### c1-018 · Saltlight（Opus对照版）
+```yaml
+- id: c1-018
+  collection: 1
+  model: Claude Opus 5.6
+  title: Saltlight（Opus对照版）
+  url: https://saltlight.veltor.space
+  tags:
+  - 探索
+  - 模型对照
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-28'
+  note: 同作者同题明确该URL为Opus5.6，turbo-coast为Astra6.3；不是同一模型两作品或混合标签。
+  author: Finn
+  source: https://x.com/F1nn_2010/status/2136994858925482376
+  link_source: https://x.com/F1nn_2010/status/2136994858925482376
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: "i gave opus 5.6 ultracode and gpt 6.3 astra ultra the same prompt:\n\n\"make the most super detailed\
+    \ best browser game and host it . dont ask me anything just build yourself\"\n\n6.3 astra: \nhttps://\nturbo-coast.veltor.space\n\
+    \nopus 5.6: \nhttps://\nsaltlight.veltor.space\n\ni'm building \n@Veltorcc\n so claude code, codex and cursor\
+    \ keep working on your github repo with your laptop shut\n\nbring your own subscription. first 3 hours free,\
+    \ no card, then from $4.50 a month\n\n\nhttps://\nveltor.cc"
+  url_evidence: 原帖或同作者同作品评论的公开链接实体
+  published_utc: '2026-12-27T01:17:32+00:00'
+  published_beijing: '2026-12-27T09:17:32+08:00'
+  link_published_utc: '2026-12-27T01:17:32+00:00'
+  link_published_beijing: '2026-12-27T09:17:32+08:00'
+  date_group: '2026-12-27'
+  kind: game
+  captured_at: '2026-12-28T02:27:48.303Z'
+  found_in:
+  - astra-28-27-top
+  - finnduel-thread
+  link_in_author_reply: false
+  original_url: https://saltlight.veltor.space
+  http_status: 200
+  landing_title: Saltlight
+  checked_at_utc: '2026-12-28T02:32:44.568613+00:00'
+  checked_at_beijing: '2026-12-28T10:32:44+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids:
+  - p1-006
+```
+
+<a id="c1-019"></a>
+#### c1-019 · ノハラノサウルス（恐龙成长·Opus版）
+```yaml
+- id: c1-019
+  collection: 1
+  model: Claude Opus 5.6
+  title: ノハラノサウルス（恐龙成长·Opus版）
+  url: https://ambivra.net/games/opus-56/
+  tags:
+  - 算术
+  - 平台跳跃
+  - 日文
+  status: 页面可访问（未实际试玩）
+  added: '2026-12-28'
+  note: X原帖给游戏广场与三模型分工，制作方页面明确Opus5.6改良版按钮；七阶段恐龙成长是制作方说明，未通关，不能拿Astra版或Fable版网址替代。
+  author: nananaoto｜Ambivra・NowNext開発中
+  source: https://x.com/nananaoto_Ambvr/status/2137347812694294709
+  link_source: https://x.com/nananaoto_Ambvr/status/2137347812694294709
+  model_verification: 原作者/制作方公开型号声明（非后台日志审计）
+  model_evidence: '「式が正しければジャンプ」というお題で、3つのAIと算数ゲームを作ってみました。
+
+
+    たまごから恐竜を育てるOpus 5.6、ドット絵の世界を旅するAstra 6.3、宇宙を走るFable 5.2。
+
+
+    みなさんはどれが好きですか？🦖
+
+
+    https://
+
+    ambivra.net/games/'
+  url_evidence: X作者公开游戏广场→制作方页面明确Opus 5.6改良版链接；只提取该型号按钮，排除Fable与Astra版。
+  published_utc: '2026-12-28T00:40:03+00:00'
+  published_beijing: '2026-12-28T08:40:03+08:00'
+  link_published_utc: '2026-12-28T00:40:03+00:00'
+  link_published_beijing: '2026-12-28T08:40:03+08:00'
+  date_group: '2026-12-28'
+  kind: game
+  captured_at: '2026-12-28T02:34:02.974Z'
+  found_in:
+  - astra-late-ja-live
+  link_in_author_reply: false
+  original_url: https://ambivra.net/games/opus-56/
+  http_status: 200
+  landing_title: ノハラノサウルス（Opus 5.6 改良版） | Ambivra
+  checked_at_utc: '2026-12-28T02:41:46.786834+00:00'
+  checked_at_beijing: '2026-12-28T10:41:46+08:00'
+  written_at_utc: '2026-12-28T02:51:14.595188+00:00'
+  written_at_beijing: '2026-12-28T10:51:14+08:00'
+  prompt_ids:
+  - p1-007
+```
+
+<a id="search-log-2026-12-28"></a>
+### 检索矩阵与限制
+
+- 本模型12次最新/热门搜索尝试，8次取得帖子（含中途报错的部分结果）。已保存25日结果不重抓，后续补查26—28日。
+- 检索含型号别名、多语种游戏/Prompt、🎮/链接/评论线索、类型、引擎、部署域名和作者线程；无法见到的隐藏/折叠评论、滚动上限之后及本轮截止后的记录仍可能遗漏。
+- X报错/登录限制不当作没有新作品；公开HTTP200也可能只是X空壳。本轮主要证据来自已登录可见页面、作者公开全文和真实链接实体。
+- 核验记录：[三模型增量报告](../multimodel-x-increment-2026-12-25/research-report-28.md)。
+
+| 检索名 | 排序 | 查询 | 帖数 | 快照/上限 | 结束UTC | 终止原因 |
+|---|---|---|---|---|---|---|
+| opus-28-recent-live | live | "Opus 5.6" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 0 | 2/22 | 2026-12-28T02:36:22.248Z | X-error |
+| opus-late-aliases-live | live | ("Opus 5.6" OR Opus5.6 OR "claude-opus-5-6") (game OR games OR 游戏 OR ゲーム OR playable) since:2026-12-25 | 0 | 2/18 | 2026-12-28T02:36:17.186Z | X-error |
+| opus-latest-live | live | "Opus 5.6" (game OR games OR playable OR gameplay OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-22_03:58:11_UTC until:2026-12-25_16:00:00_UTC | 0 | 2/24 | 2026-12-25T10:40:33.750Z | X-error |
+| opus-recovery-game-top | top | "Opus 5.6" game since:2026-12-22 | 32 | 16/16 | 2026-12-25T10:44:41.008Z | scroll-limit |
+| opus-short-games-live | live | "Opus 5.6" game since:2026-12-22 until:2026-12-26 | 40 | 18/18 | 2026-12-25T10:40:22.877Z | scroll-limit |
+| opus-short-games-top | top | "Opus 5.6" game since:2026-12-22 until:2026-12-26 | 0 | 2/18 | 2026-12-25T10:40:31.837Z | X-error |
+| opus-simple-engine-live | live | "Opus 5.6" (Three.js OR Blender OR Unreal) since:2026-12-22 | 32 | 14/14 | 2026-12-25T10:57:34.203Z | scroll-limit |
+| opus-simple-engine-top | top | "Opus 5.6" (Three.js OR Blender OR Unreal) since:2026-12-22 | 10 | 6/14 | 2026-12-25T10:58:00.382Z | scroll-limit |
+| opus-simple-prompt-live | live | "Opus 5.6" prompt since:2026-12-22 | 28 | 14/14 | 2026-12-25T10:55:21.877Z | scroll-limit |
+| opus-simple-prompt-top | top | "Opus 5.6" prompt since:2026-12-22 | 27 | 14/14 | 2026-12-25T10:55:54.810Z | scroll-limit |
+| opus-simple-types-live | live | "Opus 5.6" (FPS OR RPG OR racing OR horror) since:2026-12-22 | 32 | 14/14 | 2026-12-25T10:56:26.982Z | scroll-limit |
+| opus-simple-types-top | top | "Opus 5.6" (FPS OR RPG OR racing OR horror) since:2026-12-22 | 27 | 14/14 | 2026-12-25T10:56:59.479Z | scroll-limit |
+### Sources
+
+- [公开来源](https://x.com/niclasvestlund/status/2136383808857411667)
+- [公开来源](https://x.com/SestinaTW/status/2136302820014039460)
+- [公开来源](https://x.com/q_yeon_gyu_kim/status/2135530031732715714)
+- [公开来源](https://x.com/lee76joseph/status/2136406737095913962)
+- [公开来源](https://x.com/itsak1to/status/2136221746223075797)
+- [公开来源](https://x.com/vik_phx/status/2136303134100083165)
+- [公开来源](https://x.com/laurgrowth/status/2135405034997506299)
+- [公开来源](https://x.com/EloryAI/status/2135909561336733975)
+- [公开来源](https://x.com/F1nn_2010/status/2136994858925482376)
+- [公开来源](https://x.com/nananaoto_Ambvr/status/2137347812694294709)
+- [公开来源](https://x.com/0chob/status/2135860070126653730)

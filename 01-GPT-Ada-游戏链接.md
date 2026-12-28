@@ -164,3 +164,76 @@
 - [公开来源](https://x.com/OpenAI/status/2135014459173445999)
 - [GPT-Ada / Voyager可用性](https://openai.com/index/voyager/)
 - [官方两款游戏与Prompt原文](https://openai.com/index/next-generation-game-development/)
+
+<a id="refresh-2026-12-28"></a>
+## 12月22—28日增量更新（GPT-Ada）
+
+- 本轮恢复写入时间：2026-12-28T10:51:14+08:00；检索从上次截止 2026-12-22T11:56:33+08:00 后开始，已保存25日结果继续使用原始抓取时间。
+- 原帖发布时间与本次added=2026-12-28分开；新增收录不等于今天才开始制作。
+- 最新、热门、多语种、类型/引擎/域名与作者评论均独立记录；不保证隐藏/折叠评论及搜索滚动上限之后无遗漏。
+- 型号核实以原作者/制作方公开声明为准，不是提供商后台审计。协作、旧作改造、源码/下载/预告/可玩类型分别标注。
+- URL为真实入口；source/link_source为公开证据。Prompt未取得真实游戏URL时game_url=null，不拿X链接顶替，不从演示反推输入。
+- 页面可访问≠已试玩。没有注册、授权第三方账号、进入后台、付费抓取、发送索取评论或安装执行游戏。
+
+**本轮新增0个确认入口**（0游戏/可玩原型＋0相关入口），0项同作更新另列；累计2个确认入口。
+
+- 本轮没有建立新的“原作者GPT-Ada声明＋独立真实游戏入口”双证据。现有2款官方研究预览不重复计数，不能把采访/转载算新作品。
+- 官方页复查UTC：2026-12-28T02:18:27.478703+00:00；仍为3个原文Prompt块，内容与22日收录逐字一致。
+
+### 同作更新（不增加新作品数量）
+
+| 更新ID | 旧记录 | 内容 | 原帖时间 | 新入口 | 来源 |
+|---|---|---|---|---|---|
+
+### 归属不足 / 非新增候选（不计入确认数量）
+
+| 线索 | 候选网址 | 来源 | 原因 |
+|---|---|---|---|
+| Frontline（第三方Ada宣传） | [候选网址](https://frontline.hydralabs.ai) | [公开来源](https://x.com/akashkhan74040/status/2137211107999920368) | 目前只有分享者转述HydraLabs的开发/型号与API宣传；游戏及模型文档请求均403防护页，未取得制作方原始声明或官方Ada授权/路由证据。与Voyager邀请制分开标注，不强算Ada确认作品。 |
+| CRITTERZ / Bite Size Town转载 | [候选网址](https://openai.com/index/next-generation-game-development/) | [公开来源](https://x.com/BeyondHypeHQ/status/2136267932468695086) | 官方原2作品已经22日收录；新转载不计新游戏，官方3条Prompt复查逐字不变。 |
+
+### 未取得真实入口的线索
+
+- [模型使用权与新作品](https://openai.com/index/voyager/)：模型开放权仍是获批机构；免费/无审查促销站不是官方游戏作品，不访问领取或传播承诺。
+
+### 本轮新增及更新metadata
+
+<a id="search-log-2026-12-28"></a>
+### 检索矩阵与限制
+
+- 本模型26次最新/热门搜索尝试，24次取得帖子（含中途报错的部分结果）。已保存25日结果不重抓，后续补查26—28日。
+- 检索含型号别名、多语种游戏/Prompt、🎮/链接/评论线索、类型、引擎、部署域名和作者线程；无法见到的隐藏/折叠评论、滚动上限之后及本轮截止后的记录仍可能遗漏。
+- X报错/登录限制不当作没有新作品；公开HTTP200也可能只是X空壳。本轮主要证据来自已登录可见页面、作者公开全文和真实链接实体。
+- 核验记录：[三模型增量报告](../multimodel-x-increment-2026-12-25/research-report-28.md)。
+
+| 检索名 | 排序 | 查询 | 帖数 | 快照/上限 | 结束UTC | 终止原因 |
+|---|---|---|---|---|---|---|
+| ada-28-26-live | live | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-25_16:00:00_UTC until:2026-12-26_16:00:00_UTC | 48 | 18/18 | 2026-12-28T02:27:55.100Z | scroll-limit |
+| ada-28-26-top | top | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-25_16:00:00_UTC until:2026-12-26_16:00:00_UTC | 49 | 18/18 | 2026-12-28T02:28:43.571Z | scroll-limit |
+| ada-28-27-live | live | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-26_16:00:00_UTC until:2026-12-27_16:00:00_UTC | 40 | 18/18 | 2026-12-28T02:29:36.735Z | scroll-limit |
+| ada-28-27-top | top | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-26_16:00:00_UTC until:2026-12-27_16:00:00_UTC | 37 | 18/18 | 2026-12-28T02:30:29.920Z | scroll-limit |
+| ada-28-28-live | live | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-27_16:00:00_UTC until:2026-12-28_16:00:00_UTC | 45 | 18/18 | 2026-12-28T02:31:28.089Z | scroll-limit |
+| ada-28-28-top | top | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-27_16:00:00_UTC until:2026-12-28_16:00:00_UTC | 45 | 18/18 | 2026-12-28T02:32:15.917Z | scroll-limit |
+| ada-28-links-live | live | "GPT-Ada" (🎮 OR "play here" OR "in replies" OR "in comments" OR 试玩 OR 链接 OR リンク) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 40 | 16/16 | 2026-12-28T02:34:35.788Z | scroll-limit |
+| ada-28-links-top | top | "GPT-Ada" (🎮 OR "play here" OR "in replies" OR "in comments" OR 试玩 OR 链接 OR リンク) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 33 | 16/16 | 2026-12-28T02:35:17.788Z | scroll-limit |
+| ada-28-prompt-live | live | "GPT-Ada" (prompt OR 提示词 OR 提示詞 OR プロンプト OR 프롬프트) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 40 | 18/18 | 2026-12-28T02:33:04.358Z | scroll-limit |
+| ada-28-prompt-top | top | "GPT-Ada" (prompt OR 提示词 OR 提示詞 OR プロンプト OR 프롬프트) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 35 | 18/18 | 2026-12-28T02:33:51.785Z | scroll-limit |
+| ada-28-recent-live | live | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 7 | 6/22 | 2026-12-28T02:26:48.471Z | no-new-after-5-scrolls |
+| ada-28-recent-top | top | "GPT-Ada" (game OR games OR playable OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 3 | 6/22 | 2026-12-28T02:27:08.322Z | no-new-after-5-scrolls |
+| ada-28-types-live | live | "GPT-Ada" (FPS OR RPG OR racing OR shooter OR horror OR sandbox OR simulator OR 赛车 OR 跑酷 OR 塔防) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 28 | 16/16 | 2026-12-28T02:36:01.236Z | scroll-limit |
+| ada-28-types-top | top | "GPT-Ada" (FPS OR RPG OR racing OR shooter OR horror OR sandbox OR simulator OR 赛车 OR 跑酷 OR 塔防) since:2026-12-25_10:40:00_UTC until:2026-12-28_16:00:00_UTC | 0 | 2/16 | 2026-12-28T02:36:12.172Z | X-error |
+| ada-late-aliases-live | live | ("GPT-Ada" OR "GPT Ada" OR GPTAda) (game OR games OR 游戏 OR ゲーム OR prompt) since:2026-12-25 | 46 | 16/16 | 2026-12-28T02:35:30.752Z | scroll-limit |
+| ada-late-aliases-top | top | ("GPT-Ada" OR "GPT Ada" OR GPTAda) (game OR games OR 游戏 OR ゲーム OR prompt) since:2026-12-25 | 22 | 13/16 | 2026-12-28T02:36:07.069Z | X-error |
+| ada-latest-live | live | "GPT-Ada" (game OR games OR playable OR gameplay OR 游戏 OR 遊戲 OR ゲーム OR 게임 OR juego OR jogo OR jeu OR spiel OR игра OR oyun OR permainan OR بازی) since:2026-12-22_03:56:33_UTC until:2026-12-25_16:00:00_UTC | 0 | 2/24 | 2026-12-25T10:40:24.696Z | X-error |
+| ada-short-games-live | live | "GPT Ada" game since:2026-12-22 until:2026-12-26 | 40 | 16/18 | 2026-12-25T10:40:18.826Z | X-error |
+| ada-simple-3d-live | live | "GPT-Ada" (Blender OR Unreal OR physics) since:2026-12-22 | 39 | 14/14 | 2026-12-25T10:53:13.577Z | scroll-limit |
+| ada-simple-3d-top | top | "GPT-Ada" (Blender OR Unreal OR physics) since:2026-12-22 | 22 | 14/14 | 2026-12-25T10:53:45.665Z | scroll-limit |
+| ada-simple-all-live | live | "GPT-Ada" game since:2026-12-22 | 42 | 14/14 | 2026-12-25T10:51:01.982Z | scroll-limit |
+| ada-simple-all-top | top | "GPT-Ada" game since:2026-12-22 | 28 | 14/14 | 2026-12-25T10:51:34.997Z | scroll-limit |
+| ada-simple-prompt-live | live | "GPT-Ada" prompt since:2026-12-22 | 34 | 14/14 | 2026-12-25T10:52:08.482Z | scroll-limit |
+| ada-simple-prompt-top | top | "GPT-Ada" prompt since:2026-12-22 | 20 | 14/14 | 2026-12-25T10:52:41.264Z | scroll-limit |
+| ada-simple-zh-live | live | "GPT-Ada" (游戏 OR ゲーム OR 게임) since:2026-12-22 | 40 | 14/14 | 2026-12-25T10:54:17.584Z | scroll-limit |
+| ada-simple-zh-top | top | "GPT-Ada" (游戏 OR ゲーム OR 게임) since:2026-12-22 | 27 | 14/14 | 2026-12-25T10:54:49.694Z | scroll-limit |
+### Sources
+
+- [官方旧Prompt块复查（逐字不变）](https://openai.com/index/next-generation-game-development/)
