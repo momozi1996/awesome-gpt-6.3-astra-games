@@ -6158,3 +6158,497 @@
   note: X原帖给游戏广场与三模型分工，制作方页面明确Opus5.6改良版按钮；七阶段恐龙成长是制作方说明，未通关，不能拿Astra版或Fable版网址替代。
   author: nananaoto｜Ambivra・NowNext開発中
   source: https://x.com/nananaoto_Ambvr/status/2137347812694294709
+- id: c23-013
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Afterviel（3D游戏原型）"
+  url: https://afterviel.vercel.app
+  tags:
+  - 3D
+  - 原型
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确GPT6.3Astra与38条Prompt、88分钟制作，数字为作者说法；不把38条未公开输入反推为完整Prompt。"
+  author: Joshua
+  source: https://x.com/oxgeek/status/2137940220372820096
+- id: c23-014
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Ashes of Devotion（生存冒险）"
+  url: https://patch.gg/games/tannic-apolo/ashes-of-devotion-2
+  tags:
+  - 生存
+  - 探索
+  - 驾驶
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确Astra6.3制作12小时后持续打磨，含搜刮/伙伴/战斗；未独立通关或验证耗时。"
+  author: SANSKAR KHARE
+  source: https://x.com/Sanskarkhare7/status/2137939191527063617
+- id: c23-015
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Coinstronauts · To the Moon（三消）"
+  url: https://coinstronauts-to-the-moon.luckycabin11.chatgpt.site/
+  tags:
+  - 三消
+  - 休闲
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确ChatGPTAstra6.3制作三消，金额/加密主题属于游戏，不是现实投资策略；与同作者旧FPS不同项目。"
+  author: Coinstronauts
+  source: https://x.com/coinstronauts/status/2137937687181197331
+- id: c23-016
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Heart Grove（水流开门）"
+  url: https://heartgrove.vercel.app
+  tags:
+  - 解谜
+  - 自然
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确重建自己四月GameJam原型，Astra6.3实现水流与花朵开门；不是从空目录原创，参赛状态未后台审计。"
+  author: "Ionut «John» Burchi"
+  source: https://x.com/burconsult/status/2137929582540210672
+- id: c23-017
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Gilli Danda（印度街头木棒游戏）"
+  url: https://abhishekyadavz.github.io/GilliDanda/
+  tags:
+  - 体育
+  - 3D
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Astra6.3重做街头游戏，1v1/3v3/5v5是作者描述；本轮未多人测试或核验计分规则。"
+  author: Abhishek Yadav
+  source: https://x.com/abhishek_io/status/2137925187073126627
+- id: c23-018
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "GogoYay（在线小游戏合集）"
+  url: https://gogoyay.com
+  tags:
+  - 合集
+  - 休闲
+  status: "合集页可访问（未逐项试玩）"
+  added: '2026-12-31'
+  note: "作者明确6.3Astra从想法到上线制作小游戏站，按一个合集入口计数，不把各子游戏全部计为已验证作品。"
+  author: overtrue
+  source: https://x.com/overtrue666/status/2137919504890146998
+- id: c23-019
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "No Air（圣诞版本）"
+  url: https://max7.dev/games/no-air
+  tags:
+  - 太空
+  - 3D
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确GPT6.3Astra+Three.js+WebGPU，落地时奏响JingleBells是圣诞版机制；只记录本轮新收入口，不把它当从零新作。"
+  author: Max7
+  source: https://x.com/max7dev/status/2137919070469066993
+- id: c23-020
+  collection: 23
+  model: GPT-6.3 Astra
+  title: "Are You Leaving（停车场抢位）"
+  url: https://are-you-leaving.vercel.app
+  tags:
+  - 停车
+  - 联机
+  - 3D
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Codex中Astra6.3制作，盯车灯/跟随购物者/抢车位；同页GitHub只是源码，单人/联机未独立试玩。"
+  author: Srinivas Sivaratri
+  source: https://x.com/SrinivasSi78619/status/2137917618925470027
+- id: c24-001
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Nairobi Expressway（标致504驾驶）"
+  url: https://nairobi-expressway.pages.dev
+  tags:
+  - 驾驶
+  - Blender
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "作者明确Astra6.3+Blender，用Peugeot504行驶内罗毕高速；真实地图准确性、驾控和完整流程未独立验收。"
+  author: "🏁🏁"
+  source: https://x.com/craigxck/status/2138300896450658434
+- id: c24-002
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Rojineko（猫咪攀爬）"
+  url: https://rojineko.zokko.dev
+  tags:
+  - 猫咪
+  - 探索
+  - 协作
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "开发者公开GPT6.3Astra+Opus5.6协作，猫爬墙/屋顶/追逐和推物体为作者说明；同URL按各型号参与记，不说任一单独生成。"
+  author: zokko
+  source: https://x.com/zokko_dev/status/2138049886235009206
+- id: c24-003
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "CrazyGol（月球足球）"
+  url: https://crazygol.pages.dev
+  tags:
+  - 足球
+  - Three.js
+  - 协作
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原帖明确Opus5.6+Astra6.3+Three.js制作，P2P1v1和月球物理是作者说明，未多人连接测试。"
+  author: Mr.Dantas
+  source: https://x.com/Dants2077/status/2138272075387203670
+- id: c24-004
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Little Acre（跨星球割草经营）"
+  url: https://little-acre-orchard-reach.tansesame8.chatgpt.site/
+  tags:
+  - 经营
+  - 割草
+  - 星球
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确GPTAstra6.3制作，30小星球/外星合同/升级剪草机是作者描述，未验收全部地图与经济。"
+  author: Generational Prompter
+  source: https://x.com/random_9a3f2/status/2138052550146617758
+- id: c24-005
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Conquest（Clone Wars风格多人街机）"
+  url: https://thorsteingames.com/conquest
+  tags:
+  - 街机
+  - 联机
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者说让Astra6.3复建GameCube风格Conquest并加在线联机；14小时是作者说法，未多人试玩或核查IP许可。"
+  author: CWalks
+  source: https://x.com/craigwalker1123/status/2138474900667117595
+- id: c24-006
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Alpine Express（山地列车竞速）"
+  url: https://alpine-express.vercel.app
+  tags:
+  - 竞速
+  - 列车
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "作者明确Astra6.3GameBuilders挑战制作，山地铁路和限时登顶是公开描述，未独立通关。"
+  author: Sanjay Paswan
+  source: https://x.com/unofficialsanju/status/2138465258310455583
+- id: c24-007
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Mountain Bike River Trail（山地骑行）"
+  url: https://tinygamer.io/game/mountain-bike-river-trail
+  tags:
+  - 骑行
+  - Three.js
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确Three.js和GPTAstra6.3，浏览器可玩的山地自行车；未实际试玩或独立质量验收。"
+  author: Tim Lee
+  source: https://x.com/timothytech2025/status/2138381679530267042
+- id: c24-008
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Dan 3D Chess（电影化棋局）"
+  url: https://dan.dev/chess/
+  tags:
+  - 棋类
+  - 3D
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "最新原作者明确Made with Astra6.3，新增攻击和环境是旧作品迭代；作为首次收录而不是宣称今日从零制作，不归为Opus。"
+  author: Dan
+  source: https://x.com/dandotdev_/status/2138425009940885895
+- id: c24-009
+  collection: 24
+  model: GPT-6.3 Astra
+  title: "Demae（跨年荞麦面配送）"
+  url: https://3amgames.kote2.tokyo/en/g/demae/
+  tags:
+  - 配送
+  - 竞速
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确GPT6.3Astra/T3Code/kote2BuilderAIOS，4小时1分和1.69亿Token为作者自述，不是本轮后台计费审计。"
+  author: kote2(こてつ)
+  source: https://x.com/kote2/status/2138489059005886895
+- id: c24-010
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Rojineko（猫咪攀爬）"
+  url: https://rojineko.zokko.dev
+  tags:
+  - 猫咪
+  - 探索
+  - 协作
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "开发者公开GPT6.3Astra+Opus5.6协作，未披露细化分工；记录共同参与，不能把美术/编程分工自行补写。"
+  author: zokko
+  source: https://x.com/zokko_dev/status/2138049886235009206
+- id: c24-011
+  collection: 24
+  model: Claude Opus 5.6
+  title: "CrazyGol（月球足球）"
+  url: https://crazygol.pages.dev
+  tags:
+  - 足球
+  - Three.js
+  - 协作
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原帖明确Opus5.6+Astra6.3+Three.js制作，记录两型号共同贡献，不是Opus独立作品。"
+  author: Mr.Dantas
+  source: https://x.com/Dants2077/status/2138272075387203670
+- id: c24-012
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Snakes and Ladders 3D（蛇梯棋）"
+  url: https://snakeandladder-ebon.vercel.app
+  tags:
+  - 棋类
+  - 3D
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "作者明确ClaudeOpus5.6制作三维蛇梯棋；只核验公开归属和访问，未多人或完整规则验收。"
+  author: Not For You
+  source: https://x.com/NotForYouIN/status/2137941342345167035
+- id: c24-013
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Throttle Ridge（摩托与自行车竞速）"
+  url: https://throttle-ridge.vercel.app
+  tags:
+  - 竞速
+  - Three.js
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6+Three.js制作，可在线和朋友比赛车；本轮未多人测试或操控验收。"
+  author: Shakib
+  source: https://x.com/Iamshakibali/status/2137937853200101614
+- id: c24-014
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Yellow Shift NYC（纽约驾驶）"
+  url: https://yellow-shift-nyc.vercel.app
+  tags:
+  - 驾驶
+  - Blender
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6+Blender+Three.js制作，六小时为作者说法，真实城市复建准确性未独立审计。"
+  author: Ekta
+  source: https://x.com/ektelligence/status/2137914947170685301
+- id: c24-015
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Hark Falls（神秘小镇风格探索）"
+  url: https://hark-falls.vercel.app
+  tags:
+  - 开放世界
+  - 探索
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6制作GravityFalls风格开放世界；不是官方IP产品，未独立通关。"
+  author: Atharva Gupta
+  source: https://x.com/IamAtharvaGupta/status/2137616422306300169
+- id: c24-016
+  collection: 24
+  model: Claude Opus 5.6
+  title: "废岛十六人（单人回合制RPG）"
+  url: https://plicy.net/GamePlay/246134
+  tags:
+  - RPG
+  - 回合制
+  - 日文
+  status: "HTTP 403（未确认访问）"
+  added: '2026-12-31'
+  note: "作者明确ClaudeOpus5.6试作，发布于PLiCy；免费和完整性按公开页面，不代表本轮完成试玩。"
+  author: LED
+  source: https://x.com/nniconico/status/2138294377936298154
+- id: c24-017
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Level Minus Two（劫案原型）"
+  url: https://levelminustwo.vercel.app
+  tags:
+  - 潜行
+  - Three.js
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确36个助手分工Opus5.6+Three.js制作；助手人数和超真实是作者自述，不是后台调用或质量审计。"
+  author: Nuri Fischer
+  source: https://x.com/thenuridev/status/2138288986720497794
+- id: c24-018
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Mud Wheels（越野救援）"
+  url: https://mud-wheels.mindblown.ai
+  tags:
+  - 驾驶
+  - 联机
+  - 越野
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6×Three.js，新增职业与多人模式；10车辆与4K照片为作者说明，作为本轮首次收录而非全新从零。"
+  author: "Mindblown 🤯"
+  source: https://x.com/mindblown_ai/status/2137958282786746876
+- id: c24-019
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Calving Run（雪山竞速）"
+  url: https://calving-run.vercel.app
+  tags:
+  - 滑雪
+  - 竞速
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6制作，雪山先到山脚是游戏设定，不是物理真实结论。"
+  author: Ekta
+  source: https://x.com/ektelligence/status/2138340497085374958
+- id: c24-020
+  collection: 24
+  model: Claude Opus 5.6
+  title: "Halcyon Circuit（世界切换竞速）"
+  url: https://halcyon-circuit.pages.dev
+  tags:
+  - 竞速
+  - 世界切换
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6两小时制作，一条隧道从夕阳海岸到霓虹夜城；未独立验证全部场景和音频。"
+  author: Dither
+  source: https://x.com/ditherxyz/status/2138426457755992388
+- id: c25-001
+  collection: 25
+  model: Claude Opus 5.6
+  title: "VIVANT（邮轮丧尸生存）"
+  url: https://benswk.itch.io/vivant
+  tags:
+  - 丧尸
+  - 俯视
+  - 生存
+  status: "访问失败（不等于永久失效）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6制作1980年代豪华邮轮生存游戏，13区域/4甲板为公开描述，未完整试玩。"
+  author: Ben
+  source: https://x.com/Ben_swk_/status/2138448445723558130
+- id: c25-002
+  collection: 25
+  model: Claude Opus 5.6
+  title: "落花小城（动漫3D世界）"
+  url: https://luohua-phz.pages.dev
+  tags:
+  - 探索
+  - Meshy
+  - 3D
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确ClaudeOpus5.6+Meshy制作，Opus录制剪辑视频；不把Meshy模型归为Opus原生资产生成。"
+  author: 余温
+  source: https://x.com/gkxspace/status/2137495909508558906
+- id: c25-003
+  collection: 25
+  model: Claude Opus 5.6
+  title: "BMSCE Backgate（班加罗尔漫游）"
+  url: https://suhanii-23.github.io/bmsce-backgate/
+  tags:
+  - 探索
+  - 3D
+  status: "可探索场景页可访问（未试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6搭建校园周边，可走跳跑；按探索场景不夸大完整游戏闭环，地理准确性未审计。"
+  author: Suhani
+  source: https://x.com/Suhanii2305/status/2138469134010810601
+- id: c25-004
+  collection: 25
+  model: Claude Opus 5.6
+  title: "GTA杭州 v0.2.4（西湖漫游）"
+  url: https://gta-hangzhou-v022.vercel.app
+  tags:
+  - 探索
+  - 驾驶
+  - Meshy
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确Opus5.6写地图和玩法、Meshy T3 Preview做行人游客，资产分工保留；未核验全部十景路线。"
+  author: Kin
+  source: https://x.com/KinGao476942/status/2138096813311971630
+- id: c25-005
+  collection: 25
+  model: Claude Opus 5.6
+  title: "Breakline 7（格斗）"
+  url: https://breakline-7.vercel.app
+  tags:
+  - 格斗
+  - ImagineArt
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6×ImagineArt API制作Tekken风格小游戏；素材来自外部API，不说Opus独立生成所有美术。"
+  author: Sam
+  source: https://x.com/samm_gtm/status/2137988308424970406
+- id: c25-006
+  collection: 25
+  model: Claude Opus 5.6
+  title: "Quiet Neighbor（邻居与幽灵）"
+  url: https://chayalex1.github.io/quiet-neighbor/
+  tags:
+  - 探索
+  - Blender
+  - Earshot
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者分工明确Opus5.6代码、Blender角色房间、Earshot音效；外部声音不算Opus原生音效。"
+  author: Alex Vent.
+  source: https://x.com/AlesInform/status/2137944954122936533
+- id: c25-007
+  collection: 25
+  model: Claude Opus 5.6
+  title: "Timberline（狩猎游戏）"
+  url: https://bigal1486.github.io/timberline/
+  tags:
+  - 探索
+  - 动作
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "作者明确Opus5.6制作，游玩有趣/真实为作者评价；未完整试玩或独立图形验收。"
+  author: BigAL
+  source: https://x.com/BigAL1486/status/2137696170374005168
+- id: c25-008
+  collection: 25
+  model: Claude Opus 5.6
+  title: 玩具电游城 · 六台复古街机3D模型
+  url: https://cyber-tv.jp/arcade
+  tags:
+  - 游戏资产
+  - 模型
+  status: "源码页可访问（非即时试玩）"
+  added: '2026-12-31'
+  note: "作者同一Opus5.6×Blender游戏开发线程公开6台模型资源页；这是资产目录，游戏计划2027年1月3日上线，不能算已上线游戏，本轮未下载/运行模型文件。"
+  author: "RYUTO｜サイバーTV 🎬 AI Creator"
+  source: https://x.com/CiverTV/status/2137824793760276622
+- id: c25-009
+  collection: 25
+  model: Claude Opus 5.6
+  title: "Knock Wood（积木与拳击）"
+  url: https://www.wundr.fun/@goyush/knock-wood
+  tags:
+  - 动作
+  - 积木
+  status: "页面可访问（未实际试玩）"
+  added: '2026-12-31'
+  note: "原作者明确使用Opus5.6把Jenga与拳击结合，并给出同作真实入口；未实际试玩。"
+  author: Aayush
+  source: https://x.com/AayushGoyal00/status/2138488378115121287

@@ -2,14 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-blue)](README-KR.md)
 
-## 【GPT-6.3 Astra 게임 컬렉션, 🎯 452건 수록 ✅】
+## 【GPT-6.3 Astra 게임 컬렉션, 🎯 489건 수록 ✅】
 > 브라우저에서 바로 즐길 수 있는 최신 AI / 실험적 / 인디 게임을 계속 수집합니다. GPT-6.3 Astra, GPT-Ada, Claude Opus 5.6 등 모델별로 수록하며 각 항목에 모델을 표기합니다.
 > 이 저장소는 커뮤니티가 정리한 비공식 프로젝트입니다. 링크와 짧은 소개만 수록하며 게임 콘텐츠는 미러링하지 않습니다.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/게임-452-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28-blue)]()
+[![Games](https://img.shields.io/badge/게임-489-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--31-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra 게임 컬렉션 정보도" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -49,12 +49,20 @@
 <a id="recent"></a>
 ## 최근 업데이트
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--28-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-47%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-215%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-23-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--31-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-37%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-223%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-25-informational)]()
 
-🆕 12-22~28에 47개 항목·8개 지시 유닛 추가. 현재 452건 / 23개 컬렉션 / 215유닛.
+🆕 12-28~31에 37개 항목·8개 지시 유닛 추가. 현재 489건 / 25개 컬렉션 / 223유닛.
 
 <details>
 <summary>펼치기: Release Note 및 전체 컬렉션 상세</summary>
+
+### 📢 Release Note · 2026-12-31 (12-28~12-31 보충 수록)
+
+- 🆕 **GPT-6.3 Astra 신규 확인 항목 17개**: 게임 / 플레이 가능 프로토타입 16개 + 관련 항목 1개
+- 🆕 **Claude Opus 5.6 신규 확인 항목 20개**: 게임 / 플레이 가능 프로토타입 18개 + 관련 항목 2개. 누적 39개 항목; GPT-Ada는 이번 0개
+- 🔗 **2모델 협업 동일 작품 2건**: Rojineko, CrazyGol은 Astra와 Opus 5.6에 각 1건씩 기록하고 원본 데이터대로 유지해 병합하지 않음
+- 🔥 **공개 지시 유닛 8개 추가**: GPT-6.3 Astra 3개 + Claude Opus 5.6 5개. 누적 223유닛(Astra 208 + Ada 3 + Opus 5.6 12)
+- 📄 Astra / Opus 5.6의 6개 md에 12-28~12-31 증가분을 추가했고, GPT-Ada 2개 md에는 재확인 결과(0개 추가)를 기록
 
 ### 📢 Release Note · 2026-12-28 (12-22 야간~12-28 보충 수록)
 
@@ -95,6 +103,7 @@
 
 | 추가일 | 이름 | 컬렉션 | 태그 |
 |---|---|---|---|
+| 🆕 NEW 2026-12-31 | 37건 추가 (Afterviel, Rojineko, VIVANT 등) | 컬렉션 23~25 | 레이싱 / 탐험 / 드라이빙 / 서바이벌 |
 | 🆕 NEW 2026-12-28 | 47건 추가 (Ants of Empire, Solarpunk 2047, Saltlight 등) | 컬렉션 21~23 | Three.js / 레이싱 / 플랫포머 / 슈팅 |
 | 🆕 2026-12-22 | 44건 추가 (Skywake Festival Run, Perigee, CRITTERZ 등) | 컬렉션 19~21 | 퍼즐 / 레이싱 / 탐험 / 모델 비교 |
 | 🆕 2026-12-20 | 43건 추가 (Compute Frontier v4.4, Birds Coast 등) | 컬렉션 15~19 | 탐험 / 비행 / 경영 / 일본어 |
@@ -104,7 +113,7 @@
 | 2026-12-14 | 98건 추가 (HOLLOW WAKE 2.0, SHUTO: EDENFALL 등) | 컬렉션 3~8 | 인디 게임 / 3D / 탐험 / 레이싱 / 슈팅 |
 | 2026-12-13 | 56건 수록 (Aftershock, Mossmere, Jozi Rush 등) | 컬렉션 1~3 | 캐주얼 / 3D / 시뮬레이션 / 아트 실험 / 슈팅 |
 
-### 📚 현재 전체 컬렉션 (`games.yaml` · 23개 컬렉션 / 452건)
+### 📚 현재 전체 컬렉션 (`games.yaml` · 25개 컬렉션 / 489건)
 
 | 컬렉션 | 건수 | id 범위 | 추가일 | 고빈도 태그 | 표시 |
 |---|---|---|---|---|---|
@@ -130,9 +139,11 @@
 | 컬렉션 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 탐험 / 레이싱 / 일본어 | — |
 | 컬렉션 21 | 20 | c21-001 ~ c21-020 | 12-22 (5) + 12-28 (15) | 플랫포머 / 슈팅 / 리듬 | 🆕 +15 |
 | 컬렉션 22 | 20 | c22-001 ~ c22-020 | 2026-12-28 | Three.js / 레이싱 / 캐주얼 | 🆕 NEW |
-| 컬렉션 23 | 12 | c23-001 ~ c23-012 | 2026-12-28 | 협업 / 레이싱 / 산수 | 🆕 NEW |
+| 컬렉션 23 | 20 | c23-001 ~ c23-020 | 12-28 (12) + 12-31 (8) | 협업 / 레이싱 / 산수 / 드라이빙 | 🆕 +8 |
+| 컬렉션 24 | 20 | c24-001 ~ c24-020 | 2026-12-31 | 레이싱 / 탐험 / 드라이빙 / 서바이벌 | 🆕 NEW |
+| 컬렉션 25 | 9 | c25-001 ~ c25-009 | 2026-12-31 | 탐험 / 액션 / 좀비 / 격투 | 🆕 NEW |
 
-> 본문은 컬렉션 1~8까지만 전개하며, 컬렉션 9~23은 `games.yaml`에 수록되었고 12-15 이후 추가분에는 스크린샷을 추가하지 않았습니다.
+> 본문은 컬렉션 1~8까지만 전개하며, 컬렉션 9~25은 `games.yaml`에 수록되었고 12-15 이후 추가분에는 스크린샷을 추가하지 않았습니다.
 
 </details>
 
@@ -141,7 +152,7 @@
 <a id="prompts"></a>
 ## 공개 프롬프트 발췌
 
-> 복사 가능한 지시 유닛 총 215개: GPT-6.3 Astra 205개(12-28에 5개 추가), GPT-Ada 3개, Claude Opus 5.6 7개(12-28에 3개 추가). 하나의 출처에 여러 라운드 지시가 포함될 수 있으므로 215개 게임은 아닙니다. 아래는 5건 발췌이며, 전문·메타정보·복사용 지시 블록은 프롬프트 파일에 있습니다.
+> 복사 가능한 지시 유닛 총 223개: GPT-6.3 Astra 208개(12-31에 3개 추가), GPT-Ada 3개, Claude Opus 5.6 12개(12-31에 5개 추가). 하나의 출처에 여러 라운드 지시가 포함될 수 있으므로 223개 게임은 아닙니다. 아래는 5건 발췌이며, 전문·메타정보·복사용 지시 블록은 프롬프트 파일에 있습니다.
 
 | id | 주제 / 라운드 | 프롬프트 발췌 | 언어 | 원문 완전성 | 전문 |
 |---|---|---|---|---|---|
@@ -151,7 +162,7 @@
 | p1-037 | 범인수선전 · 허천정 전투 | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 공개 원문 | [원문 보기](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | 고딕 벚꽃 · 게임 UI/HUD 키트 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 공개 원문 | [원문 보기](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[전체 프롬프트 보기: 215개 지시 유닛, 생략 없는 전문 →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[전체 프롬프트 보기: 223개 지시 유닛, 생략 없는 전문 →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 
@@ -168,7 +179,7 @@
 <a id="opus"></a>
 ## Claude Opus 5.6
 
-> 9건 · 2026-12-22 첫 수록｜독립 모델 전용 기록으로 다른 모델의 작품 귀속을 승계하지 않습니다. Claude Opus 5.6만 수록하며 Sonnet 5.6, 구 Opus, Astra 대조판은 섞지 않습니다. 전체 메타데이터와 공개 지시는 [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md), [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md) 참조.
+> 39건 · 2026-12-22 첫 수록｜독립 모델 전용 기록으로 다른 모델의 작품 귀속을 승계하지 않습니다. Claude Opus 5.6만 수록하며 Sonnet 5.6, 구 Opus, Astra 대조판은 섞지 않습니다. 전체 메타데이터와 공개 지시는 [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md), [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md) 참조.
 
 - **[Perigee (달이 되다)](https://tempura-code.github.io/perigee/)** — 탐험 / 모델 비교｜페이지 접근 가능(미플레이)｜`c20-017`
 - **[Cookie Hunter / Tidebloom](https://quimmedes.github.io/tidebloom/)** — 캐주얼 / 브라우저｜페이지 접근 가능(미플레이)｜`c20-018`
@@ -179,6 +190,36 @@
 - **[HARROW (SF 서바이벌 호러)](https://opengame.io/g/z7fcke5zr5)** — 공포 / WebGPU / Blender｜페이지 접근 가능(미플레이)｜`c21-003`
 - **[Skate City (Roblox)](https://roblox.com/games/138935927635820/Skate-City)** — 스케이트보드 / Roblox｜지역에 따라 Roblox 홈으로 이동(게임 접근 미확인)｜`c21-004`
 - **[Flisk · Opus 5.6 게임 필터 페이지](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — 컬렉션 / 모델 필터｜컬렉션/포털 페이지 접근 가능(항목별 미플레이)｜`c21-005`
+- **[Lill & Bell (기존 게임 폴리싱)](https://lillandbell.com)** — 멀티플레이 / 키즈 / 협업｜접근 실패(영구 소실로 단정하지 않음)｜`c23-003`
+- **[Asunder (아레나 슈터)](https://play.asunder.workers.dev)** — 슈팅 / 아레나 / 협업｜접근 실패(영구 소실로 단정하지 않음)｜`c23-004`
+- **[Cloudfall (젤다풍)](https://cloudfall.code-yeon-gyu.workers.dev)** — 모험 / 협업｜접근 실패(영구 소실로 단정하지 않음)｜`c23-005`
+- **[Demolition Crew 7 (건물 파괴)](https://demolitionteamno7.web.app)** — 파괴 / 멀티플레이｜페이지 접근 가능(미플레이)｜`c23-006`
+- **[Verano Bay (헬리콥터 게이트)](https://lag1r.github.io/verano-bay/)** — 비행 / Three.js｜페이지 접근 가능(미플레이)｜`c23-007`
+- **[Cold Smoke (스노모빌 레이싱)](https://cold-smoke-game.vercel.app)** — 레이싱 / 설원｜페이지 접근 가능(미플레이)｜`c23-008`
+- **[Night Cruise (야간 레이싱)](https://aff.laurgrowth.com/night-cruise)** — 레이싱｜접근 실패(영구 소실로 단정하지 않음)｜`c23-009`
+- **[Elory · 스트리트 레이싱 예고](https://elory.ai)** — 레이싱 / 대기 목록｜프로젝트/예고 페이지 접근 가능(즉시 플레이 불가)｜`c23-010`
+- **[Saltlight (Opus 비교판)](https://saltlight.veltor.space)** — 탐험 / 모델 비교｜페이지 접근 가능(미플레이)｜`c23-011`
+- **[노하라노사우루스 (공룡 성장 · Opus 버전)](https://ambivra.net/games/opus-56/)** — 산수 / 플랫포머 / 일본어｜페이지 접근 가능(미플레이)｜`c23-012`
+- **[Rojineko (고양이 등반)](https://rojineko.zokko.dev)** — 고양이 / 탐험 / 협업｜접근 실패(영구 소실로 단정하지 않음)｜`c24-010`
+- **[CrazyGol (달 축구)](https://crazygol.pages.dev)** — 축구 / Three.js / 협업｜페이지 접근 가능(미플레이)｜`c24-011`
+- **[Snakes and Ladders 3D (뱀사다리)](https://snakeandladder-ebon.vercel.app)** — 보드게임 / 3D｜접근 실패(영구 소실로 단정하지 않음)｜`c24-012`
+- **[Throttle Ridge (오토바이·자전거 레이싱)](https://throttle-ridge.vercel.app)** — 레이싱 / Three.js｜페이지 접근 가능(미플레이)｜`c24-013`
+- **[Yellow Shift NYC (뉴욕 드라이빙)](https://yellow-shift-nyc.vercel.app)** — 드라이빙 / Blender｜페이지 접근 가능(미플레이)｜`c24-014`
+- **[Hark Falls (신비한 마을 탐험)](https://hark-falls.vercel.app)** — 오픈 월드 / 탐험｜페이지 접근 가능(미플레이)｜`c24-015`
+- **[폐도 16인 (싱글 플레이 턴제 RPG)](https://plicy.net/GamePlay/246134)** — RPG / 턴제 / 일본어｜HTTP 403(접근 미확인)｜`c24-016`
+- **[Level Minus Two (강도 프로토타입)](https://levelminustwo.vercel.app)** — 잠입 / Three.js｜페이지 접근 가능(미플레이)｜`c24-017`
+- **[Mud Wheels (오프로드 구조)](https://mud-wheels.mindblown.ai)** — 드라이빙 / 멀티플레이 / 오프로드｜페이지 접근 가능(미플레이)｜`c24-018`
+- **[Calving Run (설산 레이싱)](https://calving-run.vercel.app)** — 스키 / 레이싱｜접근 실패(영구 소실로 단정하지 않음)｜`c24-019`
+- **[Halcyon Circuit (세계 전환 레이싱)](https://halcyon-circuit.pages.dev)** — 레이싱 / 세계 전환｜페이지 접근 가능(미플레이)｜`c24-020`
+- **[VIVANT (크루즈 좀비 서바이벌)](https://benswk.itch.io/vivant)** — 좀비 / 탑뷰 / 서바이벌｜접근 실패(영구 소실로 단정하지 않음)｜`c25-001`
+- **[낙화소성 (애니메이션 3D 월드)](https://luohua-phz.pages.dev)** — 탐험 / Meshy / 3D｜페이지 접근 가능(미플레이)｜`c25-002`
+- **[BMSCE Backgate (방갈로르 산책)](https://suhanii-23.github.io/bmsce-backgate/)** — 탐험 / 3D｜탐험 가능한 장면 페이지 접근 가능(미플레이)｜`c25-003`
+- **[GTA 항저우 v0.2.4 (시호 산책)](https://gta-hangzhou-v022.vercel.app)** — 탐험 / 드라이빙 / Meshy｜페이지 접근 가능(미플레이)｜`c25-004`
+- **[Breakline 7 (격투)](https://breakline-7.vercel.app)** — 격투 / ImagineArt｜페이지 접근 가능(미플레이)｜`c25-005`
+- **[Quiet Neighbor (이웃과 유령)](https://chayalex1.github.io/quiet-neighbor/)** — 탐험 / Blender / Earshot｜페이지 접근 가능(미플레이)｜`c25-006`
+- **[Timberline (사냥 게임)](https://bigal1486.github.io/timberline/)** — 탐험 / 액션｜페이지 접근 가능(미플레이)｜`c25-007`
+- **[완구 오락실 · 레트로 아케이드 3D 모델 6종](https://cyber-tv.jp/arcade)** — 게임 에셋 / 모델｜소스 페이지 접근 가능(즉시 플레이 불가)｜`c25-008`
+- **[Knock Wood (블록과 복싱)](https://www.wundr.fun/@goyush/knock-wood)** — 액션 / 블록｜페이지 접근 가능(미플레이)｜`c25-009`
 
 ---
 

@@ -2,14 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-blue)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## 【GPT-6.3 Astra 游戏合集，🎯 452 条收录 ✅】
+## 【GPT-6.3 Astra 游戏合集，🎯 489 条收录 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，覆盖 GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 等模型，全部由对应模型或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/游戏-452-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28-blue)]()
+[![Games](https://img.shields.io/badge/游戏-489-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--31-blue)]()
 
 <img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集信息图" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -46,12 +46,20 @@
 
 ## 最近更新
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--28-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-47%E4%B8%AA%E6%96%B0%E5%85%A5%E5%8F%A3-orange)]() [![提示词](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-215%E5%8D%95%E5%85%83-blueviolet)]() [![合集](https://img.shields.io/badge/%E5%90%88%E9%9B%86-23-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--31-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-37%E4%B8%AA%E6%96%B0%E5%85%A5%E5%8F%A3-orange)]() [![提示词](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-223%E5%8D%95%E5%85%83-blueviolet)]() [![合集](https://img.shields.io/badge/%E5%90%88%E9%9B%86-25-informational)]()
 
-🆕 12-22~28 新增 47 个入口、8 个指令单元；现共 452 条 / 23 合集 / 215 单元。
+🆕 12-28~31 新增 37 个入口、8 个指令单元；现共 489 条 / 25 合集 / 223 单元。
 
 <details>
 <summary>展开：Release Note 与全部合集明细</summary>
+
+### 📢 Release Note · 2026-12-31（补录 12-28—31）
+
+- 🆕 **GPT-6.3 Astra 新增 17 个确认入口**：16 个游戏 / 可玩原型 + 1 个相关入口
+- 🆕 **Claude Opus 5.6 新增 20 个确认入口**：18 个游戏 / 可玩原型 + 2 个相关入口；累计 39 个确认入口；GPT-Ada 本轮 0 新增
+- 🔗 **双模型协作同作 2 件**：Rojineko、CrazyGol 在 Astra 与 Opus 5.6 下各记 1 条，按源数据保留、不做去重合并
+- 🔥 **新增 8 个公开指令单元**：GPT-6.3 Astra 3 个 + Claude Opus 5.6 5 个；累计 223 单元（Astra 208 + Ada 3 + Opus 5.6 12）
+- 📄 本轮记录：Astra 与 Opus 5.6 的六份 md 已追加 12-28—31 增量；GPT-Ada 两份 md 追加复查结果（0 新增）
 
 ### 📢 Release Note · 2026-12-28（补录 12-22 晚间—12-28）
 
@@ -92,6 +100,7 @@
 
 | 添加日期 | 名称 | 合集 | 标签 |
 |---|---|---|---|
+| 🆕 NEW 2026-12-31 | 37 条新增（Afterviel、Rojineko、VIVANT 等） | 合集二十三 ~ 合集二十五 | 竞速 / 探索 / 驾驶 / 生存 |
 | 🆕 NEW 2026-12-28 | 47 条新增（Ants of Empire、Solarpunk 2047、Saltlight 等） | 合集二十一 ~ 合集二十三 | Three.js / 竞速 / 平台跳跃 / 射击 |
 | 🆕 2026-12-22 | 44 条新增（Skywake Festival Run、Perigee、CRITTERZ 等） | 合集十九 ~ 合集二十一 | 解谜 / 竞速 / 探索 / 模型对照 |
 | 🆕 2026-12-20 | 43 条新增（Compute Frontier v4.4、Birds Coast 等） | 合集十五 ~ 合集十九 | 探索 / 飞行 / 经营 / 日文 |
@@ -101,7 +110,7 @@
 | 2026-12-14 | 98 条新增（HOLLOW WAKE 2.0、SHUTO: EDENFALL 等） | 合集三 ~ 合集八 | 独立游戏 / 3D / 探索 / 竞速 / 射击 |
 | 2026-12-13 | 56 款收录（Aftershock、Mossmere、Jozi Rush 等） | 合集一 ~ 合集三 | 休闲 / 3D / 模拟 / 艺术实验 / 射击 |
 
-### 📚 当前所有合集（games.yaml · 23 个合集 / 452 条）
+### 📚 当前所有合集（games.yaml · 25 个合集 / 489 条）
 
 | 合集 | 条数 | id 区间 | 新增日期 | 高频标签 | 标识 |
 |---|---|---|---|---|---|
@@ -127,16 +136,18 @@
 | 合集二十 | 20 | c20-001 ~ c20-020 | 2026-12-22 | 探索 / 竞速 / 日文 | — |
 | 合集二十一 | 20 | c21-001 ~ c21-020 | 12-22 (5) + 12-28 (15) | 平台跳跃 / 射击 / 节奏 | 🆕 +15 |
 | 合集二十二 | 20 | c22-001 ~ c22-020 | 2026-12-28 | Three.js / 竞速 / 休闲 | 🆕 NEW |
-| 合集二十三 | 12 | c23-001 ~ c23-012 | 2026-12-28 | 协作 / 竞速 / 算术 | 🆕 NEW |
+| 合集二十三 | 20 | c23-001 ~ c23-020 | 12-28 (12) + 12-31 (8) | 协作 / 竞速 / 算术 / 驾驶 | 🆕 +8 |
+| 合集二十四 | 20 | c24-001 ~ c24-020 | 2026-12-31 | 竞速 / 探索 / 驾驶 / 生存 | 🆕 NEW |
+| 合集二十五 | 9 | c25-001 ~ c25-009 | 2026-12-31 | 探索 / 动作 / 丧尸 / 格斗 | 🆕 NEW |
 
-> 正文仍只展开合集一 ~ 八；合集九 ~ 二十三已收录于 games.yaml，12-15 起新增条目均未补截图。
+> 正文仍只展开合集一 ~ 八；合集九 ~ 二十五已收录于 games.yaml，12-15 起新增条目均未补截图。
 
 </details>
 
 ---
 ## 公开提示词精选
 
-> 共 215 个可复制指令单元：GPT-6.3 Astra 205 个（含 12-28 新增 5 个）、GPT-Ada 3 个、Claude Opus 5.6 7 个（含 12-28 新增 3 个）。一个来源可含多轮指令，所以这不是 215 款游戏。以下节选 5 条，完整原文、元信息与可复制指令块见提示词文件。
+> 共 223 个可复制指令单元：GPT-6.3 Astra 208 个（含 12-31 新增 3 个）、GPT-Ada 3 个、Claude Opus 5.6 12 个（含 12-31 新增 5 个）。一个来源可含多轮指令，所以这不是 223 款游戏。以下节选 5 条，完整原文、元信息与可复制指令块见提示词文件。
 
 | id | 主题 / 轮次 | 提示词节选 | 语言 | 原文完整性 | 完整原文 |
 |---|---|---|---|---|---|
@@ -146,7 +157,7 @@
 | p1-037 | 凡人修仙传 · 虚天鼎战斗 | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | 哥特樱花 · 游戏UI与HUD套件 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[查看完整提示词：215 个指令单元、不截断原文 →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[查看完整提示词：223 个指令单元、不截断原文 →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 
@@ -161,7 +172,7 @@
 
 ## Claude Opus 5.6
 
-> 9 条记录 · 2026-12-22 首次收录｜独立模型专属记录，不继承其他模型的作品归属；只收录 Claude Opus 5.6，不混入 Sonnet 5.6、旧 Opus 或 Astra 对照版。完整元信息与公开指令见 [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) 与 [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md)。
+> 39 条记录 · 2026-12-22 首次收录｜独立模型专属记录，不继承其他模型的作品归属；只收录 Claude Opus 5.6，不混入 Sonnet 5.6、旧 Opus 或 Astra 对照版。完整元信息与公开指令见 [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) 与 [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md)。
 
 - **[Perigee（扮演月亮）](https://tempura-code.github.io/perigee/)** — 探索 / 模型对照｜页面可访问（未实际试玩）｜`c20-017`
 - **[Cookie Hunter / Tidebloom](https://quimmedes.github.io/tidebloom/)** — 休闲 / 浏览器｜页面可访问（未实际试玩）｜`c20-018`
@@ -172,6 +183,36 @@
 - **[HARROW（科幻生存恐怖）](https://opengame.io/g/z7fcke5zr5)** — 恐怖 / WebGPU / Blender｜页面可访问（未实际试玩）｜`c21-003`
 - **[Skate City（Roblox）](https://roblox.com/games/138935927635820/Skate-City)** — 滑板 / Roblox｜地区跳转到Roblox首页（未确认游戏可访问）｜`c21-004`
 - **[Flisk · Opus 5.6游戏筛选页](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — 合集 / 模型筛选｜合集/门户页可访问（未逐项试玩）｜`c21-005`
+- **[Lill & Bell（旧作润色）](https://lillandbell.com)** — 联机 / 儿童 / 协作｜访问失败（不等于永久失效）｜`c23-003`
+- **[Asunder（竞技场射击）](https://play.asunder.workers.dev)** — 射击 / 竞技场 / 协作｜访问失败（不等于永久失效）｜`c23-004`
+- **[Cloudfall（Zelda风格）](https://cloudfall.code-yeon-gyu.workers.dev)** — 冒险 / 协作｜访问失败（不等于永久失效）｜`c23-005`
+- **[Demolition Crew 7（建筑破坏）](https://demolitionteamno7.web.app)** — 破坏 / 联机｜页面可访问（未实际试玩）｜`c23-006`
+- **[Verano Bay（直升机闯门）](https://lag1r.github.io/verano-bay/)** — 飞行 / Three.js｜页面可访问（未实际试玩）｜`c23-007`
+- **[Cold Smoke（雪地摩托竞速）](https://cold-smoke-game.vercel.app)** — 竞速 / 雪地｜页面可访问（未实际试玩）｜`c23-008`
+- **[Night Cruise（夜间竞速）](https://aff.laurgrowth.com/night-cruise)** — 竞速｜访问失败（不等于永久失效）｜`c23-009`
+- **[Elory · 街头竞速预告](https://elory.ai)** — 竞速 / 等待名单｜项目介绍/预告页可访问（非即时试玩）｜`c23-010`
+- **[Saltlight（Opus对照版）](https://saltlight.veltor.space)** — 探索 / 模型对照｜页面可访问（未实际试玩）｜`c23-011`
+- **[ノハラノサウルス（恐龙成长·Opus版）](https://ambivra.net/games/opus-56/)** — 算术 / 平台跳跃 / 日文｜页面可访问（未实际试玩）｜`c23-012`
+- **[Rojineko（猫咪攀爬）](https://rojineko.zokko.dev)** — 猫咪 / 探索 / 协作｜访问失败（不等于永久失效）｜`c24-010`
+- **[CrazyGol（月球足球）](https://crazygol.pages.dev)** — 足球 / Three.js / 协作｜页面可访问（未实际试玩）｜`c24-011`
+- **[Snakes and Ladders 3D（蛇梯棋）](https://snakeandladder-ebon.vercel.app)** — 棋类 / 3D｜访问失败（不等于永久失效）｜`c24-012`
+- **[Throttle Ridge（摩托与自行车竞速）](https://throttle-ridge.vercel.app)** — 竞速 / Three.js｜页面可访问（未实际试玩）｜`c24-013`
+- **[Yellow Shift NYC（纽约驾驶）](https://yellow-shift-nyc.vercel.app)** — 驾驶 / Blender｜页面可访问（未实际试玩）｜`c24-014`
+- **[Hark Falls（神秘小镇风格探索）](https://hark-falls.vercel.app)** — 开放世界 / 探索｜页面可访问（未实际试玩）｜`c24-015`
+- **[废岛十六人（单人回合制RPG）](https://plicy.net/GamePlay/246134)** — RPG / 回合制 / 日文｜HTTP 403（未确认访问）｜`c24-016`
+- **[Level Minus Two（劫案原型）](https://levelminustwo.vercel.app)** — 潜行 / Three.js｜页面可访问（未实际试玩）｜`c24-017`
+- **[Mud Wheels（越野救援）](https://mud-wheels.mindblown.ai)** — 驾驶 / 联机 / 越野｜页面可访问（未实际试玩）｜`c24-018`
+- **[Calving Run（雪山竞速）](https://calving-run.vercel.app)** — 滑雪 / 竞速｜访问失败（不等于永久失效）｜`c24-019`
+- **[Halcyon Circuit（世界切换竞速）](https://halcyon-circuit.pages.dev)** — 竞速 / 世界切换｜页面可访问（未实际试玩）｜`c24-020`
+- **[VIVANT（邮轮丧尸生存）](https://benswk.itch.io/vivant)** — 丧尸 / 俯视 / 生存｜访问失败（不等于永久失效）｜`c25-001`
+- **[落花小城（动漫3D世界）](https://luohua-phz.pages.dev)** — 探索 / Meshy / 3D｜页面可访问（未实际试玩）｜`c25-002`
+- **[BMSCE Backgate（班加罗尔漫游）](https://suhanii-23.github.io/bmsce-backgate/)** — 探索 / 3D｜可探索场景页可访问（未试玩）｜`c25-003`
+- **[GTA杭州 v0.2.4（西湖漫游）](https://gta-hangzhou-v022.vercel.app)** — 探索 / 驾驶 / Meshy｜页面可访问（未实际试玩）｜`c25-004`
+- **[Breakline 7（格斗）](https://breakline-7.vercel.app)** — 格斗 / ImagineArt｜页面可访问（未实际试玩）｜`c25-005`
+- **[Quiet Neighbor（邻居与幽灵）](https://chayalex1.github.io/quiet-neighbor/)** — 探索 / Blender / Earshot｜页面可访问（未实际试玩）｜`c25-006`
+- **[Timberline（狩猎游戏）](https://bigal1486.github.io/timberline/)** — 探索 / 动作｜页面可访问（未实际试玩）｜`c25-007`
+- **[玩具电游城 · 六台复古街机3D模型](https://cyber-tv.jp/arcade)** — 游戏资产 / 模型｜源码页可访问（非即时试玩）｜`c25-008`
+- **[Knock Wood（积木与拳击）](https://www.wundr.fun/@goyush/knock-wood)** — 动作 / 积木｜页面可访问（未实际试玩）｜`c25-009`
 
 ---
 ## GPT-6.3-Astra 游戏合集（一）

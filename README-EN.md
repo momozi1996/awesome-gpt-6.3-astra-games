@@ -2,14 +2,14 @@
 
 [![中文](https://img.shields.io/badge/ZH-中文-lightgrey)](README.md) [![English](https://img.shields.io/badge/EN-English-blue)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
 
-## [GPT-6.3 Astra Game Collection — 🎯 452 Entries ✅]
+## [GPT-6.3 Astra Game Collection — 🎯 489 Entries ✅]
 > Continuously collecting the newest browser-playable AI / experimental / indie mini-games across GPT-6.3 Astra, GPT-Ada, Claude Opus 5.6 and comparable models; each entry is labelled with its model.
 > Community-curated and unofficial. We only collect links and short descriptions; no game content is mirrored.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/Games-452-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28-blue)]()
+[![Games](https://img.shields.io/badge/Games-489-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--31-blue)]()
 
 <img width="1672" height="941" alt="GPT-6.3 Astra games infographic" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
@@ -49,12 +49,20 @@
 <a id="recent"></a>
 ## Recent Updates
 
-[![NEW](https://img.shields.io/badge/NEW-2026--12--28-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-47%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-215%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-23-informational)]()
+[![NEW](https://img.shields.io/badge/NEW-2026--12--31-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-37%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-223%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-25-informational)]()
 
-🆕 47 new entries and 8 instruction units added on 12-22~28; now 452 entries / 23 collections / 215 units.
+🆕 37 new entries and 8 instruction units added on 12-28~31; now 489 entries / 25 collections / 223 units.
 
 <details>
 <summary>Expand: Release Notes and all collection details</summary>
+
+### 📢 Release Note · 2026-12-31 (backfill for 12-28 – 12-31)
+
+- 🆕 **17 new confirmed entries for GPT-6.3 Astra**: 16 games / playable prototypes + 1 related entry
+- 🆕 **20 new confirmed entries for Claude Opus 5.6**: 18 games / playable prototypes + 2 related entries; 39 confirmed entries in total; GPT-Ada adds 0 this round
+- 🔗 **2 cross-model collaborations**: Rojineko and CrazyGol are each recorded once under Astra and once under Opus 5.6, kept as-is from the source rather than merged
+- 🔥 **8 new public instruction units**: GPT-6.3 Astra 3 + Claude Opus 5.6 5; 223 units in total (Astra 208 + Ada 3 + Opus 5.6 12)
+- 📄 All six Astra / Opus 5.6 markdown files contain the appended 12-28 – 12-31 increment; both GPT-Ada files record a re-check with 0 additions
 
 ### 📢 Release Note · 2026-12-28 (backfill for 12-22 evening – 12-28)
 
@@ -95,6 +103,7 @@
 
 | Date | Name | Collection | Tags |
 |---|---|---|---|
+| 🆕 NEW 2026-12-31 | 37 new entries (Afterviel, Rojineko, VIVANT, etc.) | Collections 23–25 | Racing / Exploration / Driving / Survival |
 | 🆕 NEW 2026-12-28 | 47 new entries (Ants of Empire, Solarpunk 2047, Saltlight, etc.) | Collections 21–23 | Three.js / Racing / Platformer / Shooter |
 | 🆕 2026-12-22 | 44 new entries (Skywake Festival Run, Perigee, CRITTERZ, etc.) | Collections 19–21 | Puzzle / Racing / Exploration / Model Comparison |
 | 🆕 2026-12-20 | 43 new entries (Compute Frontier v4.4, Birds Coast, etc.) | Collections 15–19 | Exploration / Flying / Management / Japanese |
@@ -104,7 +113,7 @@
 | 2026-12-14 | 98 new entries (HOLLOW WAKE 2.0, SHUTO: EDENFALL, etc.) | Collections 3–8 | Indie Game / 3D / Exploration / Racing / Shooter |
 | 2026-12-13 | 56 entries (Aftershock, Mossmere, Jozi Rush, etc.) | Collections 1–3 | Casual / 3D / Simulation / Art Experiment / Shooter |
 
-### 📚 All Current Collections (`games.yaml` · 23 collections / 452 entries)
+### 📚 All Current Collections (`games.yaml` · 25 collections / 489 entries)
 
 | Collection | Entries | ID range | Added | Top tags | Mark |
 |---|---|---|---|---|---|
@@ -130,9 +139,11 @@
 | Collection 20 | 20 | c20-001 ~ c20-020 | 2026-12-22 | Exploration / Racing / Japanese | — |
 | Collection 21 | 20 | c21-001 ~ c21-020 | 12-22 (5) + 12-28 (15) | Platformer / Shooter / Rhythm | 🆕 +15 |
 | Collection 22 | 20 | c22-001 ~ c22-020 | 2026-12-28 | Three.js / Racing / Casual | 🆕 NEW |
-| Collection 23 | 12 | c23-001 ~ c23-012 | 2026-12-28 | Collaboration / Racing / Arithmetic | 🆕 NEW |
+| Collection 23 | 20 | c23-001 ~ c23-020 | 12-28 (12) + 12-31 (8) | Collaboration / Racing / Arithmetic / Driving | 🆕 +8 |
+| Collection 24 | 20 | c24-001 ~ c24-020 | 2026-12-31 | Racing / Exploration / Driving / Survival | 🆕 NEW |
+| Collection 25 | 9 | c25-001 ~ c25-009 | 2026-12-31 | Exploration / Action / Zombies / Fighting | 🆕 NEW |
 
-> The README body still expands Collections 1–8; Collections 9–23 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
+> The README body still expands Collections 1–8; Collections 9–25 are recorded in `games.yaml`, and no screenshots have been added for entries since 12-15.
 
 </details>
 
@@ -141,7 +152,7 @@
 <a id="prompts"></a>
 ## Featured Public Prompts
 
-> 215 copyable instruction units: GPT-6.3 Astra 205 (including 5 added on 12-28), GPT-Ada 3, Claude Opus 5.6 7 (including 3 added on 12-28). One source may span multiple rounds, so this is not 215 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
+> 223 copyable instruction units: GPT-6.3 Astra 208 (including 3 added on 12-31), GPT-Ada 3, Claude Opus 5.6 12 (including 5 added on 12-31). One source may span multiple rounds, so this is not 223 games. Five excerpts below; full text, metadata and copyable blocks are in the prompts file.
 
 | id | Topic / Round | Prompt excerpt | Language | Completeness | Full text |
 |---|---|---|---|---|---|
@@ -151,7 +162,7 @@
 | p1-037 | A Record of a Mortal's Journey · Xu Tian Ding Battle | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | Gothic Sakura · Game UI & HUD Kit | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | Public original | [View original](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
-👉 **[View all prompts: 215 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
+👉 **[View all prompts: 223 instruction units, full untruncated text →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 
@@ -168,7 +179,7 @@
 <a id="opus"></a>
 ## Claude Opus 5.6
 
-> 9 records · first collected on 2026-12-22 | Model-exclusive records; no cross-model attribution is inherited. Only Claude Opus 5.6 is included — no Sonnet 5.6, older Opus, or Astra comparison builds. Full metadata and public prompts: [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) and [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md).
+> 39 records · first collected on 2026-12-22 | Model-exclusive records; no cross-model attribution is inherited. Only Claude Opus 5.6 is included — no Sonnet 5.6, older Opus, or Astra comparison builds. Full metadata and public prompts: [01-Opus-5.6-游戏链接.md](01-Opus-5.6-游戏链接.md) and [02-Opus-5.6-提示词.md](02-Opus-5.6-提示词.md).
 
 - **[Perigee (Play as the Moon)](https://tempura-code.github.io/perigee/)** — Exploration / Model Comparison｜Page accessible (not playtested)｜`c20-017`
 - **[Cookie Hunter / Tidebloom](https://quimmedes.github.io/tidebloom/)** — Casual / Browser｜Page accessible (not playtested)｜`c20-018`
@@ -179,6 +190,36 @@
 - **[HARROW (Sci-Fi Survival Horror)](https://opengame.io/g/z7fcke5zr5)** — Horror / WebGPU / Blender｜Page accessible (not playtested)｜`c21-003`
 - **[Skate City (Roblox)](https://roblox.com/games/138935927635820/Skate-City)** — Skateboarding / Roblox｜Region-redirects to the Roblox home page (game access unconfirmed)｜`c21-004`
 - **[Flisk · Opus 5.6 Game Filter Page](https://websites.flisk.si/?made=claude-opus-5-6&kind=games)** — Collection / Model Filter｜Collection/portal page accessible (not playtested item by item)｜`c21-005`
+- **[Lill & Bell (Old-Game Polish)](https://lillandbell.com)** — Multiplayer / Kids / Co-op｜Access failed (not necessarily permanently unavailable)｜`c23-003`
+- **[Asunder (Arena Shooter)](https://play.asunder.workers.dev)** — Shooter / Arena / Co-op｜Access failed (not necessarily permanently unavailable)｜`c23-004`
+- **[Cloudfall (Zelda-like)](https://cloudfall.code-yeon-gyu.workers.dev)** — Adventure / Co-op｜Access failed (not necessarily permanently unavailable)｜`c23-005`
+- **[Demolition Crew 7 (Building Demolition)](https://demolitionteamno7.web.app)** — Destruction / Multiplayer｜Page accessible (not playtested)｜`c23-006`
+- **[Verano Bay (Helicopter Gates)](https://lag1r.github.io/verano-bay/)** — Flying / Three.js｜Page accessible (not playtested)｜`c23-007`
+- **[Cold Smoke (Snowmobile Racing)](https://cold-smoke-game.vercel.app)** — Racing / Snow｜Page accessible (not playtested)｜`c23-008`
+- **[Night Cruise (Night Racing)](https://aff.laurgrowth.com/night-cruise)** — Racing｜Access failed (not necessarily permanently unavailable)｜`c23-009`
+- **[Elory · Street Racing Teaser](https://elory.ai)** — Racing / Waitlist｜Project/teaser page accessible (not instantly playable)｜`c23-010`
+- **[Saltlight (Opus Comparison)](https://saltlight.veltor.space)** — Exploration / Model Comparison｜Page accessible (not playtested)｜`c23-011`
+- **[ノハラノサウルス (Dinosaur Growth · Opus Version)](https://ambivra.net/games/opus-56/)** — Arithmetic / Platformer / Japanese｜Page accessible (not playtested)｜`c23-012`
+- **[Rojineko (Cat Climbing)](https://rojineko.zokko.dev)** — Cat / Exploration / Co-op｜Access failed (not necessarily permanently unavailable)｜`c24-010`
+- **[CrazyGol (Moon Soccer)](https://crazygol.pages.dev)** — Soccer / Three.js / Co-op｜Page accessible (not playtested)｜`c24-011`
+- **[Snakes and Ladders 3D](https://snakeandladder-ebon.vercel.app)** — Board Game / 3D｜Access failed (not necessarily permanently unavailable)｜`c24-012`
+- **[Throttle Ridge (Motorcycle & Bicycle Racing)](https://throttle-ridge.vercel.app)** — Racing / Three.js｜Page accessible (not playtested)｜`c24-013`
+- **[Yellow Shift NYC (NYC Driving)](https://yellow-shift-nyc.vercel.app)** — Driving / Blender｜Page accessible (not playtested)｜`c24-014`
+- **[Hark Falls (Mysterious Town Exploration)](https://hark-falls.vercel.app)** — Open World / Exploration｜Page accessible (not playtested)｜`c24-015`
+- **[Abandoned Island 16 (Single-Player Turn-Based RPG)](https://plicy.net/GamePlay/246134)** — RPG / Turn-Based / Japanese｜HTTP 403 (access unconfirmed)｜`c24-016`
+- **[Level Minus Two (Heist Prototype)](https://levelminustwo.vercel.app)** — Stealth / Three.js｜Page accessible (not playtested)｜`c24-017`
+- **[Mud Wheels (Off-Road Rescue)](https://mud-wheels.mindblown.ai)** — Driving / Multiplayer / Off-Road｜Page accessible (not playtested)｜`c24-018`
+- **[Calving Run (Snow Mountain Racing)](https://calving-run.vercel.app)** — Skiing / Racing｜Access failed (not necessarily permanently unavailable)｜`c24-019`
+- **[Halcyon Circuit (World-Switching Racing)](https://halcyon-circuit.pages.dev)** — Racing / World-Switching｜Page accessible (not playtested)｜`c24-020`
+- **[VIVANT (Cruise Ship Zombie Survival)](https://benswk.itch.io/vivant)** — Zombies / Top-Down / Survival｜Access failed (not necessarily permanently unavailable)｜`c25-001`
+- **[Falling-Flower Town (Anime 3D World)](https://luohua-phz.pages.dev)** — Exploration / Meshy / 3D｜Page accessible (not playtested)｜`c25-002`
+- **[BMSCE Backgate (Bangalore Stroll)](https://suhanii-23.github.io/bmsce-backgate/)** — Exploration / 3D｜Explorable scene page accessible (not playtested)｜`c25-003`
+- **[GTA Hangzhou v0.2.4 (West Lake Stroll)](https://gta-hangzhou-v022.vercel.app)** — Exploration / Driving / Meshy｜Page accessible (not playtested)｜`c25-004`
+- **[Breakline 7 (Fighting)](https://breakline-7.vercel.app)** — Fighting / ImagineArt｜Page accessible (not playtested)｜`c25-005`
+- **[Quiet Neighbor (Neighbor & Ghost)](https://chayalex1.github.io/quiet-neighbor/)** — Exploration / Blender / Earshot｜Page accessible (not playtested)｜`c25-006`
+- **[Timberline (Hunting Game)](https://bigal1486.github.io/timberline/)** — Exploration / Action｜Page accessible (not playtested)｜`c25-007`
+- **[Toy Arcade · Six Retro Arcade 3D Models](https://cyber-tv.jp/arcade)** — Game Assets / Model｜Source page accessible (not instantly playable)｜`c25-008`
+- **[Knock Wood (Blocks & Boxing)](https://www.wundr.fun/@goyush/knock-wood)** — Action / Blocks｜Page accessible (not playtested)｜`c25-009`
 
 ---
 
